@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:43:51.202632Z",
+ "updated": "2026-11-28T21:41:14.662191Z",
  "finished": [
   {
    "date": "2026-11-28T02:30Z",
@@ -212,8 +212,10 @@
    "awayName": "Orlando Magic",
    "hs": 0,
    "as": 0,
-   "pHome": 59.0,
-   "why": []
+   "pHome": 49.1,
+   "why": [
+    "Anthony Davis (Out, WSH)"
+   ]
   },
   {
    "date": "2026-11-28T23:00Z",
@@ -253,9 +255,10 @@
    "awayName": "Oklahoma City Thunder",
    "hs": 0,
    "as": 0,
-   "pHome": 22.4,
+   "pHome": 17.0,
    "why": [
-    "Back-to-back: MIL"
+    "Back-to-back: MIL",
+    "Tyler Herro (Out, MIL)"
    ]
   },
   {
@@ -410,8 +413,10 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 44.7,
-   "why": []
+   "pHome": 54.7,
+   "why": [
+    "Anthony Davis (Out, WSH)"
+   ]
   },
   {
    "date": "2026-12-01T00:00Z",
@@ -1287,18 +1292,25 @@
    "date": "2026-11-28T17:41Z"
   },
   {
-   "player": "Tyrese Haliburton",
+   "player": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
-   "note": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
-   "date": "2026-11-28T15:24Z"
+   "note": "Jackson has been ruled out for Saturday's game against the Bulls due to personal reasons.",
+   "date": "2026-11-28T19:12Z"
   },
   {
    "player": "T.J. McConnell",
    "team": "Indiana Pacers",
    "status": "Out",
-   "note": "McConnell (hamstring) has been ruled out for Friday's game against the 76ers, Alex Golden of SI.com reports.",
-   "date": "2026-11-27T23:02Z"
+   "note": "McConnell (hamstring) is listed as questionable for Saturday's game against Chicago.",
+   "date": "2026-11-28T19:07Z"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "note": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
+   "date": "2026-11-28T15:24Z"
   },
   {
    "player": "Ben Sheppard",
@@ -1373,9 +1385,30 @@
   {
    "player": "Kasparas Jakucionis",
    "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "note": "Jakucionis (ankle) won't play Friday's game against the Pistons.",
-   "date": "2026-11-28T13:58Z"
+   "status": "Out",
+   "note": "Jakucionis (ankle) is out for Saturday's game against the Thunder.",
+   "date": "2026-11-28T19:45Z"
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Jaquez has been ruled out for Saturday's game against Oklahoma City due to a right ankle impingement.",
+   "date": "2026-11-28T19:42Z"
+  },
+  {
+   "player": "Tyler Herro",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Herro (foot) has been ruled out for Saturday's game against the Thunder.",
+   "date": "2026-11-28T19:37Z"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Kuzma has been ruled out for Saturday's game against the Thunder due to left foot soreness.",
+   "date": "2026-11-28T19:36Z"
   },
   {
    "player": "LaMelo Ball",
@@ -1504,18 +1537,18 @@
    "date": "2026-10-31T01:02Z"
   },
   {
+   "player": "Anthony Black",
+   "team": "Orlando Magic",
+   "status": "Out",
+   "note": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-11-28T20:31Z"
+  },
+  {
    "player": "Kevin Porter Jr.",
    "team": "Orlando Magic",
    "status": "Out",
    "note": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
    "date": "2026-11-27T21:08Z"
-  },
-  {
-   "player": "Anthony Black",
-   "team": "Orlando Magic",
-   "status": "Day-To-Day",
-   "note": "Black (back) is questionable for Saturday's game against the Wizards.",
-   "date": "2026-11-27T21:05Z"
   },
   {
    "player": "Jonathan Isaac",
@@ -1546,18 +1579,32 @@
    "date": "2026-10-24T16:47Z"
   },
   {
+   "player": "Dean Wade",
+   "team": "Philadelphia 76ers",
+   "status": "Out",
+   "note": "Wade (hamstring) has been ruled out for Saturday's game against Houston.",
+   "date": "2026-11-28T19:23Z"
+  },
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "note": "Caldwell-Pope (hand) is listed as questionable for Saturday's game against the Rockets.",
+   "date": "2026-11-28T19:21Z"
+  },
+  {
+   "player": "Dominick Barlow",
+   "team": "Philadelphia 76ers",
+   "status": "Out",
+   "note": "Barlow is out for Saturday's game against the Rockets due to lower-back injury management.",
+   "date": "2026-11-28T19:17Z"
+  },
+  {
    "player": "Joel Embiid",
    "team": "Philadelphia 76ers",
    "status": "Out",
    "note": "Embiid (foot) chipped in 14 points (5-14 FG, 1-3 3Pt, 3-4 FT), 11 rebounds, three assists and three steals in 28 minutes during Friday's 111-87 victory over the Pacers.",
    "date": "2026-11-28T17:33Z"
-  },
-  {
-   "player": "Dean Wade",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "Wade (hamstring) is out for Friday's game against the Pacers, Austin Krell of Vertical 76 reports.",
-   "date": "2026-11-28T13:58Z"
   },
   {
    "player": "LeBron James",
@@ -1700,6 +1747,13 @@
    "date": "2026-10-27T19:25Z"
   },
   {
+   "player": "Anthony Davis",
+   "team": "Washington Wizards",
+   "status": "Out",
+   "note": "Davis (illness) has been ruled out for Saturday's game against Orlando.",
+   "date": "2026-11-28T21:09Z"
+  },
+  {
    "player": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -1730,64 +1784,64 @@
  ],
  "changes": [
   {
-   "player": "Moritz Wagner",
-   "team": "Brooklyn Nets",
+   "player": "Quenton Jackson",
+   "team": "Indiana Pacers",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Michael Ajayi",
-   "team": "Charlotte Hornets",
+   "player": "Jaime Jaquez Jr.",
+   "team": "Milwaukee Bucks",
    "from": "nuovo",
-   "to": "Day-To-Day"
+   "to": "Out"
   },
   {
-   "player": "Josh Giddey",
-   "team": "Chicago Bulls",
+   "player": "Tyler Herro",
+   "team": "Milwaukee Bucks",
    "from": "nuovo",
-   "to": "Day-To-Day"
+   "to": "Out"
   },
   {
-   "player": "Cade Cunningham",
-   "team": "Detroit Pistons",
-   "from": "Out",
-   "to": "Day-To-Day"
+   "player": "Kyle Kuzma",
+   "team": "Milwaukee Bucks",
+   "from": "nuovo",
+   "to": "Out"
   },
   {
-   "player": "Gui Santos",
-   "team": "Golden State Warriors",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Steven Adams",
-   "team": "Houston Rockets",
+   "player": "Anthony Black",
+   "team": "Orlando Magic",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Isaiah Stewart",
-   "team": "Memphis Grizzlies",
-   "from": "Out",
+   "player": "Dean Wade",
+   "team": "Philadelphia 76ers",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "team": "Philadelphia 76ers",
+   "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "LaMelo Ball",
-   "team": "Minnesota Timberwolves",
-   "from": "Out",
-   "to": "Day-To-Day"
+   "player": "Dominick Barlow",
+   "team": "Philadelphia 76ers",
+   "from": "nuovo",
+   "to": "Out"
   },
   {
-   "player": "Damian Lillard",
-   "team": "Portland Trail Blazers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Mo Bamba",
-   "team": "Utah Jazz",
-   "from": "Out",
-   "to": "Day-To-Day"
+   "player": "Anthony Davis",
+   "team": "Washington Wizards",
+   "from": "nuovo",
+   "to": "Out"
   }
  ]
 }
