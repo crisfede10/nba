@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:01:46.179095Z",
+ "updated": "2026-11-29T09:50:24.112965Z",
  "finished": [
   {
    "date": "2026-11-29T01:30Z",
@@ -1823,78 +1823,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Josh Giddey",
-   "team": "Chicago Bulls",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Steven Adams",
-   "team": "Houston Rockets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Quenton Jackson",
-   "team": "Indiana Pacers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Kyle Kuzma",
-   "team": "Milwaukee Bucks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "team": "Milwaukee Bucks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Kasparas Jakucionis",
-   "team": "Milwaukee Bucks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Tyler Herro",
-   "team": "Milwaukee Bucks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Dean Wade",
-   "team": "Philadelphia 76ers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "LeBron James",
-   "team": "Philadelphia 76ers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jaylen Brown",
-   "team": "Philadelphia 76ers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "Philadelphia 76ers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
