@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:41:15.051806Z",
+ "updated": "2026-11-29T18:46:49.480324Z",
  "finished": [
   {
    "date": "2026-11-29T01:30Z",
@@ -397,9 +397,9 @@
    "awayName": "Boston Celtics",
    "hs": 0,
    "as": 0,
-   "pHome": 68.2,
+   "pHome": 69.5,
    "why": [
-    "Kyrie Irving (Out, DAL)",
+    "Kyrie Irving (Day-To-Day, DAL)",
     "Back-to-back: BOS"
    ]
   },
@@ -1083,9 +1083,9 @@
   {
    "player": "Moritz Wagner",
    "team": "Brooklyn Nets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Wagner (knee) won't play against the Hornets on Saturday, Erik Slater of ClutchPoints.com reports.",
-   "date": "2026-11-28T18:05Z"
+   "date": "2026-11-29T16:07Z"
   },
   {
    "player": "Nolan Traore",
@@ -1100,13 +1100,6 @@
    "status": "Day-To-Day",
    "note": "Diabate (illness) did not play in Saturday's 118-116 loss to Brooklyn.",
    "date": "2026-11-29T03:02Z"
-  },
-  {
-   "player": "Michael Ajayi",
-   "team": "Charlotte Hornets",
-   "status": "Day-To-Day",
-   "note": "Charlotte transferred Ajayi to the G League on Tuesday.",
-   "date": "2026-11-28T15:46Z"
   },
   {
    "player": "Dennis Schroder",
@@ -1158,18 +1151,18 @@
    "date": "2026-11-16T22:06Z"
   },
   {
+   "player": "Kyrie Irving",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.",
+   "date": "2026-11-29T16:06Z"
+  },
+  {
    "player": "Caleb Martin",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
    "note": "Martin didn't return for the second half of Friday's win over the Suns due to a left ankle sprain, Grant Afseth of DallasHoopsJournal.com reports.",
    "date": "2026-11-28T05:35Z"
-  },
-  {
-   "player": "Kyrie Irving",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Irving (knee) has been ruled out for Friday's game against the Suns, Noah Weber of TheSmokingCuban.com reports.",
-   "date": "2026-11-28T00:30Z"
   },
   {
    "player": "Tobi Lawal",
@@ -1203,8 +1196,15 @@
    "player": "Duncan Robinson",
    "team": "Detroit Pistons",
    "status": "Out",
-   "note": "Robinson (quadriceps) is listed as doubtful for Sunday's game against Orlando.",
-   "date": "2026-11-29T00:31Z"
+   "note": "Robinson (quadriceps) has been ruled out for Sunday's game against the Magic.",
+   "date": "2026-11-29T18:02Z"
+  },
+  {
+   "player": "Jalen Duren",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "note": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Saturday.",
+   "date": "2026-11-29T15:33Z"
   },
   {
    "player": "Cade Cunningham",
@@ -1212,13 +1212,6 @@
    "status": "Out",
    "note": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-11-29T00:27Z"
-  },
-  {
-   "player": "Jalen Duren",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "note": "Detroit recalled Duren (hamstring) from the G League's Motor City Cruise on Wednesday.",
-   "date": "2026-11-26T15:31Z"
   },
   {
    "player": "Ebuka Okorie",
@@ -1326,18 +1319,18 @@
    "date": "2026-08-26T20:04Z"
   },
   {
+   "player": "Zach Edey",
+   "team": "Memphis Grizzlies",
+   "status": "Out",
+   "note": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
+   "date": "2026-11-29T16:04Z"
+  },
+  {
    "player": "Isaiah Stewart",
    "team": "Memphis Grizzlies",
    "status": "Day-To-Day",
    "note": "Stewart (hip) is listed as questionable for Sunday's game against the Lakers.",
    "date": "2026-11-28T23:18Z"
-  },
-  {
-   "player": "Zach Edey",
-   "team": "Memphis Grizzlies",
-   "status": "Day-To-Day",
-   "note": "Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness.",
-   "date": "2026-11-28T23:12Z"
   },
   {
    "player": "Scotty Pippen Jr.",
@@ -1410,6 +1403,13 @@
    "date": "2026-11-29T03:41Z"
   },
   {
+   "player": "Rocco Zikarsky",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.",
+   "date": "2026-11-29T16:43Z"
+  },
+  {
    "player": "Rudy Gobert",
    "team": "Minnesota Timberwolves",
    "status": "Day-To-Day",
@@ -1448,8 +1448,8 @@
    "player": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
    "status": "Out",
-   "note": "Mathurin (foot) is questionable for Sunday's game against Portland.",
-   "date": "2026-11-29T02:50Z"
+   "note": "Mathurin (foot) has been ruled out for Sunday's game against Portland.",
+   "date": "2026-11-29T17:21Z"
   },
   {
    "player": "Julian Reese",
@@ -1466,6 +1466,27 @@
    "date": "2026-11-13T20:19Z"
   },
   {
+   "player": "Jordan Clarkson",
+   "team": "New York Knicks",
+   "status": "Out",
+   "note": "Clarkson (foot) is probable to play Sunday's game against the Hawks.",
+   "date": "2026-11-29T17:46Z"
+  },
+  {
+   "player": "Miles McBride",
+   "team": "New York Knicks",
+   "status": "Out",
+   "note": "McBride (groin) has been upgraded to probable for Sunday's game against the Hawks.",
+   "date": "2026-11-29T17:36Z"
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "New York Knicks",
+   "status": "Out",
+   "note": "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks.",
+   "date": "2026-11-29T16:14Z"
+  },
+  {
    "player": "Andre Drummond",
    "team": "New York Knicks",
    "status": "Out",
@@ -1473,32 +1494,11 @@
    "date": "2026-11-28T23:00Z"
   },
   {
-   "player": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "status": "Out",
-   "note": "Clarkson (foot) is questionable for Sunday's game versus Atlanta.",
-   "date": "2026-11-28T22:56Z"
-  },
-  {
    "player": "Josh Hart",
    "team": "New York Knicks",
    "status": "Day-To-Day",
    "note": "Hart (calf) is questionable for Sunday's game against the Hawks.",
    "date": "2026-11-28T22:55Z"
-  },
-  {
-   "player": "Miles McBride",
-   "team": "New York Knicks",
-   "status": "Out",
-   "note": "McBride (groin) is questionable for Sunday's game against the Hawks.",
-   "date": "2026-11-28T22:51Z"
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "New York Knicks",
-   "status": "Out",
-   "note": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain.",
-   "date": "2026-11-27T18:20Z"
   },
   {
    "player": "Jaylin Williams",
@@ -1550,46 +1550,46 @@
    "date": "2026-10-31T01:02Z"
   },
   {
-   "player": "Kevin Porter Jr.",
+   "player": "Izaiyah Nelson",
    "team": "Orlando Magic",
-   "status": "Day-To-Day",
-   "note": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning.",
-   "date": "2026-11-29T00:52Z"
-  },
-  {
-   "player": "Anthony Black",
-   "team": "Orlando Magic",
-   "status": "Day-To-Day",
-   "note": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-11-29T00:52Z"
+   "status": "Out",
+   "note": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
+   "date": "2026-11-29T18:13Z"
   },
   {
    "player": "Jonathan Isaac",
    "team": "Orlando Magic",
    "status": "Out",
-   "note": "Isaac (knee) is out for Sunday's game against the Wizards.",
-   "date": "2026-11-21T21:09Z"
-  },
-  {
-   "player": "Izaiyah Nelson",
-   "team": "Orlando Magic",
-   "status": "Out",
-   "note": "Head coach Sean Sweeney said Wednesday that Nelson (ankle) has been doing \"some on-court stuff,\" though Sweeney added that the work has been \"minimal,\" Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-11-18T17:25Z"
+   "note": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
+   "date": "2026-11-29T18:01Z"
   },
   {
    "player": "Noah Penda",
    "team": "Orlando Magic",
    "status": "Out",
-   "note": "Penda (hamstring) is making progress but remains without a timetable to return to game action, Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-11-14T17:33Z"
+   "note": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
+   "date": "2026-11-29T18:00Z"
   },
   {
    "player": "Paolo Banchero",
    "team": "Orlando Magic",
    "status": "Out",
-   "note": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
-   "date": "2026-10-24T16:47Z"
+   "note": "Banchero (ankle) has been ruled out for Sunday's game against Detroit.",
+   "date": "2026-11-29T17:58Z"
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "team": "Orlando Magic",
+   "status": "Out",
+   "note": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
+   "date": "2026-11-29T17:57Z"
+  },
+  {
+   "player": "Anthony Black",
+   "team": "Orlando Magic",
+   "status": "Day-To-Day",
+   "note": "Black (back soreness) is questionable to play Sunday's game against the Pistons.",
+   "date": "2026-11-29T17:55Z"
   },
   {
    "player": "Dean Wade",
@@ -1823,5 +1823,36 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Moritz Wagner",
+   "team": "Brooklyn Nets",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Kyrie Irving",
+   "team": "Dallas Mavericks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Zach Edey",
+   "team": "Memphis Grizzlies",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Rocco Zikarsky",
+   "team": "Minnesota Timberwolves",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "team": "Orlando Magic",
+   "from": "Day-To-Day",
+   "to": "Out"
+  }
+ ]
 }
