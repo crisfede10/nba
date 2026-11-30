@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:00:44.432830Z",
+ "updated": "2026-11-30T21:53:01.940478Z",
  "finished": [
   {
    "date": "2026-11-30T02:00Z",
@@ -281,9 +281,10 @@
    "awayName": "San Antonio Spurs",
    "hs": 0,
    "as": 0,
-   "pHome": 14.2,
+   "pHome": 20.2,
    "why": [
-    "Back-to-back: SA"
+    "Back-to-back: SA",
+    "Victor Wembanyama (Out, SA)"
    ]
   },
   {
@@ -295,11 +296,10 @@
    "awayName": "New Orleans Pelicans",
    "hs": 0,
    "as": 0,
-   "pHome": 44.1,
+   "pHome": 41.5,
    "why": [
     "Back-to-back: SAC",
-    "Back-to-back: NO",
-    "Zion Williamson (Day-To-Day, NO)"
+    "Back-to-back: NO"
    ]
   },
   {
@@ -1084,8 +1084,15 @@
    "player": "Mitchell Robinson",
    "team": "Boston Celtics",
    "status": "Out",
-   "note": "Robinson (illness) has been ruled out for Sunday's game against the Spurs, Zack Cox of the Boston Herald reports.",
-   "date": "2026-11-29T19:37Z"
+   "note": "Robinson (illness) is questionable for Monday's game against Dallas, Justin Turpin of WEEI.com reports.",
+   "date": "2026-11-30T19:29Z"
+  },
+  {
+   "player": "Paul George",
+   "team": "Boston Celtics",
+   "status": "Out",
+   "note": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
+   "date": "2026-11-30T19:22Z"
   },
   {
    "player": "Moritz Wagner",
@@ -1116,18 +1123,25 @@
    "date": "2026-11-08T22:31Z"
   },
   {
+   "player": "Leonard Miller",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "note": "Miller (hamstring) is listed as questionable for Tuesday's game against New York.",
+   "date": "2026-11-30T20:41Z"
+  },
+  {
    "player": "Norman Powell",
    "team": "Chicago Bulls",
    "status": "Out",
-   "note": "Powell (hamstring) is \"getting better\" but did not participate in Monday's practice, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-11-30T18:48Z"
+   "note": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
+   "date": "2026-11-30T20:39Z"
   },
   {
    "player": "Josh Giddey",
    "team": "Chicago Bulls",
    "status": "Day-To-Day",
-   "note": "Giddey (ankle) participated in Monday's practice, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-11-30T18:42Z"
+   "note": "Giddey (ankle) is listed as probable for Tuesday's game against New York.",
+   "date": "2026-11-30T20:36Z"
   },
   {
    "player": "Caleb Wilson",
@@ -1280,8 +1294,8 @@
    "player": "Stephen Curry",
    "team": "Golden State Warriors",
    "status": "Out",
-   "note": "Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.",
-   "date": "2026-11-30T04:27Z"
+   "note": "Curry is expected to join the Warriors in full practices at the end of the week and could return as soon as next Monday against the Pelicans, Nick Friedell of The Athletic reports.",
+   "date": "2026-11-30T20:31Z"
   },
   {
    "player": "Kristaps Porzingis",
@@ -1305,11 +1319,11 @@
    "date": "2026-10-16T16:11Z"
   },
   {
-   "player": "Steven Adams",
+   "player": "Isaiah Crawford",
    "team": "Houston Rockets",
    "status": "Out",
-   "note": "Adams (knee) won't play in Monday's game against the Lakers.",
-   "date": "2026-11-29T22:26Z"
+   "note": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
+   "date": "2026-11-30T19:10Z"
   },
   {
    "player": "Quenton Jackson",
@@ -1324,13 +1338,6 @@
    "status": "Out",
    "note": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
    "date": "2026-11-28T22:22Z"
-  },
-  {
-   "player": "Tyrese Haliburton",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "note": "The Pacers recalled Haliburton (hamstring) from the G League's Noblesville Boom on Friday, per the NBA G League transaction report.",
-   "date": "2026-11-28T15:24Z"
   },
   {
    "player": "Ben Sheppard",
@@ -1403,11 +1410,25 @@
    "date": "2026-11-07T17:24Z"
   },
   {
+   "player": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Jakucionis (ankle) has been ruled out for Monday's game against the Spurs.",
+   "date": "2026-11-30T19:36Z"
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "Milwaukee Bucks",
+   "status": "Day-To-Day",
+   "note": "Jaquez (ankle) has been downgraded to questionable for Monday's game against the Spurs.",
+   "date": "2026-11-30T19:32Z"
+  },
+  {
    "player": "Myles Turner",
    "team": "Milwaukee Bucks",
    "status": "Out",
-   "note": "Turner (knee) won't play in Monday's game against the Spurs.",
-   "date": "2026-11-29T22:48Z"
+   "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
+   "date": "2026-11-30T19:18Z"
   },
   {
    "player": "Rocco Zikarsky",
@@ -1445,18 +1466,32 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player": "Zion Williamson",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
-   "date": "2026-11-30T13:20Z"
-  },
-  {
    "player": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
    "status": "Out",
-   "note": "Mathurin (foot) has been ruled out for Sunday's game against Portland.",
-   "date": "2026-11-29T17:21Z"
+   "note": "Mathurin (foot) is probable for Monday's game against the Kings.",
+   "date": "2026-11-30T20:26Z"
+  },
+  {
+   "player": "Herbert Jones",
+   "team": "New Orleans Pelicans",
+   "status": "Out",
+   "note": "Jones (knee) has been ruled out for Monday's game against the Kings.",
+   "date": "2026-11-30T20:25Z"
+  },
+  {
+   "player": "Yves Missi",
+   "team": "New Orleans Pelicans",
+   "status": "Out",
+   "note": "Missi has been ruled out for Monday's game against the Kings due to left knee soreness.",
+   "date": "2026-11-30T20:24Z"
+  },
+  {
+   "player": "Trey Murphy III",
+   "team": "New Orleans Pelicans",
+   "status": "Out",
+   "note": "Murphy (knees) has been ruled out for Monday's game against the Kings.",
+   "date": "2026-11-30T20:21Z"
   },
   {
    "player": "Julian Reese",
@@ -1669,18 +1704,18 @@
    "date": "2026-08-24T20:23Z"
   },
   {
-   "player": "Zach LaVine",
-   "team": "Sacramento Kings",
-   "status": "Day-To-Day",
-   "note": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
-   "date": "2026-11-30T13:23Z"
-  },
-  {
    "player": "Maxime Raynaud",
    "team": "Sacramento Kings",
    "status": "Out",
-   "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Wednesday, Marc J. Spears of ESPN.com reports.",
-   "date": "2026-11-25T21:38Z"
+   "note": "Raynaud (knee) was recalled from the G League's Stockton Kings on Monday, James Ham of ESPN 1320 Sacramento reports.",
+   "date": "2026-11-30T21:10Z"
+  },
+  {
+   "player": "Zach LaVine",
+   "team": "Sacramento Kings",
+   "status": "Out",
+   "note": "LaVine (knee) has been ruled out for Monday's game against the Pelicans.",
+   "date": "2026-11-30T21:04Z"
   },
   {
    "player": "Ben Simmons",
@@ -1688,6 +1723,27 @@
    "status": "Out",
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21T04:22Z"
+  },
+  {
+   "player": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Johnson (knee) is questionable for Monday's game against Milwaukee due to left knee soreness.",
+   "date": "2026-11-30T19:41Z"
+  },
+  {
+   "player": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Harper (hip) has been ruled out for Monday's game against Milwaukee due to left hip external rotator management.",
+   "date": "2026-11-30T19:27Z"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Wembanyama (back) has been ruled out for Monday's game against Milwaukee.",
+   "date": "2026-11-30T19:27Z"
   },
   {
    "player": "Tobias Harris",
@@ -1702,6 +1758,13 @@
    "status": "Out",
    "note": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
    "date": "2026-10-05T21:43Z"
+  },
+  {
+   "player": "Allen Graves",
+   "team": "Toronto Raptors",
+   "status": "Day-To-Day",
+   "note": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports.",
+   "date": "2026-11-30T21:25Z"
   },
   {
    "player": "Kawhi Leonard",
@@ -1769,44 +1832,80 @@
  ],
  "changes": [
   {
-   "player": "Spencer Jones",
-   "team": "Denver Nuggets",
+   "player": "Paul George",
+   "team": "Boston Celtics",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Leonard Miller",
+   "team": "Chicago Bulls",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "team": "Houston Rockets",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "Milwaukee Bucks",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Herbert Jones",
+   "team": "New Orleans Pelicans",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Yves Missi",
+   "team": "New Orleans Pelicans",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Trey Murphy III",
+   "team": "New Orleans Pelicans",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Zach LaVine",
+   "team": "Sacramento Kings",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Aaron Gordon",
-   "team": "Denver Nuggets",
+   "player": "Keldon Johnson",
+   "team": "San Antonio Spurs",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "DeMar DeRozan",
-   "team": "Denver Nuggets",
+   "player": "Dylan Harper",
+   "team": "San Antonio Spurs",
    "from": "nuovo",
-   "to": "Day-To-Day"
+   "to": "Out"
   },
   {
-   "player": "Christian Braun",
-   "team": "Denver Nuggets",
+   "player": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
    "from": "nuovo",
-   "to": "Day-To-Day"
+   "to": "Out"
   },
   {
-   "player": "Jamal Murray",
-   "team": "Denver Nuggets",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Paul Reed",
-   "team": "Detroit Pistons",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Kevin Huerter",
-   "team": "Detroit Pistons",
+   "player": "Allen Graves",
+   "team": "Toronto Raptors",
    "from": "nuovo",
    "to": "Day-To-Day"
   }
