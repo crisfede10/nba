@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:08:51.311335Z",
+ "updated": "2026-11-30T15:58:55.860282Z",
  "finished": [
   {
    "date": "2026-11-30T02:00Z",
@@ -294,11 +294,11 @@
    "awayName": "New Orleans Pelicans",
    "hs": 0,
    "as": 0,
-   "pHome": 47.9,
+   "pHome": 44.1,
    "why": [
     "Back-to-back: SAC",
     "Back-to-back: NO",
-    "Zion Williamson (Out, NO)"
+    "Zion Williamson (Day-To-Day, NO)"
    ]
   },
   {
@@ -401,10 +401,10 @@
    "awayName": "Minnesota Timberwolves",
    "hs": 0,
    "as": 0,
-   "pHome": 48.6,
+   "pHome": 50.9,
    "why": [
-    "Deni Avdija (Day-To-Day, POR)",
-    "Damian Lillard (Out, POR)"
+    "Damian Lillard (Day-To-Day, POR)",
+    "Deni Avdija (Day-To-Day, POR)"
    ]
   },
   {
@@ -1298,9 +1298,9 @@
   {
    "player": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports.",
-   "date": "2026-11-29T21:02Z"
+   "date": "2026-11-30T13:22Z"
   },
   {
    "player": "Bradley Beal",
@@ -1319,9 +1319,9 @@
   {
    "player": "Zach Edey",
    "team": "Memphis Grizzlies",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Edey (ankle) has been ruled out for Sunday's game against the Lakers.",
-   "date": "2026-11-29T16:04Z"
+   "date": "2026-11-30T13:13Z"
   },
   {
    "player": "Scotty Pippen Jr.",
@@ -1366,6 +1366,13 @@
    "date": "2026-11-29T22:48Z"
   },
   {
+   "player": "LaMelo Ball",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Ball (ankle) is out for Sunday's game against the Kings.",
+   "date": "2026-11-30T13:23Z"
+  },
+  {
    "player": "Jaylen Clark",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -1378,13 +1385,6 @@
    "status": "Day-To-Day",
    "note": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat.",
    "date": "2026-11-29T16:43Z"
-  },
-  {
-   "player": "LaMelo Ball",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "note": "Ball (ankle) is out for Sunday's game against the Kings.",
-   "date": "2026-11-29T01:13Z"
   },
   {
    "player": "Donte DiVincenzo",
@@ -1403,9 +1403,9 @@
   {
    "player": "Zion Williamson",
    "team": "New Orleans Pelicans",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Williamson (thigh) is out for Sunday's game against the Trail Blazers.",
-   "date": "2026-11-29T22:07Z"
+   "date": "2026-11-30T13:20Z"
   },
   {
    "player": "Bennedict Mathurin",
@@ -1431,16 +1431,16 @@
   {
    "player": "Josh Hart",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hart (calf) won't play in Sunday's game against the Hawks.",
-   "date": "2026-11-29T21:11Z"
+   "date": "2026-11-30T13:19Z"
   },
   {
    "player": "Andre Drummond",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks.",
-   "date": "2026-11-28T23:00Z"
+   "date": "2026-11-30T13:19Z"
   },
   {
    "player": "Jaylin Williams",
@@ -1492,6 +1492,13 @@
    "date": "2026-10-31T01:02Z"
   },
   {
+   "player": "Kevin Porter Jr.",
+   "team": "Orlando Magic",
+   "status": "Day-To-Day",
+   "note": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
+   "date": "2026-11-30T13:18Z"
+  },
+  {
    "player": "Paolo Banchero",
    "team": "Orlando Magic",
    "status": "Out",
@@ -1518,13 +1525,6 @@
    "status": "Out",
    "note": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
    "date": "2026-11-29T18:00Z"
-  },
-  {
-   "player": "Kevin Porter Jr.",
-   "team": "Orlando Magic",
-   "status": "Out",
-   "note": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
-   "date": "2026-11-29T17:57Z"
   },
   {
    "player": "Dean Wade",
@@ -1576,6 +1576,27 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "note": "Williams (illness) is out for Sunday's game against the Pelicans.",
+   "date": "2026-11-30T13:21Z"
+  },
+  {
+   "player": "Damian Lillard",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "note": "Lillard (calf) is out for Sunday's game against the Pelicans.",
+   "date": "2026-11-30T13:21Z"
+  },
+  {
+   "player": "Yang Hansen",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "note": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
+   "date": "2026-11-30T13:21Z"
+  },
+  {
    "player": "Deni Avdija",
    "team": "Portland Trail Blazers",
    "status": "Day-To-Day",
@@ -1583,32 +1604,11 @@
    "date": "2026-11-30T00:56Z"
   },
   {
-   "player": "Robert Williams III",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Williams (illness) is out for Sunday's game against the Pelicans.",
-   "date": "2026-11-29T22:10Z"
-  },
-  {
    "player": "Chris Youngblood",
    "team": "Portland Trail Blazers",
    "status": "Out",
    "note": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans.",
    "date": "2026-11-29T19:20Z"
-  },
-  {
-   "player": "Yang Hansen",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans.",
-   "date": "2026-11-29T01:16Z"
-  },
-  {
-   "player": "Damian Lillard",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Lillard (calf) is out for Sunday's game against the Pelicans.",
-   "date": "2026-11-29T01:08Z"
   },
   {
    "player": "Vit Krejci",
@@ -1627,9 +1627,9 @@
   {
    "player": "Zach LaVine",
    "team": "Sacramento Kings",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "LaVine (knee) has been ruled out for Sunday's game against Minnesota.",
-   "date": "2026-11-29T19:50Z"
+   "date": "2026-11-30T13:23Z"
   },
   {
    "player": "Maxime Raynaud",
@@ -1676,9 +1676,9 @@
   {
    "player": "Svi Mykhailiuk",
    "team": "Utah Jazz",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix.",
-   "date": "2026-11-29T20:54Z"
+   "date": "2026-11-30T13:15Z"
   },
   {
    "player": "Lauri Markkanen",
@@ -1730,5 +1730,78 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Yanic Konan Niederhauser",
+   "team": "LA Clippers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Zach Edey",
+   "team": "Memphis Grizzlies",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "LaMelo Ball",
+   "team": "Minnesota Timberwolves",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Zion Williamson",
+   "team": "New Orleans Pelicans",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Josh Hart",
+   "team": "New York Knicks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Andre Drummond",
+   "team": "New York Knicks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "team": "Orlando Magic",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Damian Lillard",
+   "team": "Portland Trail Blazers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Yang Hansen",
+   "team": "Portland Trail Blazers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Zach LaVine",
+   "team": "Sacramento Kings",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Svi Mykhailiuk",
+   "team": "Utah Jazz",
+   "from": "Out",
+   "to": "Day-To-Day"
+  }
+ ]
 }
