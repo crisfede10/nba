@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-30T04:05:14.813748Z",
+ "updated": "2026-11-30T07:27:46.834395Z",
  "finished": [
+  {
+   "date": "2026-11-30T02:00Z",
+   "state": "post",
+   "home": "SAC",
+   "away": "MIN",
+   "homeName": "Sacramento Kings",
+   "awayName": "Minnesota Timberwolves",
+   "hs": 98,
+   "as": 116
+  },
   {
    "date": "2026-11-30T01:30Z",
    "state": "post",
@@ -190,31 +200,9 @@
    "awayName": "Dallas Mavericks",
    "hs": 109,
    "as": 113
-  },
-  {
-   "date": "2026-11-28T01:30Z",
-   "state": "post",
-   "home": "MIN",
-   "away": "MEM",
-   "homeName": "Minnesota Timberwolves",
-   "awayName": "Memphis Grizzlies",
-   "hs": 109,
-   "as": 114
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-11-30T02:00Z",
-   "state": "in",
-   "home": "SAC",
-   "away": "MIN",
-   "homeName": "Sacramento Kings",
-   "awayName": "Minnesota Timberwolves",
-   "hs": 75,
-   "as": 97,
-   "pHome": 13.9,
-   "why": []
-  },
   {
    "date": "2026-12-01T00:00Z",
    "state": "pre",
@@ -306,7 +294,7 @@
    "awayName": "New Orleans Pelicans",
    "hs": 0,
    "as": 0,
-   "pHome": 48.6,
+   "pHome": 47.9,
    "why": [
     "Back-to-back: SAC",
     "Back-to-back: NO",
@@ -413,7 +401,7 @@
    "awayName": "Minnesota Timberwolves",
    "hs": 0,
    "as": 0,
-   "pHome": 53.0,
+   "pHome": 48.6,
    "why": [
     "Deni Avdija (Day-To-Day, POR)",
     "Damian Lillard (Out, POR)"
@@ -473,6 +461,20 @@
    "as": 0,
    "pHome": 75.1,
    "why": []
+  },
+  {
+   "date": "2026-12-03T01:00Z",
+   "state": "pre",
+   "home": "MIL",
+   "away": "NY",
+   "homeName": "Milwaukee Bucks",
+   "awayName": "New York Knicks",
+   "hs": 0,
+   "as": 0,
+   "pHome": 30.4,
+   "why": [
+    "Back-to-back: NY"
+   ]
   }
  ],
  "defense": [
@@ -501,20 +503,20 @@
    "rank": 4
   },
   {
-   "team": "SA",
-   "allowed": 104.6,
-   "games": 7,
+   "team": "MIN",
+   "allowed": 104.2,
+   "games": 8,
    "rank": 5
   },
   {
-   "team": "BOS",
-   "allowed": 104.9,
+   "team": "SA",
+   "allowed": 104.6,
    "games": 7,
    "rank": 6
   },
   {
-   "team": "MIN",
-   "allowed": 105.1,
+   "team": "BOS",
+   "allowed": 104.9,
    "games": 7,
    "rank": 7
   },
@@ -610,8 +612,8 @@
   },
   {
    "team": "SAC",
-   "allowed": 116.4,
-   "games": 5,
+   "allowed": 116.3,
+   "games": 6,
    "rank": 23
   },
   {
@@ -749,7 +751,7 @@
    "next": {
     "team": "SA",
     "date": "2026-12-01T01:00Z",
-    "rank": 5,
+    "rank": 6,
     "allowed": 104.6,
     "home": true
    }
@@ -792,6 +794,24 @@
    }
   },
   {
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "avg": 30.3,
+   "games": 3,
+   "last": [
+    30,
+    27,
+    34
+   ],
+   "next": {
+    "team": "POR",
+    "date": "2026-12-02T04:00Z",
+    "rank": 8,
+    "allowed": 106.0,
+    "home": false
+   }
+  },
+  {
    "player": "Jaden McDaniels",
    "team": "MIN",
    "avg": 30.3,
@@ -802,10 +822,10 @@
     32
    ],
    "next": {
-    "team": "SAC",
-    "date": "2026-11-30T02:00Z",
-    "rank": 23,
-    "allowed": 116.4,
+    "team": "POR",
+    "date": "2026-12-02T04:00Z",
+    "rank": 8,
+    "allowed": 106.0,
     "home": false
    }
   },
@@ -827,25 +847,6 @@
     "rank": 16,
     "allowed": 111.0,
     "home": false
-   }
-  },
-  {
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "avg": 29.8,
-   "games": 4,
-   "last": [
-    33,
-    28,
-    24,
-    34
-   ],
-   "next": {
-    "team": "BOS",
-    "date": "2026-12-01T01:00Z",
-    "rank": 6,
-    "allowed": 104.9,
-    "home": true
    }
   }
  ],
@@ -967,15 +968,15 @@
      "l": 5
     },
     {
-     "team": "Memphis Grizzlies",
-     "abbr": "MEM",
+     "team": "Minnesota Timberwolves",
+     "abbr": "MIN",
      "w": 15,
      "l": 6
     },
     {
-     "team": "Minnesota Timberwolves",
-     "abbr": "MIN",
-     "w": 14,
+     "team": "Memphis Grizzlies",
+     "abbr": "MEM",
+     "w": 15,
      "l": 6
     },
     {
@@ -1036,7 +1037,7 @@
      "team": "Sacramento Kings",
      "abbr": "SAC",
      "w": 2,
-     "l": 16
+     "l": 17
     }
    ]
   }
@@ -1235,8 +1236,8 @@
    "player": "Stephen Curry",
    "team": "Golden State Warriors",
    "status": "Out",
-   "note": "Curry (abdomen/oblique) has been ruled out for each of the Warriors' next three games, Anthony Slater of ESPN.com reports",
-   "date": "2026-11-28T00:47Z"
+   "note": "Curry (abdomen) told reporters he expects to return to play next week, Brett Siegel of ClutchPoints.com reports.",
+   "date": "2026-11-30T04:27Z"
   },
   {
    "player": "Kristaps Porzingis",
@@ -1729,12 +1730,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Spencer Jones",
-   "team": "Denver Nuggets",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
