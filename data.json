@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-01T04:57:47.602887Z",
+ "updated": "2026-12-01T08:22:40.998876Z",
  "finished": [
+  {
+   "date": "2026-12-01T03:00Z",
+   "state": "post",
+   "home": "SAC",
+   "away": "NO",
+   "homeName": "Sacramento Kings",
+   "awayName": "New Orleans Pelicans",
+   "hs": 105,
+   "as": 113
+  },
   {
    "date": "2026-12-01T01:00Z",
    "state": "post",
@@ -190,35 +200,9 @@
    "awayName": "Indiana Pacers",
    "hs": 108,
    "as": 107
-  },
-  {
-   "date": "2026-11-28T23:00Z",
-   "state": "post",
-   "home": "CHA",
-   "away": "BKN",
-   "homeName": "Charlotte Hornets",
-   "awayName": "Brooklyn Nets",
-   "hs": 116,
-   "as": 118
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-01T03:00Z",
-   "state": "in",
-   "home": "SAC",
-   "away": "NO",
-   "homeName": "Sacramento Kings",
-   "awayName": "New Orleans Pelicans",
-   "hs": 80,
-   "as": 85,
-   "pHome": 42.5,
-   "why": [
-    "Back-to-back: SAC",
-    "Back-to-back: NO",
-    "Trey Murphy III (Day-To-Day, NO)"
-   ]
-  },
   {
    "date": "2026-12-02T00:00Z",
    "state": "pre",
@@ -404,10 +388,8 @@
    "awayName": "Los Angeles Lakers",
    "hs": 0,
    "as": 0,
-   "pHome": 20.2,
-   "why": [
-    "Trey Murphy III (Day-To-Day, NO)"
-   ]
+   "pHome": 23.9,
+   "why": []
   },
   {
    "date": "2026-12-03T01:00Z",
@@ -460,7 +442,7 @@
    "awayName": "Sacramento Kings",
    "hs": 0,
    "as": 0,
-   "pHome": 80.5,
+   "pHome": 81.7,
    "why": [
     "Back-to-back: PHX"
    ]
@@ -478,6 +460,20 @@
    "why": [
     "Back-to-back: LAC",
     "Back-to-back: MIN"
+   ]
+  },
+  {
+   "date": "2026-12-04T00:30Z",
+   "state": "pre",
+   "home": "MIA",
+   "away": "WSH",
+   "homeName": "Miami Heat",
+   "awayName": "Washington Wizards",
+   "hs": 0,
+   "as": 0,
+   "pHome": 77.9,
+   "why": [
+    "Giannis Antetokounmpo (Day-To-Day, MIA)"
    ]
   }
  ],
@@ -597,38 +593,38 @@
    "rank": 19
   },
   {
+   "team": "NO",
+   "allowed": 115.1,
+   "games": 7,
+   "rank": 20
+  },
+  {
    "team": "LAC",
    "allowed": 115.3,
    "games": 7,
-   "rank": 20
+   "rank": 21
   },
   {
    "team": "MIA",
    "allowed": 115.6,
    "games": 5,
-   "rank": 21
+   "rank": 22
   },
   {
    "team": "PHI",
    "allowed": 115.8,
    "games": 6,
-   "rank": 22
+   "rank": 23
   },
   {
    "team": "SAC",
-   "allowed": 116.3,
-   "games": 6,
-   "rank": 23
+   "allowed": 115.9,
+   "games": 7,
+   "rank": 24
   },
   {
    "team": "IND",
    "allowed": 116.5,
-   "games": 6,
-   "rank": 24
-  },
-  {
-   "team": "NO",
-   "allowed": 116.8,
    "games": 6,
    "rank": 25
   },
@@ -753,7 +749,7 @@
    "next": {
     "team": "PHI",
     "date": "2026-12-03T00:00Z",
-    "rank": 22,
+    "rank": 23,
     "allowed": 115.8,
     "home": false
    }
@@ -825,7 +821,7 @@
    "next": {
     "team": "MIA",
     "date": "2026-12-04T00:30Z",
-    "rank": 21,
+    "rank": 22,
     "allowed": 115.6,
     "home": false
    }
@@ -1017,7 +1013,7 @@
     {
      "team": "New Orleans Pelicans",
      "abbr": "NO",
-     "w": 6,
+     "w": 7,
      "l": 15
     },
     {
@@ -1036,7 +1032,7 @@
      "team": "Sacramento Kings",
      "abbr": "SAC",
      "w": 2,
-     "l": 17
+     "l": 18
     }
    ]
   }
@@ -1318,9 +1314,9 @@
   {
    "player": "Isaiah Crawford",
    "team": "Houston Rockets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Crawford (knee) has been ruled out for Monday's game against the Lakers due to a left knee hyperextension.",
-   "date": "2026-11-30T19:10Z"
+   "date": "2026-12-01T06:07Z"
   },
   {
    "player": "T.J. McConnell",
@@ -1829,92 +1825,8 @@
  ],
  "changes": [
   {
-   "player": "Paul George",
-   "team": "Boston Celtics",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Caleb Martin",
-   "team": "Dallas Mavericks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jamal Murray",
-   "team": "Denver Nuggets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Aaron Gordon",
-   "team": "Denver Nuggets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "DeMar DeRozan",
-   "team": "Denver Nuggets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Christian Braun",
-   "team": "Denver Nuggets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Paul Reed",
-   "team": "Detroit Pistons",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Kevin Huerter",
-   "team": "Detroit Pistons",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "team": "Milwaukee Bucks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Yves Missi",
-   "team": "New Orleans Pelicans",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Trey Murphy III",
-   "team": "New Orleans Pelicans",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Herbert Jones",
-   "team": "New Orleans Pelicans",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Victor Wembanyama",
-   "team": "San Antonio Spurs",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Dylan Harper",
-   "team": "San Antonio Spurs",
+   "player": "Isaiah Crawford",
+   "team": "Houston Rockets",
    "from": "Out",
    "to": "Day-To-Day"
   }
