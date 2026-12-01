@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:54:18.630686Z",
+ "updated": "2026-12-01T22:39:33.714832Z",
  "finished": [
   {
    "date": "2026-12-01T03:00Z",
@@ -212,8 +212,10 @@
    "awayName": "Indiana Pacers",
    "hs": 0,
    "as": 0,
-   "pHome": 68.1,
-   "why": []
+   "pHome": 67.0,
+   "why": [
+    "James Harden (Day-To-Day, CLE)"
+   ]
   },
   {
    "date": "2026-12-02T00:00Z",
@@ -336,10 +338,9 @@
    "awayName": "Denver Nuggets",
    "hs": 0,
    "as": 0,
-   "pHome": 67.6,
+   "pHome": 65.3,
    "why": [
-    "Back-to-back: PHI",
-    "Jamal Murray (Day-To-Day, DEN)"
+    "Back-to-back: PHI"
    ]
   },
   {
@@ -1083,13 +1084,6 @@
    "date": "2026-09-21T19:50Z"
   },
   {
-   "player": "Paul George",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "note": "George (rest) has been ruled out for Monday's game against the Mavericks, Justin Turpin of WEEI.com reports.",
-   "date": "2026-12-01T04:24Z"
-  },
-  {
    "player": "Moritz Wagner",
    "team": "Brooklyn Nets",
    "status": "Out",
@@ -1137,6 +1131,13 @@
    "status": "Out",
    "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
    "date": "2026-11-12T21:35Z"
+  },
+  {
+   "player": "James Harden",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "note": "Harden (illness) is listed as questionable for Tuesday's game against the Pacers.",
+   "date": "2026-12-01T22:09Z"
   },
   {
    "player": "Norchad Omier",
@@ -1195,53 +1196,39 @@
    "date": "2026-11-26T23:53Z"
   },
   {
-   "player": "Spencer Jones",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "note": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
-   "date": "2026-12-01T14:46Z"
-  },
-  {
-   "player": "Jamal Murray",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "note": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01T04:09Z"
-  },
-  {
-   "player": "Aaron Gordon",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "note": "Gordon (knee/rest) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01T04:09Z"
-  },
-  {
-   "player": "DeMar DeRozan",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "note": "DeRozan (back) has been ruled out for Monday's game against Detroit, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01T04:09Z"
-  },
-  {
    "player": "Christian Braun",
    "team": "Denver Nuggets",
    "status": "Day-To-Day",
-   "note": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
-   "date": "2026-12-01T04:09Z"
+   "note": "Braun (illness) is listed as questionable for Wednesday's game versus Philadelphia.",
+   "date": "2026-12-01T22:13Z"
+  },
+  {
+   "player": "Spencer Jones",
+   "team": "Denver Nuggets",
+   "status": "Out",
+   "note": "Jones (thumb) has been ruled out for Wednesday's game against the 76ers.",
+   "date": "2026-12-01T22:08Z"
+  },
+  {
+   "player": "Cade Cunningham",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "note": "Cunningham (knee) is listed as questionable for Wednesday's game versus Memphis.",
+   "date": "2026-12-01T22:22Z"
   },
   {
    "player": "Paul Reed",
    "team": "Detroit Pistons",
    "status": "Day-To-Day",
-   "note": "Reed (wrist) has been ruled out for Monday's game against the Nuggets.",
-   "date": "2026-12-01T04:20Z"
+   "note": "Reed (wrist) is questionable for Wednesday's game against the Grizzlies.",
+   "date": "2026-12-01T22:22Z"
   },
   {
    "player": "Kevin Huerter",
    "team": "Detroit Pistons",
    "status": "Day-To-Day",
-   "note": "Huerter (calf) is out for Monday's meeting with the Nuggets.",
-   "date": "2026-12-01T04:19Z"
+   "note": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies.",
+   "date": "2026-12-01T22:22Z"
   },
   {
    "player": "Jalen Duren",
@@ -1249,13 +1236,6 @@
    "status": "Out",
    "note": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets.",
    "date": "2026-11-30T18:25Z"
-  },
-  {
-   "player": "Cade Cunningham",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "note": "Cunningham (knee) has been ruled out for Monday's game against Denver.",
-   "date": "2026-11-30T18:20Z"
   },
   {
    "player": "Ebuka Okorie",
@@ -1601,13 +1581,6 @@
    "date": "2026-10-31T01:02Z"
   },
   {
-   "player": "Kevin Porter Jr.",
-   "team": "Orlando Magic",
-   "status": "Day-To-Day",
-   "note": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning.",
-   "date": "2026-11-30T13:18Z"
-  },
-  {
    "player": "Paolo Banchero",
    "team": "Orlando Magic",
    "status": "Out",
@@ -1671,18 +1644,18 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "note": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+   "date": "2026-12-01T21:03Z"
+  },
+  {
    "player": "Chris Youngblood",
    "team": "Portland Trail Blazers",
    "status": "Out",
    "note": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves.",
    "date": "2026-12-01T00:28Z"
-  },
-  {
-   "player": "Robert Williams III",
-   "team": "Portland Trail Blazers",
-   "status": "Day-To-Day",
-   "note": "Williams (illness) is questionable for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01T00:24Z"
   },
   {
    "player": "Yang Hansen",
@@ -1841,44 +1814,20 @@
  ],
  "changes": [
   {
-   "player": "Nickeil Alexander-Walker",
-   "team": "Atlanta Hawks",
+   "player": "James Harden",
+   "team": "Cleveland Cavaliers",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Norchad Omier",
-   "team": "Cleveland Cavaliers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Isaiah Crawford",
-   "team": "Houston Rockets",
+   "player": "Spencer Jones",
+   "team": "Denver Nuggets",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Fred VanVleet",
-   "team": "Houston Rockets",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LA Clippers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Josh Hart",
-   "team": "New York Knicks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "New York Knicks",
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
    "from": "Day-To-Day",
    "to": "Out"
   }
