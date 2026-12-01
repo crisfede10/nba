@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:00:18.120844Z",
+ "updated": "2026-12-01T16:53:06.180191Z",
  "finished": [
   {
    "date": "2026-12-01T03:00Z",
@@ -1186,6 +1186,13 @@
    "date": "2026-11-26T23:53Z"
   },
   {
+   "player": "Spencer Jones",
+   "team": "Denver Nuggets",
+   "status": "Day-To-Day",
+   "note": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
+   "date": "2026-12-01T14:46Z"
+  },
+  {
    "player": "Jamal Murray",
    "team": "Denver Nuggets",
    "status": "Day-To-Day",
@@ -1212,13 +1219,6 @@
    "status": "Day-To-Day",
    "note": "Braun (illness) has been ruled out for Monday's game against the Pistons, Bennett Durando of The Denver Post reports.",
    "date": "2026-12-01T04:09Z"
-  },
-  {
-   "player": "Spencer Jones",
-   "team": "Denver Nuggets",
-   "status": "Out",
-   "note": "Jones (thumb) has been ruled out for Monday's game at Detroit.",
-   "date": "2026-11-30T18:32Z"
   },
   {
    "player": "Paul Reed",
@@ -1310,6 +1310,13 @@
    "status": "Out",
    "note": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
    "date": "2026-10-16T16:11Z"
+  },
+  {
+   "player": "Fred VanVleet",
+   "team": "Houston Rockets",
+   "status": "Day-To-Day",
+   "note": "VanVleet finished Saturday's 131-93 victory over the 76ers with 13 points (5-10 FG, 3-5 3Pt), three rebounds, three assists, one block and one steal over 23 minutes.",
+   "date": "2026-12-01T14:42Z"
   },
   {
    "player": "Isaiah Crawford",
@@ -1823,5 +1830,18 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Spencer Jones",
+   "team": "Denver Nuggets",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Fred VanVleet",
+   "team": "Houston Rockets",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  }
+ ]
 }
