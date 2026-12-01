@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:22:40.998876Z",
+ "updated": "2026-12-01T11:16:24.604054Z",
  "finished": [
   {
    "date": "2026-12-01T03:00Z",
@@ -1823,12 +1823,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Isaiah Crawford",
-   "team": "Houston Rockets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
