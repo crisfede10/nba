@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-02T05:02:19.641249Z",
+ "updated": "2026-12-02T08:17:25.880670Z",
  "finished": [
+  {
+   "date": "2026-12-02T04:00Z",
+   "state": "post",
+   "home": "POR",
+   "away": "MIN",
+   "homeName": "Portland Trail Blazers",
+   "awayName": "Minnesota Timberwolves",
+   "hs": 104,
+   "as": 113
+  },
+  {
+   "date": "2026-12-02T03:00Z",
+   "state": "post",
+   "home": "GS",
+   "away": "UTAH",
+   "homeName": "Golden State Warriors",
+   "awayName": "Utah Jazz",
+   "hs": 110,
+   "as": 114
+  },
   {
    "date": "2026-12-02T02:00Z",
    "state": "post",
@@ -180,57 +200,9 @@
    "awayName": "Atlanta Hawks",
    "hs": 108,
    "as": 132
-  },
-  {
-   "date": "2026-11-29T23:00Z",
-   "state": "post",
-   "home": "DET",
-   "away": "ORL",
-   "homeName": "Detroit Pistons",
-   "awayName": "Orlando Magic",
-   "hs": 101,
-   "as": 108
-  },
-  {
-   "date": "2026-11-29T22:00Z",
-   "state": "post",
-   "home": "UTAH",
-   "away": "PHX",
-   "homeName": "Utah Jazz",
-   "awayName": "Phoenix Suns",
-   "hs": 112,
-   "as": 105
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-02T03:00Z",
-   "state": "in",
-   "home": "GS",
-   "away": "UTAH",
-   "homeName": "Golden State Warriors",
-   "awayName": "Utah Jazz",
-   "hs": 78,
-   "as": 88,
-   "pHome": 81.4,
-   "why": [
-    "Svi Mykhailiuk (Out, UTAH)"
-   ]
-  },
-  {
-   "date": "2026-12-02T04:00Z",
-   "state": "in",
-   "home": "POR",
-   "away": "MIN",
-   "homeName": "Portland Trail Blazers",
-   "awayName": "Minnesota Timberwolves",
-   "hs": 47,
-   "as": 49,
-   "pHome": 52.9,
-   "why": [
-    "Damian Lillard (Out, POR)"
-   ]
-  },
   {
    "date": "2026-12-03T00:00Z",
    "state": "pre",
@@ -345,11 +317,10 @@
    "awayName": "Toronto Raptors",
    "hs": 0,
    "as": 0,
-   "pHome": 82.6,
+   "pHome": 79.5,
    "why": [
     "Stephon Castle (Out, SA)",
-    "Back-to-back: TOR",
-    "Scottie Barnes (Day-To-Day, TOR)"
+    "Back-to-back: TOR"
    ]
   },
   {
@@ -375,7 +346,7 @@
    "awayName": "Minnesota Timberwolves",
    "hs": 0,
    "as": 0,
-   "pHome": 19.2,
+   "pHome": 18.4,
    "why": [
     "Back-to-back: LAC",
     "Back-to-back: MIN"
@@ -416,11 +387,8 @@
    "awayName": "Utah Jazz",
    "hs": 0,
    "as": 0,
-   "pHome": 90.3,
-   "why": [
-    "Damian Lillard (Out, POR)",
-    "Svi Mykhailiuk (Out, UTAH)"
-   ]
+   "pHome": 87.1,
+   "why": []
   },
   {
    "date": "2026-12-05T00:00Z",
@@ -469,10 +437,8 @@
    "awayName": "Memphis Grizzlies",
    "hs": 0,
    "as": 0,
-   "pHome": 60.9,
-   "why": [
-    "Damian Lillard (Out, POR)"
-   ]
+   "pHome": 60.0,
+   "why": []
   }
  ],
  "defense": [
@@ -502,8 +468,8 @@
   },
   {
    "team": "MIN",
-   "allowed": 105.2,
-   "games": 6,
+   "allowed": 105.0,
+   "games": 7,
    "rank": 5
   },
   {
@@ -514,8 +480,8 @@
   },
   {
    "team": "POR",
-   "allowed": 106.0,
-   "games": 6,
+   "allowed": 107.0,
+   "games": 7,
    "rank": 7
   },
   {
@@ -561,20 +527,20 @@
    "rank": 14
   },
   {
-   "team": "GS",
-   "allowed": 109.7,
-   "games": 6,
-   "rank": 15
-  },
-  {
    "team": "UTAH",
    "allowed": 109.7,
-   "games": 6,
-   "rank": 16
+   "games": 7,
+   "rank": 15
   },
   {
    "team": "LAC",
    "allowed": 109.9,
+   "games": 7,
+   "rank": 16
+  },
+  {
+   "team": "GS",
+   "allowed": 110.3,
    "games": 7,
    "rank": 17
   },
@@ -818,10 +784,10 @@
     34
    ],
    "next": {
-    "team": "POR",
-    "date": "2026-12-02T04:00Z",
-    "rank": 7,
-    "allowed": 106.0,
+    "team": "LAC",
+    "date": "2026-12-03T03:30Z",
+    "rank": 16,
+    "allowed": 109.9,
     "home": false
    }
   },
@@ -836,10 +802,10 @@
     32
    ],
    "next": {
-    "team": "POR",
-    "date": "2026-12-02T04:00Z",
-    "rank": 7,
-    "allowed": 106.0,
+    "team": "LAC",
+    "date": "2026-12-03T03:30Z",
+    "rank": 16,
+    "allowed": 109.9,
     "home": false
    }
   }
@@ -964,19 +930,19 @@
     {
      "team": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "w": 15,
-     "l": 6
-    },
-    {
-     "team": "Portland Trail Blazers",
-     "abbr": "POR",
-     "w": 14,
+     "w": 16,
      "l": 6
     },
     {
      "team": "Memphis Grizzlies",
      "abbr": "MEM",
      "w": 15,
+     "l": 7
+    },
+    {
+     "team": "Portland Trail Blazers",
+     "abbr": "POR",
+     "w": 14,
      "l": 7
     },
     {
@@ -992,14 +958,14 @@
      "l": 8
     },
     {
-     "team": "Golden State Warriors",
-     "abbr": "GS",
-     "w": 11,
-     "l": 9
-    },
-    {
      "team": "Oklahoma City Thunder",
      "abbr": "OKC",
+     "w": 11,
+     "l": 10
+    },
+    {
+     "team": "Golden State Warriors",
+     "abbr": "GS",
      "w": 11,
      "l": 10
     },
@@ -1024,7 +990,7 @@
     {
      "team": "Utah Jazz",
      "abbr": "UTAH",
-     "w": 4,
+     "w": 5,
      "l": 17
     },
     {
@@ -1668,13 +1634,6 @@
    "date": "2026-10-05T21:43Z"
   },
   {
-   "player": "Scottie Barnes",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "note": "Barnes totaled 41 points (16-29 FG, 2-5 3Pt, 7-8 FT), 10 rebounds, four assists and a block in 37 minutes during Sunday's 118-105 win over the Nuggets.",
-   "date": "2026-12-02T03:33Z"
-  },
-  {
    "player": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "status": "Out",
@@ -1745,24 +1704,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Tyrese Haliburton",
-   "team": "Indiana Pacers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Scottie Barnes",
-   "team": "Toronto Raptors",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Josh Green",
-   "team": "Utah Jazz",
-   "from": "nuovo",
-   "to": "Out"
-  }
- ]
+ "changes": []
 }
