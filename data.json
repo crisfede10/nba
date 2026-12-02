@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:02:55.382566Z",
+ "updated": "2026-12-02T16:58:41.524612Z",
  "finished": [
   {
    "date": "2026-12-02T04:00Z",
@@ -373,9 +373,9 @@
    "awayName": "Cleveland Cavaliers",
    "hs": 0,
    "as": 0,
-   "pHome": 67.3,
+   "pHome": 66.0,
    "why": [
-    "James Harden (Out, CLE)"
+    "James Harden (Day-To-Day, CLE)"
    ]
   },
   {
@@ -1069,9 +1069,9 @@
   {
    "player": "Leonard Miller",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
-   "date": "2026-12-01T23:18Z"
+   "date": "2026-12-02T14:57Z"
   },
   {
    "player": "Norman Powell",
@@ -1090,9 +1090,9 @@
   {
    "player": "James Harden",
    "team": "Cleveland Cavaliers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Harden (illness) is out for Tuesday's game against Indiana, Scott Agness of FieldhouseFiles.com reports.",
-   "date": "2026-12-01T23:12Z"
+   "date": "2026-12-02T14:55Z"
   },
   {
    "player": "Norchad Omier",
@@ -1242,18 +1242,25 @@
    "date": "2026-10-16T16:11Z"
   },
   {
-   "player": "Isaiah Crawford",
-   "team": "Houston Rockets",
-   "status": "Out",
-   "note": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "date": "2026-12-01T19:05Z"
-  },
-  {
    "player": "Fred VanVleet",
    "team": "Houston Rockets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "date": "2026-12-01T19:02Z"
+   "date": "2026-12-02T14:57Z"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "team": "Houston Rockets",
+   "status": "Day-To-Day",
+   "note": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
+   "date": "2026-12-02T14:57Z"
+  },
+  {
+   "player": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
+   "date": "2026-12-02T15:24Z"
   },
   {
    "player": "Tyrese Haliburton",
@@ -1261,13 +1268,6 @@
    "status": "Out",
    "note": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports.",
    "date": "2026-12-02T03:33Z"
-  },
-  {
-   "player": "Johnny Furphy",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "note": "The Pacers assigned Furphy (knee) to the Noblesville Boom for the second time in four days, Scott Agness of FieldhouseFiles.com reports.",
-   "date": "2026-11-28T22:22Z"
   },
   {
    "player": "Ben Sheppard",
@@ -1279,9 +1279,9 @@
   {
    "player": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-01T19:05Z"
+   "date": "2026-12-02T14:57Z"
   },
   {
    "player": "Bradley Beal",
@@ -1307,9 +1307,9 @@
   {
    "player": "Zach Edey",
    "team": "Memphis Grizzlies",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Edey (ankle) has been ruled out for Tuesday's game against the 76ers.",
-   "date": "2026-11-30T22:24Z"
+   "date": "2026-12-02T14:55Z"
   },
   {
    "player": "Scotty Pippen Jr.",
@@ -1347,11 +1347,11 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player": "Kasparas Jakucionis",
+   "player": "Cormac Ryan",
    "team": "Milwaukee Bucks",
-   "status": "Out",
-   "note": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks.",
-   "date": "2026-12-02T00:00Z"
+   "status": "Day-To-Day",
+   "note": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
+   "date": "2026-12-02T16:01Z"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -1371,8 +1371,8 @@
    "player": "LaMelo Ball",
    "team": "Minnesota Timberwolves",
    "status": "Out",
-   "note": "Ball (ankle) is out for Tuesday's game against Portland.",
-   "date": "2026-11-30T22:49Z"
+   "note": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
+   "date": "2026-12-02T15:51Z"
   },
   {
    "player": "Jaylen Clark",
@@ -1394,6 +1394,13 @@
    "status": "Out",
    "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "date": "2026-10-29T18:33Z"
+  },
+  {
+   "player": "Malik Dia",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "note": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
+   "date": "2026-12-02T15:47Z"
   },
   {
    "player": "Yves Missi",
@@ -1440,16 +1447,16 @@
   {
    "player": "Josh Hart",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hart (calf) is out for Tuesday's game against the Bulls.",
-   "date": "2026-12-01T18:42Z"
+   "date": "2026-12-02T14:56Z"
   },
   {
    "player": "Jordan Clarkson",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Clarkson (foot) has been ruled out for Tuesday's game against Chicago.",
-   "date": "2026-12-01T18:24Z"
+   "date": "2026-12-02T14:56Z"
   },
   {
    "player": "Andre Drummond",
@@ -1550,25 +1557,25 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "note": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
+   "date": "2026-12-02T14:58Z"
+  },
+  {
+   "player": "Yang Hansen",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "note": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
+   "date": "2026-12-02T14:58Z"
+  },
+  {
    "player": "Chris Youngblood",
    "team": "Portland Trail Blazers",
    "status": "Out",
    "note": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves.",
    "date": "2026-12-02T02:18Z"
-  },
-  {
-   "player": "Robert Williams III",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Williams (illness) is out for Tuesday's game against the Timberwolves.",
-   "date": "2026-12-01T21:03Z"
-  },
-  {
-   "player": "Yang Hansen",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Hansen (ankle) is out for Tuesday's game versus the Timberwolves.",
-   "date": "2026-12-01T00:23Z"
   },
   {
    "player": "Damian Lillard",
@@ -1648,18 +1655,18 @@
    "date": "2026-12-02T00:20Z"
   },
   {
-   "player": "Josh Green",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "note": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
-   "date": "2026-12-02T03:43Z"
-  },
-  {
    "player": "Svi Mykhailiuk",
    "team": "Utah Jazz",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State.",
-   "date": "2026-12-01T01:11Z"
+   "date": "2026-12-02T14:59Z"
+  },
+  {
+   "player": "Josh Green",
+   "team": "Utah Jazz",
+   "status": "Day-To-Day",
+   "note": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes.",
+   "date": "2026-12-02T14:57Z"
   },
   {
    "player": "Lauri Markkanen",
@@ -1704,5 +1711,90 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Leonard Miller",
+   "team": "Chicago Bulls",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "James Harden",
+   "team": "Cleveland Cavaliers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Fred VanVleet",
+   "team": "Houston Rockets",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "team": "Houston Rockets",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "team": "LA Clippers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Zach Edey",
+   "team": "Memphis Grizzlies",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Cormac Ryan",
+   "team": "Milwaukee Bucks",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Malik Dia",
+   "team": "New Orleans Pelicans",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Josh Hart",
+   "team": "New York Knicks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "team": "New York Knicks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Yang Hansen",
+   "team": "Portland Trail Blazers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Svi Mykhailiuk",
+   "team": "Utah Jazz",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Josh Green",
+   "team": "Utah Jazz",
+   "from": "Out",
+   "to": "Day-To-Day"
+  }
+ ]
 }
