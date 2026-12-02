@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:52:18.123085Z",
+ "updated": "2026-12-02T22:46:15.473835Z",
  "finished": [
   {
    "date": "2026-12-02T04:00Z",
@@ -226,11 +226,11 @@
    "awayName": "Denver Nuggets",
    "hs": 0,
    "as": 0,
-   "pHome": 61.3,
+   "pHome": 58.8,
    "why": [
     "Back-to-back: PHI",
-    "Joel Embiid (Out, PHI)",
-    "LeBron James (Day-To-Day, PHI)"
+    "LeBron James (Out, PHI)",
+    "Joel Embiid (Out, PHI)"
    ]
   },
   {
@@ -403,10 +403,10 @@
    "awayName": "Philadelphia 76ers",
    "hs": 0,
    "as": 0,
-   "pHome": 63.4,
+   "pHome": 65.7,
    "why": [
-    "Joel Embiid (Out, PHI)",
-    "LeBron James (Day-To-Day, PHI)"
+    "LeBron James (Out, PHI)",
+    "Joel Embiid (Out, PHI)"
    ]
   },
   {
@@ -1077,15 +1077,15 @@
    "player": "Leonard Miller",
    "team": "Chicago Bulls",
    "status": "Day-To-Day",
-   "note": "Miller (hamstring) is out for Tuesday's game against the Knicks.",
-   "date": "2026-12-02T14:57Z"
+   "note": "Miller (hamstring) is questionable for Thursday's game against the Cavaliers.",
+   "date": "2026-12-02T20:21Z"
   },
   {
    "player": "Norman Powell",
    "team": "Chicago Bulls",
    "status": "Out",
-   "note": "Powell (hamstring) has been ruled out for Tuesday's game against the Knicks.",
-   "date": "2026-11-30T20:39Z"
+   "note": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
+   "date": "2026-12-02T20:19Z"
   },
   {
    "player": "Caleb Wilson",
@@ -1179,18 +1179,18 @@
    "date": "2026-12-01T22:08Z"
   },
   {
+   "player": "Jalen Duren",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "note": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports.",
+   "date": "2026-12-02T20:03Z"
+  },
+  {
    "player": "Cade Cunningham",
    "team": "Detroit Pistons",
    "status": "Out",
    "note": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis.",
    "date": "2026-12-02T18:05Z"
-  },
-  {
-   "player": "Jalen Duren",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "note": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies.",
-   "date": "2026-12-01T23:53Z"
   },
   {
    "player": "Paul Reed",
@@ -1293,9 +1293,23 @@
   {
    "player": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
+   "status": "Out",
+   "note": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
+   "date": "2026-12-02T21:23Z"
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "LA Clippers",
    "status": "Day-To-Day",
-   "note": "Niederhauser (toe) has been downgraded to out for Tuesday's game against the Suns, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-02T14:57Z"
+   "note": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports.",
+   "date": "2026-12-02T21:20Z"
+  },
+  {
+   "player": "Brandon Ingram",
+   "team": "LA Clippers",
+   "status": "Out",
+   "note": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+   "date": "2026-12-02T21:18Z"
   },
   {
    "player": "Bradley Beal",
@@ -1375,6 +1389,13 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player": "Rudy Gobert",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "date": "2026-12-02T21:04Z"
+  },
+  {
    "player": "LaMelo Ball",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -1452,6 +1473,13 @@
    "date": "2026-11-13T20:19Z"
   },
   {
+   "player": "Josh Hart",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "note": "Hart (calf) is listed as probable for Wednesday's game versus Milwaukee.",
+   "date": "2026-12-02T22:34Z"
+  },
+  {
    "player": "Jordan Clarkson",
    "team": "New York Knicks",
    "status": "Out",
@@ -1464,13 +1492,6 @@
    "status": "Out",
    "note": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
    "date": "2026-12-02T18:56Z"
-  },
-  {
-   "player": "Josh Hart",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "note": "Hart (calf) is listed as questionable for Wednesday's game against the Bucks.",
-   "date": "2026-12-02T18:55Z"
   },
   {
    "player": "Jaylin Williams",
@@ -1536,6 +1557,13 @@
    "date": "2026-11-29T18:00Z"
   },
   {
+   "player": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "status": "Out",
+   "note": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2026-12-02T22:16Z"
+  },
+  {
    "player": "Dominick Barlow",
    "team": "Philadelphia 76ers",
    "status": "Out",
@@ -1564,18 +1592,18 @@
    "date": "2026-12-02T18:07Z"
   },
   {
-   "player": "LeBron James",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "James (back) is doubtful for Wednesday's game against Denver.",
-   "date": "2026-12-02T18:05Z"
-  },
-  {
    "player": "Ariel Hukporti",
    "team": "Philadelphia 76ers",
    "status": "Out",
    "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
    "date": "2026-10-06T19:17Z"
+  },
+  {
+   "player": "Jalen Green",
+   "team": "Phoenix Suns",
+   "status": "Day-To-Day",
+   "note": "Green (illness) is listed as questionable for Wednesday's game against Sacramento.",
+   "date": "2026-12-02T20:23Z"
   },
   {
    "player": "Mark Williams",
@@ -1732,18 +1760,18 @@
    "date": "2026-10-27T19:25Z"
   },
   {
+   "player": "Tristan Vukcevic",
+   "team": "Washington Wizards",
+   "status": "Out",
+   "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
+   "date": "2026-12-02T20:48Z"
+  },
+  {
    "player": "Felix Okpara",
    "team": "Washington Wizards",
    "status": "Suspension",
    "note": "Okpara (illness) is available for Friday's game against Toronto.",
    "date": "2026-11-29T22:24Z"
-  },
-  {
-   "player": "Tristan Vukcevic",
-   "team": "Washington Wizards",
-   "status": "Out",
-   "note": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston.",
-   "date": "2026-11-23T22:10Z"
   },
   {
    "player": "Justin Champagnie",
@@ -1762,68 +1790,38 @@
  ],
  "changes": [
   {
-   "player": "T.J. McConnell",
-   "team": "Indiana Pacers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Kasparas Jakucionis",
-   "team": "Milwaukee Bucks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
+   "player": "Yanic Konan Niederhauser",
+   "team": "LA Clippers",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Herbert Jones",
-   "team": "New Orleans Pelicans",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "Philadelphia 76ers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "LeBron James",
-   "team": "Philadelphia 76ers",
+   "player": "Rui Hachimura",
+   "team": "LA Clippers",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Collin Murray-Boyles",
-   "team": "Toronto Raptors",
+   "player": "Brandon Ingram",
+   "team": "LA Clippers",
    "from": "nuovo",
    "to": "Out"
   },
   {
-   "player": "Immanuel Quickley",
-   "team": "Toronto Raptors",
+   "player": "Rudy Gobert",
+   "team": "Minnesota Timberwolves",
    "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Scottie Barnes",
-   "team": "Toronto Raptors",
+   "player": "Jalen Green",
+   "team": "Phoenix Suns",
    "from": "nuovo",
    "to": "Day-To-Day"
   }
