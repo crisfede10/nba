@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:03:05.881125Z",
+ "updated": "2026-12-03T16:56:55.248212Z",
  "finished": [
   {
    "date": "2026-12-03T03:30Z",
@@ -1167,18 +1167,18 @@
    "date": "2026-12-02T14:57Z"
   },
   {
+   "player": "Quenton Jackson",
+   "team": "Indiana Pacers",
+   "status": "Day-To-Day",
+   "note": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes.",
+   "date": "2026-12-03T15:09Z"
+  },
+  {
    "player": "T.J. McConnell",
    "team": "Indiana Pacers",
    "status": "Day-To-Day",
    "note": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
    "date": "2026-12-03T05:38Z"
-  },
-  {
-   "player": "Quenton Jackson",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "note": "Jackson (foot) is questionable to return to Wednesday's game against Atlanta.",
-   "date": "2026-12-03T03:10Z"
   },
   {
    "player": "Tyrese Haliburton",
@@ -1202,6 +1202,13 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player": "Darius Garland",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "note": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
+   "date": "2026-12-03T15:05Z"
+  },
+  {
    "player": "Brandon Ingram",
    "team": "LA Clippers",
    "status": "Day-To-Day",
@@ -1214,13 +1221,6 @@
    "status": "Day-To-Day",
    "note": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
    "date": "2026-12-03T06:04Z"
-  },
-  {
-   "player": "Darius Garland",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
-   "date": "2026-12-03T05:46Z"
   },
   {
    "player": "Yanic Konan Niederhauser",
@@ -1289,8 +1289,8 @@
    "player": "Kasparas Jakucionis",
    "team": "Milwaukee Bucks",
    "status": "Out",
-   "note": "Jakucionis (ankle) is starting the Wisconsin Herd's game against the Cleveland Charge on Wednesday.",
-   "date": "2026-12-02T19:03Z"
+   "note": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
+   "date": "2026-12-03T15:34Z"
   },
   {
    "player": "Cormac Ryan",
@@ -1361,13 +1361,6 @@
    "status": "Day-To-Day",
    "note": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
    "date": "2026-12-03T05:51Z"
-  },
-  {
-   "player": "Malik Dia",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans.",
-   "date": "2026-12-02T15:47Z"
   },
   {
    "player": "Julian Reese",
