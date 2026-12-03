@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:51:00.510658Z",
+ "updated": "2026-12-03T22:38:43.904928Z",
  "finished": [
   {
    "date": "2026-12-03T03:30Z",
@@ -253,10 +253,8 @@
    "awayName": "Philadelphia 76ers",
    "hs": 0,
    "as": 0,
-   "pHome": 48.1,
-   "why": [
-    "LeBron James (Day-To-Day, PHI)"
-   ]
+   "pHome": 46.4,
+   "why": []
   },
   {
    "date": "2026-12-05T02:30Z",
@@ -1454,39 +1452,18 @@
    "date": "2026-11-29T18:00Z"
   },
   {
-   "player": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-   "date": "2026-12-03T05:37Z"
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-   "date": "2026-12-03T05:37Z"
-  },
-  {
-   "player": "LeBron James",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-   "date": "2026-12-03T05:36Z"
-  },
-  {
    "player": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "note": "Wade (hamstring) has been ruled out for Wednesday's game against Denver.",
-   "date": "2026-12-02T18:11Z"
+   "note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
+   "date": "2026-12-03T22:07Z"
   },
   {
    "player": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "note": "Brown (hamstring) has been ruled out for Wednesday's game against Denver,",
-   "date": "2026-12-02T18:09Z"
+   "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
+   "date": "2026-12-03T22:04Z"
   },
   {
    "player": "Ariel Hukporti",
@@ -1510,18 +1487,11 @@
    "date": "2026-09-11T16:03Z"
   },
   {
-   "player": "Chris Youngblood",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Youngblood (heel) is listed as questionable for Thursday's game against the Jazz.",
-   "date": "2026-12-03T01:21Z"
-  },
-  {
    "player": "Robert Williams III",
    "team": "Portland Trail Blazers",
-   "status": "Day-To-Day",
-   "note": "Williams (illness) is questionable for Thursday's game against the Jazz.",
-   "date": "2026-12-03T01:18Z"
+   "status": "Out",
+   "note": "Williams (illness) has been ruled out for Thursday's game against the Jazz.",
+   "date": "2026-12-03T21:05Z"
   },
   {
    "player": "Yang Hansen",
@@ -1685,5 +1655,12 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "from": "Day-To-Day",
+   "to": "Out"
+  }
+ ]
 }
