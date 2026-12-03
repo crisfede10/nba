@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-03T05:05:19.154541Z",
+ "updated": "2026-12-03T08:22:09.841056Z",
  "finished": [
+  {
+   "date": "2026-12-03T03:30Z",
+   "state": "post",
+   "home": "LAC",
+   "away": "MIN",
+   "homeName": "LA Clippers",
+   "awayName": "Minnesota Timberwolves",
+   "hs": 122,
+   "as": 124
+  },
   {
    "date": "2026-12-03T02:00Z",
    "state": "post",
@@ -190,34 +200,9 @@
    "awayName": "New Orleans Pelicans",
    "hs": 105,
    "as": 113
-  },
-  {
-   "date": "2026-12-01T01:00Z",
-   "state": "post",
-   "home": "MIL",
-   "away": "SA",
-   "homeName": "Milwaukee Bucks",
-   "awayName": "San Antonio Spurs",
-   "hs": 132,
-   "as": 125
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-03T03:30Z",
-   "state": "in",
-   "home": "LAC",
-   "away": "MIN",
-   "homeName": "LA Clippers",
-   "awayName": "Minnesota Timberwolves",
-   "hs": 79,
-   "as": 68,
-   "pHome": 18.4,
-   "why": [
-    "Back-to-back: LAC",
-    "Back-to-back: MIN"
-   ]
-  },
   {
    "date": "2026-12-04T00:30Z",
    "state": "pre",
@@ -268,9 +253,9 @@
    "awayName": "Philadelphia 76ers",
    "hs": 0,
    "as": 0,
-   "pHome": 50.6,
+   "pHome": 48.1,
    "why": [
-    "LeBron James (Out, PHI)"
+    "LeBron James (Day-To-Day, PHI)"
    ]
   },
   {
@@ -282,9 +267,9 @@
    "awayName": "San Antonio Spurs",
    "hs": 0,
    "as": 0,
-   "pHome": 43.2,
+   "pHome": 39.9,
    "why": [
-    "Stephon Castle (Out, SA)"
+    "Stephon Castle (Day-To-Day, SA)"
    ]
   },
   {
@@ -360,9 +345,9 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 66.8,
+   "pHome": 69.7,
    "why": [
-    "Karl-Anthony Towns (Out, NY)"
+    "Karl-Anthony Towns (Day-To-Day, NY)"
    ]
   },
   {
@@ -374,8 +359,10 @@
    "awayName": "LA Clippers",
    "hs": 0,
    "as": 0,
-   "pHome": 89.4,
-   "why": []
+   "pHome": 89.2,
+   "why": [
+    "Darius Garland (Day-To-Day, LAC)"
+   ]
   },
   {
    "date": "2026-12-07T00:00Z",
@@ -440,15 +427,15 @@
    "rank": 6
   },
   {
-   "team": "MIN",
-   "allowed": 105.0,
+   "team": "POR",
+   "allowed": 107.0,
    "games": 7,
    "rank": 7
   },
   {
-   "team": "POR",
-   "allowed": 107.0,
-   "games": 7,
+   "team": "MIN",
+   "allowed": 107.1,
+   "games": 8,
    "rank": 8
   },
   {
@@ -488,39 +475,39 @@
    "rank": 14
   },
   {
-   "team": "LAC",
-   "allowed": 109.9,
-   "games": 7,
-   "rank": 15
-  },
-  {
    "team": "NY",
    "allowed": 110.0,
    "games": 8,
-   "rank": 16
+   "rank": 15
   },
   {
    "team": "CHA",
    "allowed": 110.2,
    "games": 6,
-   "rank": 17
+   "rank": 16
   },
   {
    "team": "TOR",
    "allowed": 110.3,
    "games": 6,
-   "rank": 18
+   "rank": 17
   },
   {
    "team": "WSH",
    "allowed": 110.4,
    "games": 5,
-   "rank": 19
+   "rank": 18
   },
   {
    "team": "PHI",
    "allowed": 111.3,
    "games": 7,
+   "rank": 19
+  },
+  {
+   "team": "LAC",
+   "allowed": 111.6,
+   "games": 8,
    "rank": 20
   },
   {
@@ -727,7 +714,7 @@
    "next": {
     "team": "WSH",
     "date": "2026-12-04T00:30Z",
-    "rank": 19,
+    "rank": 18,
     "allowed": 110.4,
     "home": true
    }
@@ -755,10 +742,10 @@
    ],
    "next": {
     "team": "LAC",
-    "date": "2026-12-03T03:30Z",
-    "rank": 15,
-    "allowed": 109.9,
-    "home": false
+    "date": "2026-12-07T00:00Z",
+    "rank": 20,
+    "allowed": 111.6,
+    "home": true
    }
   }
  ],
@@ -882,7 +869,7 @@
     {
      "team": "Minnesota Timberwolves",
      "abbr": "MIN",
-     "w": 16,
+     "w": 17,
      "l": 6
     },
     {
@@ -937,7 +924,7 @@
      "team": "LA Clippers",
      "abbr": "LAC",
      "w": 5,
-     "l": 15
+     "l": 16
     },
     {
      "team": "Utah Jazz",
@@ -1061,11 +1048,18 @@
    "date": "2026-11-30T18:11Z"
   },
   {
+   "player": "Marcus Sasser",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
+   "date": "2026-12-03T05:53Z"
+  },
+  {
    "player": "Caleb Martin",
    "team": "Dallas Mavericks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
-   "date": "2026-12-02T23:18Z"
+   "date": "2026-12-03T05:53Z"
   },
   {
    "player": "Tobi Lawal",
@@ -1073,13 +1067,6 @@
    "status": "Out",
    "note": "Lawal (groin) won't play Wednesday versus the Magic.",
    "date": "2026-12-01T23:31Z"
-  },
-  {
-   "player": "Marcus Sasser",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
-   "date": "2026-12-01T23:29Z"
   },
   {
    "player": "Tarik Biberovic",
@@ -1180,6 +1167,13 @@
    "date": "2026-12-02T14:57Z"
   },
   {
+   "player": "T.J. McConnell",
+   "team": "Indiana Pacers",
+   "status": "Day-To-Day",
+   "note": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
+   "date": "2026-12-03T05:38Z"
+  },
+  {
    "player": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Day-To-Day",
@@ -1192,13 +1186,6 @@
    "status": "Out",
    "note": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
    "date": "2026-12-02T18:24Z"
-  },
-  {
-   "player": "T.J. McConnell",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "note": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports.",
-   "date": "2026-12-02T18:23Z"
   },
   {
    "player": "Johnny Furphy",
@@ -1215,11 +1202,25 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player": "Brandon Ingram",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "note": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
+   "date": "2026-12-03T06:04Z"
+  },
+  {
    "player": "Rui Hachimura",
    "team": "LA Clippers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "date": "2026-12-03T01:44Z"
+   "date": "2026-12-03T06:04Z"
+  },
+  {
+   "player": "Darius Garland",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "note": "Garland (groin) is questionable to return to Wednesday's game against Minnesota, Ohm Youngmisuk of ESPN.com reports.",
+   "date": "2026-12-03T05:46Z"
   },
   {
    "player": "Yanic Konan Niederhauser",
@@ -1227,13 +1228,6 @@
    "status": "Out",
    "note": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
    "date": "2026-12-02T21:23Z"
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LA Clippers",
-   "status": "Out",
-   "note": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-   "date": "2026-12-02T21:18Z"
   },
   {
    "player": "Bradley Beal",
@@ -1252,9 +1246,9 @@
   {
    "player": "Matisse Thybulle",
    "team": "Los Angeles Lakers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
-   "date": "2026-12-03T02:59Z"
+   "date": "2026-12-03T05:42Z"
   },
   {
    "player": "Scotty Pippen Jr.",
@@ -1315,9 +1309,9 @@
   {
    "player": "Rudy Gobert",
    "team": "Minnesota Timberwolves",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
-   "date": "2026-12-03T02:09Z"
+   "date": "2026-12-03T06:04Z"
   },
   {
    "player": "LaMelo Ball",
@@ -1348,18 +1342,25 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
-   "status": "Out",
-   "note": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
-   "date": "2026-12-02T18:55Z"
-  },
-  {
    "player": "Herbert Jones",
    "team": "New Orleans Pelicans",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Jones (knee) is out for Wednesday's game against the Lakers.",
-   "date": "2026-12-02T18:53Z"
+   "date": "2026-12-03T05:52Z"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "note": "Mathurin (foot) is out for Wednesday's game against the Lakers.",
+   "date": "2026-12-03T05:51Z"
+  },
+  {
+   "player": "Jalen Green",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "note": "Phoenix traded Green (illness) to New Orleans on Wednesday in exchange for Dejounte Murray, a second-round pick and a second-round pick swap, Shams Charania of ESPN reports.",
+   "date": "2026-12-03T05:51Z"
   },
   {
    "player": "Malik Dia",
@@ -1376,25 +1377,18 @@
    "date": "2026-11-25T16:11Z"
   },
   {
-   "player": "Dejounte Murray",
-   "team": "New Orleans Pelicans",
-   "status": "Out",
-   "note": "Murray (ankle) is out for Friday's game against Memphis.",
-   "date": "2026-11-13T20:19Z"
-  },
-  {
    "player": "Karl-Anthony Towns",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
-   "date": "2026-12-03T00:00Z"
+   "date": "2026-12-03T05:52Z"
   },
   {
    "player": "Jordan Clarkson",
    "team": "New York Knicks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
-   "date": "2026-12-02T18:59Z"
+   "date": "2026-12-03T05:42Z"
   },
   {
    "player": "Andre Drummond",
@@ -1474,18 +1468,25 @@
    "date": "2026-11-29T18:00Z"
   },
   {
-   "player": "LeBron James",
+   "player": "Joel Embiid",
    "team": "Philadelphia 76ers",
-   "status": "Out",
-   "note": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
-   "date": "2026-12-02T22:16Z"
+   "status": "Day-To-Day",
+   "note": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
+   "date": "2026-12-03T05:37Z"
   },
   {
    "player": "Dominick Barlow",
    "team": "Philadelphia 76ers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Barlow (back) is out for Wednesday's game against the Nuggets, Austin Krell of Vertical 76 reports.",
-   "date": "2026-12-02T18:13Z"
+   "date": "2026-12-03T05:37Z"
+  },
+  {
+   "player": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "note": "James (back) won't play in Wednesday's game against the Nuggets, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2026-12-03T05:36Z"
   },
   {
    "player": "Dean Wade",
@@ -1502,13 +1503,6 @@
    "date": "2026-12-02T18:09Z"
   },
   {
-   "player": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "status": "Out",
-   "note": "Embiid (foot) is listed as out for Wednesday's game versus Denver.",
-   "date": "2026-12-02T18:07Z"
-  },
-  {
    "player": "Ariel Hukporti",
    "team": "Philadelphia 76ers",
    "status": "Out",
@@ -1516,11 +1510,11 @@
    "date": "2026-10-06T19:17Z"
   },
   {
-   "player": "Jalen Green",
+   "player": "Dejounte Murray",
    "team": "Phoenix Suns",
    "status": "Out",
-   "note": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-03T00:25Z"
+   "note": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
+   "date": "2026-12-03T05:32Z"
   },
   {
    "player": "Mark Williams",
@@ -1588,9 +1582,9 @@
   {
    "player": "Stephon Castle",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-   "date": "2026-12-01T23:16Z"
+   "date": "2026-12-03T05:54Z"
   },
   {
    "player": "Tobias Harris",
@@ -1607,32 +1601,32 @@
    "date": "2026-10-05T21:43Z"
   },
   {
+   "player": "Collin Murray-Boyles",
+   "team": "Toronto Raptors",
+   "status": "Day-To-Day",
+   "note": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
+   "date": "2026-12-03T05:55Z"
+  },
+  {
    "player": "Trayce Jackson-Davis",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T02:00Z"
+   "date": "2026-12-03T05:54Z"
   },
   {
    "player": "Scottie Barnes",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T00:02Z"
-  },
-  {
-   "player": "Collin Murray-Boyles",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "note": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-02T18:19Z"
+   "date": "2026-12-03T05:54Z"
   },
   {
    "player": "Immanuel Quickley",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-   "date": "2026-12-02T18:15Z"
+   "date": "2026-12-03T05:53Z"
   },
   {
    "player": "Kawhi Leonard",
@@ -1707,27 +1701,135 @@
  ],
  "changes": [
   {
-   "player": "Quenton Jackson",
+   "player": "Marcus Sasser",
+   "team": "Dallas Mavericks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Caleb Martin",
+   "team": "Dallas Mavericks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "T.J. McConnell",
    "team": "Indiana Pacers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Brandon Ingram",
+   "team": "LA Clippers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "LA Clippers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Darius Garland",
+   "team": "LA Clippers",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
    "player": "Matisse Thybulle",
    "team": "Los Angeles Lakers",
-   "from": "nuovo",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
    "player": "Rudy Gobert",
    "team": "Minnesota Timberwolves",
-   "from": "Day-To-Day",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Herbert Jones",
+   "team": "New Orleans Pelicans",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jalen Green",
+   "team": "New Orleans Pelicans",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "team": "New York Knicks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "team": "New York Knicks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Joel Embiid",
+   "team": "Philadelphia 76ers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Dominick Barlow",
+   "team": "Philadelphia 76ers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Dejounte Murray",
+   "team": "Phoenix Suns",
+   "from": "nuovo",
    "to": "Out"
   },
   {
-   "player": "Ajay Mitchell",
-   "team": "Oklahoma City Thunder",
-   "from": "nuovo",
+   "player": "Stephon Castle",
+   "team": "San Antonio Spurs",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "team": "Toronto Raptors",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Trayce Jackson-Davis",
+   "team": "Toronto Raptors",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Scottie Barnes",
+   "team": "Toronto Raptors",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "team": "Toronto Raptors",
+   "from": "Out",
    "to": "Day-To-Day"
   }
  ]
