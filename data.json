@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:38:43.904928Z",
+ "updated": "2026-12-04T02:06:56.481403Z",
  "finished": [
   {
    "date": "2026-12-03T03:30Z",
@@ -205,29 +205,28 @@
  "upcoming": [
   {
    "date": "2026-12-04T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": "MIA",
    "away": "WSH",
    "homeName": "Miami Heat",
    "awayName": "Washington Wizards",
-   "hs": 0,
-   "as": 0,
+   "hs": 64,
+   "as": 73,
    "pHome": 81.0,
    "why": []
   },
   {
    "date": "2026-12-04T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "CHI",
    "away": "CLE",
    "homeName": "Chicago Bulls",
    "awayName": "Cleveland Cavaliers",
-   "hs": 0,
-   "as": 0,
-   "pHome": 63.9,
+   "hs": 54,
+   "as": 58,
+   "pHome": 62.8,
    "why": [
-    "Norman Powell (Out, CHI)",
-    "James Harden (Day-To-Day, CLE)"
+    "Norman Powell (Out, CHI)"
    ]
   },
   {
@@ -265,10 +264,8 @@
    "awayName": "San Antonio Spurs",
    "hs": 0,
    "as": 0,
-   "pHome": 39.9,
-   "why": [
-    "Stephon Castle (Day-To-Day, SA)"
-   ]
+   "pHome": 37.8,
+   "why": []
   },
   {
    "date": "2026-12-06T00:30Z",
@@ -329,10 +326,8 @@
    "awayName": "Orlando Magic",
    "hs": 0,
    "as": 0,
-   "pHome": 44.8,
-   "why": [
-    "James Harden (Day-To-Day, CLE)"
-   ]
+   "pHome": 46.0,
+   "why": []
   },
   {
    "date": "2026-12-06T23:00Z",
@@ -343,7 +338,7 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 69.7,
+   "pHome": 70.1,
    "why": [
     "Karl-Anthony Towns (Day-To-Day, NY)"
    ]
@@ -357,7 +352,7 @@
    "awayName": "LA Clippers",
    "hs": 0,
    "as": 0,
-   "pHome": 89.2,
+   "pHome": 89.3,
    "why": [
     "Darius Garland (Day-To-Day, LAC)"
    ]
@@ -385,6 +380,58 @@
    "as": 0,
    "pHome": 86.5,
    "why": []
+  },
+  {
+   "date": "2026-12-08T00:00Z",
+   "state": "pre",
+   "home": "IND",
+   "away": "MIA",
+   "homeName": "Indiana Pacers",
+   "awayName": "Miami Heat",
+   "hs": 0,
+   "as": 0,
+   "pHome": 37.0,
+   "why": []
+  },
+  {
+   "date": "2026-12-08T00:30Z",
+   "state": "pre",
+   "home": "TOR",
+   "away": "CHA",
+   "homeName": "Toronto Raptors",
+   "awayName": "Charlotte Hornets",
+   "hs": 0,
+   "as": 0,
+   "pHome": 64.7,
+   "why": [
+    "Scottie Barnes (Day-To-Day, TOR)"
+   ]
+  },
+  {
+   "date": "2026-12-08T01:00Z",
+   "state": "pre",
+   "home": "CHI",
+   "away": "BKN",
+   "homeName": "Chicago Bulls",
+   "awayName": "Brooklyn Nets",
+   "hs": 0,
+   "as": 0,
+   "pHome": 67.7,
+   "why": [
+    "Norman Powell (Out, CHI)"
+   ]
+  },
+  {
+   "date": "2026-12-08T01:00Z",
+   "state": "pre",
+   "home": "NO",
+   "away": "GS",
+   "homeName": "New Orleans Pelicans",
+   "awayName": "Golden State Warriors",
+   "hs": 0,
+   "as": 0,
+   "pHome": 42.5,
+   "why": []
   }
  ],
  "defense": [
@@ -401,21 +448,21 @@
    "rank": 2
   },
   {
-   "team": "MEM",
-   "allowed": 102.8,
-   "games": 8,
-   "rank": 3
-  },
-  {
    "team": "ORL",
    "allowed": 103.2,
    "games": 6,
-   "rank": 4
+   "rank": 3
   },
   {
    "team": "ATL",
    "allowed": 103.3,
    "games": 6,
+   "rank": 4
+  },
+  {
+   "team": "MEM",
+   "allowed": 103.4,
+   "games": 7,
    "rank": 5
   },
   {
@@ -426,37 +473,37 @@
   },
   {
    "team": "POR",
-   "allowed": 107.0,
-   "games": 7,
+   "allowed": 105.8,
+   "games": 6,
    "rank": 7
   },
   {
-   "team": "MIN",
-   "allowed": 107.1,
-   "games": 8,
+   "team": "GS",
+   "allowed": 106.0,
+   "games": 5,
    "rank": 8
   },
   {
-   "team": "SA",
-   "allowed": 108.5,
-   "games": 8,
+   "team": "MIN",
+   "allowed": 107.9,
+   "games": 7,
    "rank": 9
+  },
+  {
+   "team": "SA",
+   "allowed": 108.0,
+   "games": 7,
+   "rank": 10
   },
   {
    "team": "HOU",
    "allowed": 108.8,
    "games": 6,
-   "rank": 10
+   "rank": 11
   },
   {
    "team": "DAL",
    "allowed": 108.8,
-   "games": 6,
-   "rank": 11
-  },
-  {
-   "team": "GS",
-   "allowed": 109.3,
    "games": 6,
    "rank": 12
   },
@@ -473,9 +520,9 @@
    "rank": 14
   },
   {
-   "team": "NY",
-   "allowed": 110.0,
-   "games": 8,
+   "team": "LAC",
+   "allowed": 109.9,
+   "games": 7,
    "rank": 15
   },
   {
@@ -503,9 +550,9 @@
    "rank": 19
   },
   {
-   "team": "LAC",
+   "team": "NY",
    "allowed": 111.6,
-   "games": 8,
+   "games": 7,
    "rank": 20
   },
   {
@@ -521,21 +568,21 @@
    "rank": 22
   },
   {
+   "team": "MIL",
+   "allowed": 114.1,
+   "games": 7,
+   "rank": 23
+  },
+  {
    "team": "CHI",
    "allowed": 114.3,
    "games": 6,
-   "rank": 23
+   "rank": 24
   },
   {
    "team": "IND",
    "allowed": 115.1,
    "games": 7,
-   "rank": 24
-  },
-  {
-   "team": "MIL",
-   "allowed": 115.4,
-   "games": 8,
    "rank": 25
   },
   {
@@ -573,10 +620,9 @@
   {
    "player": "Victor Wembanyama",
    "team": "SA",
-   "avg": 40.0,
-   "games": 5,
+   "avg": 42.0,
+   "games": 4,
    "last": [
-    32,
     50,
     44,
     40,
@@ -585,8 +631,26 @@
    "next": {
     "team": "DAL",
     "date": "2026-12-05T02:30Z",
-    "rank": 11,
+    "rank": 12,
     "allowed": 108.8,
+    "home": false
+   }
+  },
+  {
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "avg": 36.7,
+   "games": 3,
+   "last": [
+    50,
+    32,
+    28
+   ],
+   "next": {
+    "team": "UTAH",
+    "date": "2026-12-06T22:00Z",
+    "rank": 21,
+    "allowed": 111.8,
     "home": false
    }
   },
@@ -621,7 +685,13 @@
     41,
     39
    ],
-   "next": null
+   "next": {
+    "team": "CHA",
+    "date": "2026-12-08T00:30Z",
+    "rank": 16,
+    "allowed": 110.2,
+    "home": true
+   }
   },
   {
    "player": "Anthony Davis",
@@ -658,25 +728,6 @@
     "rank": 6,
     "allowed": 104.2,
     "home": true
-   }
-  },
-  {
-   "player": "Tyler Herro",
-   "team": "MIL",
-   "avg": 32.2,
-   "games": 4,
-   "last": [
-    19,
-    50,
-    32,
-    28
-   ],
-   "next": {
-    "team": "UTAH",
-    "date": "2026-12-06T22:00Z",
-    "rank": 21,
-    "allowed": 111.8,
-    "home": false
    }
   },
   {
@@ -727,7 +778,13 @@
     32,
     25
    ],
-   "next": null
+   "next": {
+    "team": "TOR",
+    "date": "2026-12-08T00:30Z",
+    "rank": 17,
+    "allowed": 110.3,
+    "home": false
+   }
   },
   {
    "player": "Ayo Dosunmu",
@@ -741,8 +798,8 @@
    "next": {
     "team": "LAC",
     "date": "2026-12-07T00:00Z",
-    "rank": 20,
-    "allowed": 111.6,
+    "rank": 15,
+    "allowed": 109.9,
     "home": true
    }
   }
@@ -1011,13 +1068,6 @@
    "date": "2026-11-12T21:35Z"
   },
   {
-   "player": "James Harden",
-   "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
-   "note": "Harden (illness) is questionable for Thursday's game against Chicago.",
-   "date": "2026-12-02T23:04Z"
-  },
-  {
    "player": "Norchad Omier",
    "team": "Cleveland Cavaliers",
    "status": "Out",
@@ -1042,22 +1092,22 @@
    "player": "Marcus Sasser",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "note": "Sasser is out for Wednesday's game against the Magic due to left tibialis posterior tendinopathy.",
-   "date": "2026-12-03T05:53Z"
+   "note": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
+   "date": "2026-12-03T22:51Z"
   },
   {
    "player": "Caleb Martin",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "note": "Martin (ankle) has been ruled out for Wednesday's game against the Magic.",
-   "date": "2026-12-03T05:53Z"
+   "note": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
+   "date": "2026-12-03T22:50Z"
   },
   {
    "player": "Tobi Lawal",
    "team": "Dallas Mavericks",
    "status": "Out",
-   "note": "Lawal (groin) won't play Wednesday versus the Magic.",
-   "date": "2026-12-01T23:31Z"
+   "note": "Lawal (groin) is questionable for Friday's game against San Antonio.",
+   "date": "2026-12-03T22:48Z"
   },
   {
    "player": "Tarik Biberovic",
@@ -1536,25 +1586,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
-   "player": "Stephon Castle",
+   "player": "Jayden Quaintance",
    "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "note": "Castle (hip) is listed as out for Wednesday's game against the Raptors.",
-   "date": "2026-12-03T05:54Z"
+   "status": "Out",
+   "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
+   "date": "2026-12-03T23:20Z"
   },
   {
    "player": "Tobias Harris",
    "team": "San Antonio Spurs",
    "status": "Out",
-   "note": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports.",
-   "date": "2026-11-29T19:26Z"
-  },
-  {
-   "player": "Jayden Quaintance",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "note": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports.",
-   "date": "2026-10-05T21:43Z"
+   "note": "Harris (calf) is out for Friday's game against the Mavericks.",
+   "date": "2026-12-03T23:19Z"
   },
   {
    "player": "Collin Murray-Boyles",
@@ -1655,12 +1698,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Robert Williams III",
-   "team": "Portland Trail Blazers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  }
- ]
+ "changes": []
 }
