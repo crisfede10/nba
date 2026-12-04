@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-04T04:13:51.557768Z",
+ "updated": "2026-12-04T07:12:24.347387Z",
  "finished": [
+  {
+   "date": "2026-12-04T03:00Z",
+   "state": "post",
+   "home": "POR",
+   "away": "UTAH",
+   "homeName": "Portland Trail Blazers",
+   "awayName": "Utah Jazz",
+   "hs": 118,
+   "as": 109
+  },
   {
    "date": "2026-12-04T01:00Z",
    "state": "post",
@@ -190,33 +200,9 @@
    "awayName": "Atlanta Hawks",
    "hs": 105,
    "as": 100
-  },
-  {
-   "date": "2026-12-02T00:00Z",
-   "state": "post",
-   "home": "PHI",
-   "away": "MEM",
-   "homeName": "Philadelphia 76ers",
-   "awayName": "Memphis Grizzlies",
-   "hs": 103,
-   "as": 97
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-04T03:00Z",
-   "state": "in",
-   "home": "POR",
-   "away": "UTAH",
-   "homeName": "Portland Trail Blazers",
-   "awayName": "Utah Jazz",
-   "hs": 53,
-   "as": 52,
-   "pHome": 88.2,
-   "why": [
-    "Svi Mykhailiuk (Out, UTAH)"
-   ]
-  },
   {
    "date": "2026-12-05T00:00Z",
    "state": "pre",
@@ -262,7 +248,7 @@
    "awayName": "Memphis Grizzlies",
    "hs": 0,
    "as": 0,
-   "pHome": 63.9,
+   "pHome": 64.0,
    "why": []
   },
   {
@@ -286,10 +272,8 @@
    "awayName": "Milwaukee Bucks",
    "hs": 0,
    "as": 0,
-   "pHome": 53.2,
-   "why": [
-    "Svi Mykhailiuk (Out, UTAH)"
-   ]
+   "pHome": 53.5,
+   "why": []
   },
   {
    "date": "2026-12-06T23:00Z",
@@ -444,15 +428,15 @@
    "rank": 6
   },
   {
-   "team": "POR",
-   "allowed": 105.8,
-   "games": 6,
-   "rank": 7
-  },
-  {
    "team": "GS",
    "allowed": 106.0,
    "games": 5,
+   "rank": 7
+  },
+  {
+   "team": "POR",
+   "allowed": 106.3,
+   "games": 7,
    "rank": 8
   },
   {
@@ -523,8 +507,8 @@
   },
   {
    "team": "UTAH",
-   "allowed": 111.8,
-   "games": 6,
+   "allowed": 112.7,
+   "games": 7,
    "rank": 20
   },
   {
@@ -622,7 +606,7 @@
     "team": "UTAH",
     "date": "2026-12-06T22:00Z",
     "rank": 20,
-    "allowed": 111.8,
+    "allowed": 112.7,
     "home": false
    }
   },
@@ -903,7 +887,7 @@
     {
      "team": "Portland Trail Blazers",
      "abbr": "POR",
-     "w": 14,
+     "w": 15,
      "l": 7
     },
     {
@@ -958,7 +942,7 @@
      "team": "Utah Jazz",
      "abbr": "UTAH",
      "w": 5,
-     "l": 17
+     "l": 18
     },
     {
      "team": "Sacramento Kings",
@@ -1624,9 +1608,9 @@
   {
    "player": "Josh Green",
    "team": "Utah Jazz",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-03T01:12Z"
+   "date": "2026-12-04T05:50Z"
   },
   {
    "player": "Svi Mykhailiuk",
@@ -1680,9 +1664,9 @@
  ],
  "changes": [
   {
-   "player": "Pelle Larsson",
-   "team": "Miami Heat",
-   "from": "nuovo",
+   "player": "Josh Green",
+   "team": "Utah Jazz",
+   "from": "Out",
    "to": "Day-To-Day"
   }
  ]
