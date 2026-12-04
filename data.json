@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:14:34.717142Z",
+ "updated": "2026-12-04T15:58:30.401644Z",
  "finished": [
   {
    "date": "2026-12-04T03:00Z",
@@ -1375,6 +1375,13 @@
    "date": "2026-11-25T16:11Z"
   },
   {
+   "player": "Andre Drummond",
+   "team": "New York Knicks",
+   "status": "Out",
+   "note": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
+   "date": "2026-12-04T15:10Z"
+  },
+  {
    "player": "Karl-Anthony Towns",
    "team": "New York Knicks",
    "status": "Day-To-Day",
@@ -1387,13 +1394,6 @@
    "status": "Day-To-Day",
    "note": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee.",
    "date": "2026-12-03T05:42Z"
-  },
-  {
-   "player": "Andre Drummond",
-   "team": "New York Knicks",
-   "status": "Out",
-   "note": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee.",
-   "date": "2026-12-02T18:56Z"
   },
   {
    "player": "Ajay Mitchell",
@@ -1550,18 +1550,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player": "Tobias Harris",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Harris was assigned to the G League's Austin Spurs and recalled Thursday.",
+   "date": "2026-12-04T15:06Z"
+  },
+  {
    "player": "Jayden Quaintance",
    "team": "San Antonio Spurs",
    "status": "Out",
    "note": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
    "date": "2026-12-03T23:20Z"
-  },
-  {
-   "player": "Tobias Harris",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "note": "Harris (calf) is out for Friday's game against the Mavericks.",
-   "date": "2026-12-03T23:19Z"
   },
   {
    "player": "Collin Murray-Boyles",
