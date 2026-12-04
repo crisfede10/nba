@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:59:50.193680Z",
+ "updated": "2026-12-04T21:49:25.526794Z",
  "finished": [
   {
    "date": "2026-12-04T03:00Z",
@@ -1151,20 +1151,6 @@
    "date": "2026-10-16T16:11Z"
   },
   {
-   "player": "Fred VanVleet",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "note": "VanVleet (rest) is out for Tuesday's game against Toronto.",
-   "date": "2026-12-02T14:57Z"
-  },
-  {
-   "player": "Isaiah Crawford",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "note": "Crawford (knee) has been ruled out for Tuesday's game against Toronto.",
-   "date": "2026-12-02T14:57Z"
-  },
-  {
    "player": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -1200,6 +1186,13 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player": "Yanic Konan Niederhauser",
+   "team": "LA Clippers",
+   "status": "Out",
+   "note": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
+   "date": "2026-12-04T20:51Z"
+  },
+  {
    "player": "Darius Garland",
    "team": "LA Clippers",
    "status": "Day-To-Day",
@@ -1219,13 +1212,6 @@
    "status": "Day-To-Day",
    "note": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
    "date": "2026-12-03T06:04Z"
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LA Clippers",
-   "status": "Out",
-   "note": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports.",
-   "date": "2026-12-02T21:23Z"
   },
   {
    "player": "Bradley Beal",
@@ -1564,6 +1550,13 @@
    "date": "2026-12-03T23:20Z"
   },
   {
+   "player": "Kawhi Leonard",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "note": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN.",
+   "date": "2026-12-04T20:43Z"
+  },
+  {
    "player": "Collin Murray-Boyles",
    "team": "Toronto Raptors",
    "status": "Day-To-Day",
@@ -1590,13 +1583,6 @@
    "status": "Day-To-Day",
    "note": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
    "date": "2026-12-03T05:53Z"
-  },
-  {
-   "player": "Kawhi Leonard",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "note": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports.",
-   "date": "2026-12-02T00:22Z"
   },
   {
    "player": "RJ Barrett",
@@ -1662,12 +1648,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Quenton Jackson",
-   "team": "Indiana Pacers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  }
- ]
+ "changes": []
 }
