@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:12:24.347387Z",
+ "updated": "2026-12-04T10:06:00.178585Z",
  "finished": [
   {
    "date": "2026-12-04T03:00Z",
@@ -1662,12 +1662,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Josh Green",
-   "team": "Utah Jazz",
-   "from": "Out",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
