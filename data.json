@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T01:14:45.673177Z",
+ "updated": "2026-12-05T03:57:09.391796Z",
  "finished": [
+  {
+   "date": "2026-12-05T00:00Z",
+   "state": "post",
+   "home": "ATL",
+   "away": "PHI",
+   "homeName": "Atlanta Hawks",
+   "awayName": "Philadelphia 76ers",
+   "hs": 107,
+   "as": 98
+  },
   {
    "date": "2026-12-04T03:00Z",
    "state": "post",
@@ -190,40 +200,18 @@
    "awayName": "New York Knicks",
    "hs": 123,
    "as": 117
-  },
-  {
-   "date": "2026-12-02T00:30Z",
-   "state": "post",
-   "home": "MIA",
-   "away": "ATL",
-   "homeName": "Miami Heat",
-   "awayName": "Atlanta Hawks",
-   "hs": 105,
-   "as": 100
   }
  ],
  "upcoming": [
   {
-   "date": "2026-12-05T00:00Z",
-   "state": "in",
-   "home": "ATL",
-   "away": "PHI",
-   "homeName": "Atlanta Hawks",
-   "awayName": "Philadelphia 76ers",
-   "hs": 51,
-   "as": 59,
-   "pHome": 46.4,
-   "why": []
-  },
-  {
    "date": "2026-12-05T02:30Z",
-   "state": "pre",
+   "state": "in",
    "home": "DAL",
    "away": "SA",
    "homeName": "Dallas Mavericks",
    "awayName": "San Antonio Spurs",
-   "hs": 0,
-   "as": 0,
+   "hs": 48,
+   "as": 63,
    "pHome": 37.8,
    "why": []
   },
@@ -438,20 +426,20 @@
    "rank": 4
   },
   {
-   "team": "HOU",
-   "allowed": 104.0,
-   "games": 5,
+   "team": "ATL",
+   "allowed": 103.5,
+   "games": 6,
    "rank": 5
   },
   {
-   "team": "LAL",
-   "allowed": 104.2,
+   "team": "HOU",
+   "allowed": 104.0,
    "games": 5,
    "rank": 6
   },
   {
-   "team": "ATL",
-   "allowed": 104.6,
+   "team": "LAL",
+   "allowed": 104.2,
    "games": 5,
    "rank": 7
   },
@@ -498,15 +486,15 @@
    "rank": 14
   },
   {
-   "team": "PHX",
+   "team": "PHI",
    "allowed": 110.8,
-   "games": 6,
+   "games": 8,
    "rank": 15
   },
   {
-   "team": "PHI",
-   "allowed": 111.3,
-   "games": 7,
+   "team": "PHX",
+   "allowed": 110.8,
+   "games": 6,
    "rank": 16
   },
   {
@@ -705,7 +693,7 @@
    "next": {
     "team": "LAL",
     "date": "2026-12-07T00:00Z",
-    "rank": 6,
+    "rank": 7,
     "allowed": 104.2,
     "home": true
    }
@@ -791,7 +779,7 @@
      "team": "Philadelphia 76ers",
      "abbr": "PHI",
      "w": 18,
-     "l": 5
+     "l": 6
     },
     {
      "team": "Miami Heat",
@@ -806,15 +794,15 @@
      "l": 7
     },
     {
-     "team": "Boston Celtics",
-     "abbr": "BOS",
+     "team": "Atlanta Hawks",
+     "abbr": "ATL",
      "w": 14,
      "l": 8
     },
     {
-     "team": "Atlanta Hawks",
-     "abbr": "ATL",
-     "w": 13,
+     "team": "Boston Celtics",
+     "abbr": "BOS",
+     "w": 14,
      "l": 8
     },
     {
@@ -977,6 +965,13 @@
  ],
  "injuries": [
   {
+   "player": "Luguentz Dort",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "note": "Dort (shoulder) won't return to Friday's game against the 76ers.",
+   "date": "2026-12-05T01:32Z"
+  },
+  {
    "player": "Asa Newell",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -1070,23 +1065,16 @@
   {
    "player": "Marcus Sasser",
    "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs.",
-   "date": "2026-12-03T22:51Z"
+   "status": "Out",
+   "note": "Sasser (leg) won't play Friday against the Spurs.",
+   "date": "2026-12-05T01:44Z"
   },
   {
    "player": "Caleb Martin",
    "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Martin (ankle) is doubtful for Friday's game against the Spurs.",
-   "date": "2026-12-03T22:50Z"
-  },
-  {
-   "player": "Tobi Lawal",
-   "team": "Dallas Mavericks",
    "status": "Out",
-   "note": "Lawal (groin) is questionable for Friday's game against San Antonio.",
-   "date": "2026-12-03T22:48Z"
+   "note": "Martin (ankle) has been ruled out for Friday's game against the Spurs.",
+   "date": "2026-12-05T01:43Z"
   },
   {
    "player": "Tarik Biberovic",
@@ -1679,10 +1667,22 @@
  ],
  "changes": [
   {
-   "player": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
+   "player": "Luguentz Dort",
+   "team": "Atlanta Hawks",
    "from": "nuovo",
-   "to": "Day-To-Day"
+   "to": "Out"
+  },
+  {
+   "player": "Marcus Sasser",
+   "team": "Dallas Mavericks",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Caleb Martin",
+   "team": "Dallas Mavericks",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
