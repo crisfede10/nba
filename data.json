@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05T03:57:09.391796Z",
+ "updated": "2026-12-05T07:03:22.787397Z",
  "finished": [
+  {
+   "date": "2026-12-05T02:30Z",
+   "state": "post",
+   "home": "DAL",
+   "away": "SA",
+   "homeName": "Dallas Mavericks",
+   "awayName": "San Antonio Spurs",
+   "hs": 122,
+   "as": 129
+  },
   {
    "date": "2026-12-05T00:00Z",
    "state": "post",
@@ -190,31 +200,9 @@
    "awayName": "Toronto Raptors",
    "hs": 119,
    "as": 114
-  },
-  {
-   "date": "2026-12-02T01:00Z",
-   "state": "post",
-   "home": "CHI",
-   "away": "NY",
-   "homeName": "Chicago Bulls",
-   "awayName": "New York Knicks",
-   "hs": 123,
-   "as": 117
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-05T02:30Z",
-   "state": "in",
-   "home": "DAL",
-   "away": "SA",
-   "homeName": "Dallas Mavericks",
-   "awayName": "San Antonio Spurs",
-   "hs": 48,
-   "as": 63,
-   "pHome": 37.8,
-   "why": []
-  },
   {
    "date": "2026-12-06T00:30Z",
    "state": "pre",
@@ -463,49 +451,49 @@
   },
   {
    "team": "SA",
-   "allowed": 108.0,
-   "games": 7,
+   "allowed": 109.8,
+   "games": 8,
    "rank": 11
-  },
-  {
-   "team": "DAL",
-   "allowed": 108.8,
-   "games": 6,
-   "rank": 12
   },
   {
    "team": "LAC",
    "allowed": 109.9,
    "games": 7,
-   "rank": 13
+   "rank": 12
   },
   {
    "team": "CHA",
    "allowed": 110.0,
    "games": 5,
-   "rank": 14
+   "rank": 13
   },
   {
    "team": "PHI",
    "allowed": 110.8,
    "games": 8,
-   "rank": 15
+   "rank": 14
   },
   {
    "team": "PHX",
    "allowed": 110.8,
    "games": 6,
-   "rank": 16
+   "rank": 15
   },
   {
    "team": "MIA",
    "allowed": 111.5,
    "games": 6,
-   "rank": 17
+   "rank": 16
   },
   {
    "team": "NY",
    "allowed": 111.6,
+   "games": 7,
+   "rank": 17
+  },
+  {
+   "team": "DAL",
+   "allowed": 111.7,
    "games": 7,
    "rank": 18
   },
@@ -586,21 +574,16 @@
   {
    "player": "Victor Wembanyama",
    "team": "SA",
-   "avg": 42.0,
-   "games": 4,
+   "avg": 41.6,
+   "games": 5,
    "last": [
     50,
     44,
     40,
-    34
+    34,
+    40
    ],
-   "next": {
-    "team": "DAL",
-    "date": "2026-12-05T02:30Z",
-    "rank": 12,
-    "allowed": 108.8,
-    "home": false
-   }
+   "next": null
   },
   {
    "player": "Tyler Herro",
@@ -634,7 +617,7 @@
    "next": {
     "team": "CHA",
     "date": "2026-12-08T00:30Z",
-    "rank": 14,
+    "rank": 13,
     "allowed": 110.0,
     "home": true
    }
@@ -747,7 +730,7 @@
    "next": {
     "team": "LAC",
     "date": "2026-12-07T00:00Z",
-    "rank": 13,
+    "rank": 12,
     "allowed": 109.9,
     "home": true
    }
@@ -765,7 +748,7 @@
    "next": {
     "team": "LAC",
     "date": "2026-12-07T00:00Z",
-    "rank": 13,
+    "rank": 12,
     "allowed": 109.9,
     "home": true
    }
@@ -873,7 +856,7 @@
     {
      "team": "San Antonio Spurs",
      "abbr": "SA",
-     "w": 18,
+     "w": 19,
      "l": 5
     },
     {
@@ -907,16 +890,16 @@
      "l": 8
     },
     {
-     "team": "Dallas Mavericks",
-     "abbr": "DAL",
-     "w": 12,
-     "l": 9
-    },
-    {
      "team": "Denver Nuggets",
      "abbr": "DEN",
      "w": 11,
      "l": 9
+    },
+    {
+     "team": "Dallas Mavericks",
+     "abbr": "DAL",
+     "w": 12,
+     "l": 10
     },
     {
      "team": "Golden State Warriors",
@@ -967,9 +950,9 @@
   {
    "player": "Luguentz Dort",
    "team": "Atlanta Hawks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "date": "2026-12-05T01:32Z"
+   "date": "2026-12-05T07:00Z"
   },
   {
    "player": "Asa Newell",
@@ -1669,20 +1652,8 @@
   {
    "player": "Luguentz Dort",
    "team": "Atlanta Hawks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Marcus Sasser",
-   "team": "Dallas Mavericks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Caleb Martin",
-   "team": "Dallas Mavericks",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   }
  ]
 }
