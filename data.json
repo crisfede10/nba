@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:42:21.281484Z",
+ "updated": "2026-12-05T18:47:44.624698Z",
  "finished": [
   {
    "date": "2026-12-05T02:30Z",
@@ -338,10 +338,8 @@
    "awayName": "Charlotte Hornets",
    "hs": 0,
    "as": 0,
-   "pHome": 64.9,
-   "why": [
-    "Scottie Barnes (Day-To-Day, TOR)"
-   ]
+   "pHome": 69.2,
+   "why": []
   },
   {
    "date": "2026-12-08T01:00Z",
@@ -1014,8 +1012,8 @@
    "player": "Norman Powell",
    "team": "Chicago Bulls",
    "status": "Out",
-   "note": "Powell (hamstring) has been ruled out for Thursday's game against the Cavaliers.",
-   "date": "2026-12-02T20:19Z"
+   "note": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-05T18:26Z"
   },
   {
    "player": "Caleb Wilson",
@@ -1088,13 +1086,6 @@
    "date": "2026-12-02T22:45Z"
   },
   {
-   "player": "Ebuka Okorie",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "note": "Okorie (oblique) is questionable for Saturday's game versus Boston.",
-   "date": "2026-12-04T22:19Z"
-  },
-  {
    "player": "Cade Cunningham",
    "team": "Detroit Pistons",
    "status": "Out",
@@ -1163,13 +1154,6 @@
    "status": "Out",
    "note": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks.",
    "date": "2026-12-02T18:24Z"
-  },
-  {
-   "player": "Johnny Furphy",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Tuesday.",
-   "date": "2026-12-02T15:24Z"
   },
   {
    "player": "Ben Sheppard",
@@ -1266,8 +1250,8 @@
    "player": "Pelle Larsson",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "note": "Larsson (ankle) won't return to Thursday's game against the Wizards, Anthony Chiang of the Miami Herald reports.",
-   "date": "2026-12-04T02:15Z"
+   "note": "Larsson (ankle) was a limited participant in Saturday's practice, Eric Nehm of The Athletic reports.",
+   "date": "2026-12-05T17:41Z"
   },
   {
    "player": "Kasparas Jakucionis",
@@ -1354,18 +1338,25 @@
    "date": "2026-11-25T16:11Z"
   },
   {
-   "player": "Andre Drummond",
-   "team": "New York Knicks",
-   "status": "Out",
-   "note": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday.",
-   "date": "2026-12-04T15:10Z"
-  },
-  {
    "player": "Karl-Anthony Towns",
    "team": "New York Knicks",
    "status": "Day-To-Day",
-   "note": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports.",
-   "date": "2026-12-03T05:52Z"
+   "note": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
+   "date": "2026-12-05T18:36Z"
+  },
+  {
+   "player": "Andre Drummond",
+   "team": "New York Knicks",
+   "status": "Out",
+   "note": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
+   "date": "2026-12-05T18:36Z"
+  },
+  {
+   "player": "Jaden Akins",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "note": "",
+   "date": "2026-12-05T16:09Z"
   },
   {
    "player": "Jordan Clarkson",
@@ -1417,32 +1408,32 @@
    "date": "2026-10-31T01:02Z"
   },
   {
-   "player": "Paolo Banchero",
-   "team": "Orlando Magic",
-   "status": "Out",
-   "note": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
-   "date": "2026-12-04T17:10Z"
-  },
-  {
    "player": "Izaiyah Nelson",
    "team": "Orlando Magic",
    "status": "Out",
-   "note": "Nelson (ankle) remains on the inactive list for Sunday's game against the Pistons.",
-   "date": "2026-11-29T18:13Z"
-  },
-  {
-   "player": "Jonathan Isaac",
-   "team": "Orlando Magic",
-   "status": "Out",
-   "note": "Isaac (knee) has been ruled out for Sunday's game against the Pistons.",
-   "date": "2026-11-29T18:01Z"
+   "note": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
+   "date": "2026-12-05T17:16Z"
   },
   {
    "player": "Noah Penda",
    "team": "Orlando Magic",
    "status": "Out",
-   "note": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons.",
-   "date": "2026-11-29T18:00Z"
+   "note": "Penda (hamstring) has been ruled out for Sunday's game at Cleveland.",
+   "date": "2026-12-05T17:15Z"
+  },
+  {
+   "player": "Jonathan Isaac",
+   "team": "Orlando Magic",
+   "status": "Out",
+   "note": "Isaac (knee) has been ruled out for Sunday's game against the Cavaliers.",
+   "date": "2026-12-05T17:14Z"
+  },
+  {
+   "player": "Paolo Banchero",
+   "team": "Orlando Magic",
+   "status": "Out",
+   "note": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports.",
+   "date": "2026-12-04T17:10Z"
   },
   {
    "player": "Dean Wade",
@@ -1550,6 +1541,13 @@
    "date": "2026-12-03T23:20Z"
   },
   {
+   "player": "RJ Barrett",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "note": "Head coach Darko Rajakovic said Saturday that Barrett (hamstring) is progressing well in his recovery but still has a few more steps to complete before being cleared to play, Michael Grange of Sportsnet.ca reports.",
+   "date": "2026-12-05T17:57Z"
+  },
+  {
    "player": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "status": "Out",
@@ -1557,39 +1555,11 @@
    "date": "2026-12-04T20:43Z"
   },
   {
-   "player": "Collin Murray-Boyles",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "note": "Murray-Boyles (shin) is out for Wednesday against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T05:55Z"
-  },
-  {
    "player": "Trayce Jackson-Davis",
    "team": "Toronto Raptors",
    "status": "Day-To-Day",
    "note": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
    "date": "2026-12-03T05:54Z"
-  },
-  {
-   "player": "Scottie Barnes",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "note": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports.",
-   "date": "2026-12-03T05:54Z"
-  },
-  {
-   "player": "Immanuel Quickley",
-   "team": "Toronto Raptors",
-   "status": "Day-To-Day",
-   "note": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic",
-   "date": "2026-12-03T05:53Z"
-  },
-  {
-   "player": "RJ Barrett",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "note": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports.",
-   "date": "2026-12-02T00:20Z"
   },
   {
    "player": "Josh Green",
@@ -1648,5 +1618,12 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Jaden Akins",
+   "team": "New York Knicks",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  }
+ ]
 }
