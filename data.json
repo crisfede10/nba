@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:03:22.787397Z",
+ "updated": "2026-12-05T09:51:41.094241Z",
  "finished": [
   {
    "date": "2026-12-05T02:30Z",
@@ -1648,12 +1648,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Luguentz Dort",
-   "team": "Atlanta Hawks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
