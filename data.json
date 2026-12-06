@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:42:49.819373Z",
+ "updated": "2026-12-06T18:45:18.082118Z",
  "finished": [
   {
    "date": "2026-12-06T03:00Z",
@@ -266,8 +266,10 @@
    "awayName": "LA Clippers",
    "hs": 0,
    "as": 0,
-   "pHome": 88.3,
-   "why": []
+   "pHome": 87.4,
+   "why": [
+    "Jaden McDaniels (Day-To-Day, MIN)"
+   ]
   },
   {
    "date": "2026-12-07T00:00Z",
@@ -1006,6 +1008,13 @@
    "date": "2026-11-12T21:35Z"
   },
   {
+   "player": "Meleek Thomas",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "note": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.",
+   "date": "2026-12-06T17:49Z"
+  },
+  {
    "player": "Jarrett Allen",
    "team": "Cleveland Cavaliers",
    "status": "Day-To-Day",
@@ -1256,6 +1265,13 @@
    "status": "Out",
    "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "date": "2026-11-30T19:18Z"
+  },
+  {
+   "player": "Jaden McDaniels",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.",
+   "date": "2026-12-06T17:27Z"
   },
   {
    "player": "LaMelo Ball",
@@ -1547,9 +1563,9 @@
   {
    "player": "Deandre Ayton",
    "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "note": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
-   "date": "2026-12-05T21:48Z"
+   "status": "Out",
+   "note": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
+   "date": "2026-12-06T17:18Z"
   },
   {
    "player": "Tristan Vukcevic",
@@ -1582,16 +1598,22 @@
  ],
  "changes": [
   {
-   "player": "Javonte Green",
-   "team": "Detroit Pistons",
-   "from": "Out",
+   "player": "Meleek Thomas",
+   "team": "Cleveland Cavaliers",
+   "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
-   "from": "Out",
+   "player": "Jaden McDaniels",
+   "team": "Minnesota Timberwolves",
+   "from": "nuovo",
    "to": "Day-To-Day"
+  },
+  {
+   "player": "Deandre Ayton",
+   "team": "Washington Wizards",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
