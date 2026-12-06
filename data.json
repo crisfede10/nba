@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06T00:58:33.733349Z",
+ "updated": "2026-12-06T03:54:24.590467Z",
  "finished": [
+  {
+   "date": "2026-12-06T00:30Z",
+   "state": "post",
+   "home": "DET",
+   "away": "BOS",
+   "homeName": "Detroit Pistons",
+   "awayName": "Boston Celtics",
+   "hs": 103,
+   "as": 117
+  },
   {
    "date": "2026-12-05T02:30Z",
    "state": "post",
@@ -190,40 +200,18 @@
    "awayName": "LA Clippers",
    "hs": 94,
    "as": 104
-  },
-  {
-   "date": "2026-12-02T01:30Z",
-   "state": "post",
-   "home": "HOU",
-   "away": "TOR",
-   "homeName": "Houston Rockets",
-   "awayName": "Toronto Raptors",
-   "hs": 119,
-   "as": 114
   }
  ],
  "upcoming": [
   {
-   "date": "2026-12-06T00:30Z",
-   "state": "in",
-   "home": "DET",
-   "away": "BOS",
-   "homeName": "Detroit Pistons",
-   "awayName": "Boston Celtics",
-   "hs": 13,
-   "as": 16,
-   "pHome": 63.3,
-   "why": []
-  },
-  {
    "date": "2026-12-06T03:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "POR",
    "away": "MEM",
    "homeName": "Portland Trail Blazers",
    "awayName": "Memphis Grizzlies",
-   "hs": 0,
-   "as": 0,
+   "hs": 28,
+   "as": 37,
    "pHome": 64.0,
    "why": []
   },
@@ -290,12 +278,8 @@
    "awayName": "LA Clippers",
    "hs": 0,
    "as": 0,
-   "pHome": 90.2,
-   "why": [
-    "Darius Garland (Day-To-Day, LAC)",
-    "Brandon Ingram (Day-To-Day, LAC)",
-    "Rui Hachimura (Day-To-Day, LAC)"
-   ]
+   "pHome": 88.3,
+   "why": []
   },
   {
    "date": "2026-12-07T00:00Z",
@@ -372,12 +356,14 @@
   {
    "date": "2026-12-08T05:00Z",
    "state": "pre",
-   "home": "TBD",
-   "away": "TBD",
-   "homeName": "TBD",
-   "awayName": "TBD",
+   "home": "ATL",
+   "away": "BOS",
+   "homeName": "Atlanta Hawks",
+   "awayName": "Boston Celtics",
    "hs": 0,
-   "as": 0
+   "as": 0,
+   "pHome": 56.5,
+   "why": []
   },
   {
    "date": "2026-12-08T05:00Z",
@@ -393,8 +379,8 @@
  "defense": [
   {
    "team": "DET",
-   "allowed": 97.8,
-   "games": 6,
+   "allowed": 100.6,
+   "games": 7,
    "rank": 1
   },
   {
@@ -405,8 +391,8 @@
   },
   {
    "team": "BOS",
-   "allowed": 102.8,
-   "games": 6,
+   "allowed": 102.9,
+   "games": 7,
    "rank": 3
   },
   {
@@ -776,10 +762,10 @@
      "l": 7
     },
     {
-     "team": "Detroit Pistons",
-     "abbr": "DET",
-     "w": 14,
-     "l": 7
+     "team": "Boston Celtics",
+     "abbr": "BOS",
+     "w": 15,
+     "l": 8
     },
     {
      "team": "Atlanta Hawks",
@@ -788,8 +774,8 @@
      "l": 8
     },
     {
-     "team": "Boston Celtics",
-     "abbr": "BOS",
+     "team": "Detroit Pistons",
+     "abbr": "DET",
      "w": 14,
      "l": 8
     },
@@ -1100,6 +1086,20 @@
    "date": "2026-12-02T22:45Z"
   },
   {
+   "player": "Paul Reed",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "note": "Reed headed back to the locker room after twisting his right ankle during Saturday's game against the Celtics, Bobby Krivitsky of Forbes.com reports.",
+   "date": "2026-12-06T02:16Z"
+  },
+  {
+   "player": "Javonte Green",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "note": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes.",
+   "date": "2026-12-06T02:03Z"
+  },
+  {
    "player": "Cade Cunningham",
    "team": "Detroit Pistons",
    "status": "Out",
@@ -1196,27 +1196,6 @@
    "status": "Out",
    "note": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
    "date": "2026-12-04T20:51Z"
-  },
-  {
-   "player": "Darius Garland",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes.",
-   "date": "2026-12-03T15:05Z"
-  },
-  {
-   "player": "Brandon Ingram",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo.",
-   "date": "2026-12-03T06:04Z"
-  },
-  {
-   "player": "Rui Hachimura",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports.",
-   "date": "2026-12-03T06:04Z"
   },
   {
    "player": "Bradley Beal",
@@ -1613,40 +1592,16 @@
  ],
  "changes": [
   {
-   "player": "Jarrett Allen",
-   "team": "Cleveland Cavaliers",
+   "player": "Paul Reed",
+   "team": "Detroit Pistons",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Tari Eason",
-   "team": "Houston Rockets",
+   "player": "Javonte Green",
+   "team": "Detroit Pistons",
    "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Isaiah Crawford",
-   "team": "Houston Rockets",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "from": "Day-To-Day",
    "to": "Out"
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "New York Knicks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Deandre Ayton",
-   "team": "Washington Wizards",
-   "from": "nuovo",
-   "to": "Day-To-Day"
   }
  ]
 }
