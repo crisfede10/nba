@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:44:02.343144Z",
+ "updated": "2026-12-06T00:58:33.733349Z",
  "finished": [
   {
    "date": "2026-12-05T02:30Z",
@@ -205,13 +205,13 @@
  "upcoming": [
   {
    "date": "2026-12-06T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": "DET",
    "away": "BOS",
    "homeName": "Detroit Pistons",
    "awayName": "Boston Celtics",
-   "hs": 0,
-   "as": 0,
+   "hs": 13,
+   "as": 16,
    "pHome": 63.3,
    "why": []
   },
@@ -262,8 +262,10 @@
    "awayName": "Orlando Magic",
    "hs": 0,
    "as": 0,
-   "pHome": 48.1,
-   "why": []
+   "pHome": 46.9,
+   "why": [
+    "Jarrett Allen (Day-To-Day, CLE)"
+   ]
   },
   {
    "date": "2026-12-06T23:00Z",
@@ -274,9 +276,9 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 72.2,
+   "pHome": 72.8,
    "why": [
-    "Karl-Anthony Towns (Day-To-Day, NY)"
+    "OG Anunoby (Day-To-Day, NY)"
    ]
   },
   {
@@ -288,9 +290,11 @@
    "awayName": "LA Clippers",
    "hs": 0,
    "as": 0,
-   "pHome": 89.3,
+   "pHome": 90.2,
    "why": [
-    "Darius Garland (Day-To-Day, LAC)"
+    "Darius Garland (Day-To-Day, LAC)",
+    "Brandon Ingram (Day-To-Day, LAC)",
+    "Rui Hachimura (Day-To-Day, LAC)"
    ]
   },
   {
@@ -379,9 +383,9 @@
    "date": "2026-12-08T05:00Z",
    "state": "pre",
    "home": "TBD",
-   "away": "TBD",
+   "away": "SA",
    "homeName": "TBD",
-   "awayName": "TBD",
+   "awayName": "San Antonio Spurs",
    "hs": 0,
    "as": 0
   }
@@ -401,14 +405,14 @@
   },
   {
    "team": "BOS",
-   "allowed": 102.0,
-   "games": 7,
+   "allowed": 102.8,
+   "games": 6,
    "rank": 3
   },
   {
    "team": "MEM",
-   "allowed": 103.4,
-   "games": 7,
+   "allowed": 103.3,
+   "games": 6,
    "rank": 4
   },
   {
@@ -437,43 +441,43 @@
   },
   {
    "team": "POR",
-   "allowed": 106.3,
-   "games": 7,
+   "allowed": 107.8,
+   "games": 6,
    "rank": 9
   },
   {
-   "team": "MIN",
-   "allowed": 107.9,
+   "team": "PHI",
+   "allowed": 108.1,
    "games": 7,
    "rank": 10
   },
   {
-   "team": "SA",
-   "allowed": 109.8,
-   "games": 8,
-   "rank": 11
-  },
-  {
    "team": "LAC",
-   "allowed": 109.9,
-   "games": 7,
-   "rank": 12
+   "allowed": 109.8,
+   "games": 6,
+   "rank": 11
   },
   {
    "team": "CHA",
    "allowed": 110.0,
    "games": 5,
-   "rank": 13
+   "rank": 12
   },
   {
-   "team": "PHI",
-   "allowed": 110.8,
-   "games": 8,
-   "rank": 14
+   "team": "MIN",
+   "allowed": 110.0,
+   "games": 6,
+   "rank": 13
   },
   {
    "team": "PHX",
    "allowed": 110.8,
+   "games": 6,
+   "rank": 14
+  },
+  {
+   "team": "MIL",
+   "allowed": 111.2,
    "games": 6,
    "rank": 15
   },
@@ -484,80 +488,80 @@
    "rank": 16
   },
   {
-   "team": "NY",
-   "allowed": 111.6,
-   "games": 7,
-   "rank": 17
-  },
-  {
-   "team": "DAL",
-   "allowed": 111.7,
-   "games": 7,
-   "rank": 18
-  },
-  {
    "team": "TOR",
    "allowed": 112.0,
    "games": 5,
-   "rank": 19
+   "rank": 17
+  },
+  {
+   "team": "SA",
+   "allowed": 112.4,
+   "games": 7,
+   "rank": 18
   },
   {
    "team": "UTAH",
    "allowed": 113.0,
    "games": 6,
-   "rank": 20
+   "rank": 19
   },
   {
    "team": "IND",
    "allowed": 113.0,
    "games": 6,
+   "rank": 20
+  },
+  {
+   "team": "DAL",
+   "allowed": 113.7,
+   "games": 6,
    "rank": 21
   },
   {
-   "team": "MIL",
-   "allowed": 114.1,
-   "games": 7,
+   "team": "NY",
+   "allowed": 114.2,
+   "games": 6,
    "rank": 22
   },
   {
    "team": "NO",
-   "allowed": 114.5,
-   "games": 6,
+   "allowed": 114.6,
+   "games": 5,
    "rank": 23
-  },
-  {
-   "team": "SAC",
-   "allowed": 115.5,
-   "games": 6,
-   "rank": 24
   },
   {
    "team": "BKN",
    "allowed": 116.5,
    "games": 6,
-   "rank": 25
+   "rank": 24
   },
   {
    "team": "WSH",
    "allowed": 116.6,
    "games": 5,
-   "rank": 26
+   "rank": 25
   },
   {
    "team": "OKC",
    "allowed": 116.7,
    "games": 6,
-   "rank": 27
+   "rank": 26
   },
   {
    "team": "CHI",
    "allowed": 117.3,
    "games": 6,
-   "rank": 28
+   "rank": 27
   },
   {
    "team": "CLE",
    "allowed": 119.0,
+   "games": 5,
+   "rank": 28
+  },
+  {
+   "team": "SAC",
+   "allowed": 119.4,
    "games": 5,
    "rank": 29
   },
@@ -572,32 +576,19 @@
   {
    "player": "Victor Wembanyama",
    "team": "SA",
-   "avg": 41.6,
-   "games": 5,
+   "avg": 39.5,
+   "games": 4,
    "last": [
-    50,
     44,
     40,
     34,
     40
    ],
-   "next": null
-  },
-  {
-   "player": "Tyler Herro",
-   "team": "MIL",
-   "avg": 36.7,
-   "games": 3,
-   "last": [
-    50,
-    32,
-    28
-   ],
    "next": {
-    "team": "UTAH",
-    "date": "2026-12-06T22:00Z",
-    "rank": 20,
-    "allowed": 113.0,
+    "team": "TBD",
+    "date": "2026-12-08T05:00Z",
+    "rank": null,
+    "allowed": null,
     "home": false
    }
   },
@@ -615,7 +606,7 @@
    "next": {
     "team": "CHA",
     "date": "2026-12-08T00:30Z",
-    "rank": 13,
+    "rank": 12,
     "allowed": 110.0,
     "home": true
    }
@@ -634,8 +625,8 @@
    "next": {
     "team": "SAC",
     "date": "2026-12-07T02:00Z",
-    "rank": 24,
-    "allowed": 115.5,
+    "rank": 29,
+    "allowed": 119.4,
     "home": true
    }
   },
@@ -654,7 +645,7 @@
    "next": {
     "team": "OKC",
     "date": "2026-12-07T00:00Z",
-    "rank": 27,
+    "rank": 26,
     "allowed": 116.7,
     "home": false
    }
@@ -680,6 +671,23 @@
    }
   },
   {
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "avg": 33.0,
+   "games": 2,
+   "last": [
+    34,
+    32
+   ],
+   "next": {
+    "team": "LAC",
+    "date": "2026-12-07T00:00Z",
+    "rank": 11,
+    "allowed": 109.8,
+    "home": true
+   }
+  },
+  {
    "player": "Coby White",
    "team": "CHA",
    "avg": 31.3,
@@ -692,7 +700,7 @@
    "next": {
     "team": "TOR",
     "date": "2026-12-08T00:30Z",
-    "rank": 19,
+    "rank": 17,
     "allowed": 112.0,
     "home": false
    }
@@ -711,7 +719,7 @@
    "next": {
     "team": "IND",
     "date": "2026-12-08T00:00Z",
-    "rank": 21,
+    "rank": 20,
     "allowed": 113.0,
     "home": false
    }
@@ -728,27 +736,26 @@
    "next": {
     "team": "LAC",
     "date": "2026-12-07T00:00Z",
-    "rank": 12,
-    "allowed": 109.9,
+    "rank": 11,
+    "allowed": 109.8,
     "home": true
    }
   },
   {
-   "player": "Jaden McDaniels",
-   "team": "MIN",
-   "avg": 30.3,
-   "games": 3,
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "avg": 30.0,
+   "games": 2,
    "last": [
-    25,
-    34,
-    32
+    32,
+    28
    ],
    "next": {
-    "team": "LAC",
-    "date": "2026-12-07T00:00Z",
-    "rank": 12,
-    "allowed": 109.9,
-    "home": true
+    "team": "UTAH",
+    "date": "2026-12-06T22:00Z",
+    "rank": 19,
+    "allowed": 113.0,
+    "home": false
    }
   }
  ],
@@ -1023,6 +1030,13 @@
    "date": "2026-11-12T21:35Z"
   },
   {
+   "player": "Jarrett Allen",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "note": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando.",
+   "date": "2026-12-05T22:07Z"
+  },
+  {
    "player": "Norchad Omier",
    "team": "Cleveland Cavaliers",
    "status": "Out",
@@ -1135,6 +1149,20 @@
    "date": "2026-10-16T16:11Z"
   },
   {
+   "player": "Tari Eason",
+   "team": "Houston Rockets",
+   "status": "Day-To-Day",
+   "note": "Eason (illness) is questionable for Sunday's game against the Suns.",
+   "date": "2026-12-05T23:21Z"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "team": "Houston Rockets",
+   "status": "Day-To-Day",
+   "note": "Crawford (knee) is listed as questionable Sunday's game against Phoenix.",
+   "date": "2026-12-05T23:18Z"
+  },
+  {
    "player": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -1205,13 +1233,6 @@
    "date": "2026-08-26T20:04Z"
   },
   {
-   "player": "Matisse Thybulle",
-   "team": "Los Angeles Lakers",
-   "status": "Day-To-Day",
-   "note": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes.",
-   "date": "2026-12-03T05:42Z"
-  },
-  {
    "player": "Scotty Pippen Jr.",
    "team": "Memphis Grizzlies",
    "status": "Out",
@@ -1257,15 +1278,8 @@
    "player": "Kasparas Jakucionis",
    "team": "Milwaukee Bucks",
    "status": "Out",
-   "note": "Milwaukee recalled Jakucionis from the G League's Wisconsin Herd on Wednesday.",
-   "date": "2026-12-03T15:34Z"
-  },
-  {
-   "player": "Cormac Ryan",
-   "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "note": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls.",
-   "date": "2026-12-02T16:01Z"
+   "note": "Jakucionis (ankle) is listed as probable for Sunday's game against Utah.",
+   "date": "2026-12-05T23:55Z"
   },
   {
    "player": "Myles Turner",
@@ -1275,18 +1289,11 @@
    "date": "2026-11-30T19:18Z"
   },
   {
-   "player": "Rudy Gobert",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "note": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports.",
-   "date": "2026-12-03T06:04Z"
-  },
-  {
    "player": "LaMelo Ball",
    "team": "Minnesota Timberwolves",
    "status": "Out",
-   "note": "Head coach Chris Finch said Ball (ankle) won't play in Wednesday's game against the Clippers, Charlie Walton of ZoneCoverage.com reports.",
-   "date": "2026-12-02T15:51Z"
+   "note": "Ball (ankle) has been ruled out for Sunday's game against the Clippers.",
+   "date": "2026-12-05T22:10Z"
   },
   {
    "player": "Jaylen Clark",
@@ -1340,23 +1347,16 @@
   {
    "player": "Jordan Clarkson",
    "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "note": "Clarkson (foot) didn't participate in Saturday's practice, Jared Schwartz of the New York Post reports.",
-   "date": "2026-12-05T18:38Z"
-  },
-  {
-   "player": "Karl-Anthony Towns",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "note": "Towns (Achilles) participated in Saturday's practice, Jared Schwartz of the New York Post reports.",
-   "date": "2026-12-05T18:36Z"
-  },
-  {
-   "player": "Andre Drummond",
-   "team": "New York Knicks",
    "status": "Out",
-   "note": "Drummond (concussion) practiced with the Knicks on Saturday, Jared Schwartz of the New York Post reports.",
-   "date": "2026-12-05T18:36Z"
+   "note": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
+   "date": "2026-12-05T22:13Z"
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "note": "Anunoby is questionable for Sunday's game against the Wizards due to right hamstring tightness.",
+   "date": "2026-12-05T22:06Z"
   },
   {
    "player": "Jaden Akins",
@@ -1364,13 +1364,6 @@
    "status": "Day-To-Day",
    "note": "",
    "date": "2026-12-05T16:09Z"
-  },
-  {
-   "player": "Ajay Mitchell",
-   "team": "Oklahoma City Thunder",
-   "status": "Day-To-Day",
-   "note": "Mitchell (undisclosed) did not return to Wednesday's 119-111 loss to the Nets. He finished with 13 points (5-11 FG, 1-4 3Pt, 2-2 FT), two rebounds and four assists over 31 minutes.",
-   "date": "2026-12-03T04:05Z"
   },
   {
    "player": "Jaylin Williams",
@@ -1460,8 +1453,8 @@
    "player": "Dejounte Murray",
    "team": "Phoenix Suns",
    "status": "Out",
-   "note": "The Pelicans traded Murray (ankle), a second-round pick and a second-round pick swap to Phoenix in exchange for Jalen Green (illness), Shams Charania of ESPN reports.",
-   "date": "2026-12-03T05:32Z"
+   "note": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning.",
+   "date": "2026-12-05T23:29Z"
   },
   {
    "player": "Mark Williams",
@@ -1555,18 +1548,18 @@
    "date": "2026-12-03T05:54Z"
   },
   {
-   "player": "Josh Green",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "note": "Green (ankle) has been ruled out for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-05T21:26Z"
-  },
-  {
    "player": "Svi Mykhailiuk",
    "team": "Utah Jazz",
    "status": "Out",
-   "note": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland.",
-   "date": "2026-12-03T01:05Z"
+   "note": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
+   "date": "2026-12-06T00:07Z"
+  },
+  {
+   "player": "Josh Green",
+   "team": "Utah Jazz",
+   "status": "Out",
+   "note": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports.",
+   "date": "2026-12-05T21:34Z"
   },
   {
    "player": "Lauri Markkanen",
@@ -1581,6 +1574,13 @@
    "status": "Out",
    "note": "Jackson has been diagnosed with a torn MCL in his right knee and will be sidelined for 6-to-8 weeks, per Shams Charania of ESPN.",
    "date": "2026-10-27T19:25Z"
+  },
+  {
+   "player": "Deandre Ayton",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "note": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks.",
+   "date": "2026-12-05T21:48Z"
   },
   {
    "player": "Tristan Vukcevic",
@@ -1613,16 +1613,40 @@
  ],
  "changes": [
   {
-   "player": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
+   "player": "Jarrett Allen",
+   "team": "Cleveland Cavaliers",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Tari Eason",
+   "team": "Houston Rockets",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "team": "Houston Rockets",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "team": "New York Knicks",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Josh Green",
-   "team": "Utah Jazz",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "player": "OG Anunoby",
+   "team": "New York Knicks",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Deandre Ayton",
+   "team": "Washington Wizards",
+   "from": "nuovo",
+   "to": "Day-To-Day"
   }
  ]
 }
