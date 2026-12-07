@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:03:33.478792Z",
+ "updated": "2026-12-07T21:55:30.108951Z",
  "finished": [
   {
    "date": "2026-12-07T02:00Z",
@@ -401,8 +401,10 @@
    "awayName": "Denver Nuggets",
    "hs": 0,
    "as": 0,
-   "pHome": 56.2,
-   "why": []
+   "pHome": 59.1,
+   "why": [
+    "Jamal Murray (Day-To-Day, DEN)"
+   ]
   },
   {
    "date": "2026-12-11T03:00Z",
@@ -1145,6 +1147,13 @@
    "date": "2026-11-26T23:59Z"
   },
   {
+   "player": "Jamal Murray",
+   "team": "Denver Nuggets",
+   "status": "Day-To-Day",
+   "note": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
+   "date": "2026-12-07T19:30Z"
+  },
+  {
    "player": "Spencer Jones",
    "team": "Denver Nuggets",
    "status": "Out",
@@ -1320,18 +1329,18 @@
    "date": "2026-11-30T19:18Z"
   },
   {
-   "player": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "note": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.",
-   "date": "2026-12-07T17:24Z"
-  },
-  {
    "player": "Donte DiVincenzo",
    "team": "Minnesota Timberwolves",
    "status": "Out",
-   "note": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.",
-   "date": "2026-12-07T17:22Z"
+   "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+   "date": "2026-12-07T20:00Z"
+  },
+  {
+   "player": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "note": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+   "date": "2026-12-07T19:55Z"
   },
   {
    "player": "Jaden McDaniels",
@@ -1644,26 +1653,8 @@
  ],
  "changes": [
   {
-   "player": "Luguentz Dort",
-   "team": "Atlanta Hawks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Karlo Matkovic",
-   "team": "New Orleans Pelicans",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Dalton Knecht",
-   "team": "New York Knicks",
+   "player": "Jamal Murray",
+   "team": "Denver Nuggets",
    "from": "nuovo",
    "to": "Day-To-Day"
   }
