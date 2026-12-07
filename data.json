@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:02:00.193544Z",
+ "updated": "2026-12-07T19:03:33.478792Z",
  "finished": [
   {
    "date": "2026-12-07T02:00Z",
@@ -1007,9 +1007,9 @@
   {
    "player": "Luguentz Dort",
    "team": "Atlanta Hawks",
-   "status": "Day-To-Day",
-   "note": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-   "date": "2026-12-05T07:00Z"
+   "status": "Out",
+   "note": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+   "date": "2026-12-07T16:08Z"
   },
   {
    "player": "Asa Newell",
@@ -1038,13 +1038,6 @@
    "status": "Out",
    "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "date": "2026-09-21T19:50Z"
-  },
-  {
-   "player": "Egor Demin",
-   "team": "Brooklyn Nets",
-   "status": "Day-To-Day",
-   "note": "Demin (back) is listed as probable for Monday's game against the Bulls.",
-   "date": "2026-12-06T20:41Z"
   },
   {
    "player": "Moritz Wagner",
@@ -1078,8 +1071,8 @@
    "player": "Norman Powell",
    "team": "Chicago Bulls",
    "status": "Out",
-   "note": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets.",
-   "date": "2026-12-06T19:08Z"
+   "note": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
+   "date": "2026-12-07T17:36Z"
   },
   {
    "player": "Caleb Wilson",
@@ -1309,8 +1302,8 @@
    "player": "Pelle Larsson",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "note": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
-   "date": "2026-12-06T20:52Z"
+   "note": "Larsson (ankle) has been upgraded to probable for Monday's game against the Pacers.",
+   "date": "2026-12-07T16:23Z"
   },
   {
    "player": "Giannis Antetokounmpo",
@@ -1327,6 +1320,20 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "note": "Clark (hamstring) was assigned to the G League's Iowa Wolves on Monday.",
+   "date": "2026-12-07T17:24Z"
+  },
+  {
+   "player": "Donte DiVincenzo",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "note": "DiVincenzo (Achilles) was assigned to the G League's Iowa Wolves on Monday.",
+   "date": "2026-12-07T17:22Z"
+  },
+  {
    "player": "Jaden McDaniels",
    "team": "Minnesota Timberwolves",
    "status": "Day-To-Day",
@@ -1341,20 +1348,6 @@
    "date": "2026-12-05T22:10Z"
   },
   {
-   "player": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "note": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
-   "date": "2026-11-29T19:07Z"
-  },
-  {
-   "player": "Donte DiVincenzo",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "note": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
-   "date": "2026-11-24T17:10Z"
-  },
-  {
    "player": "Anthony Edwards",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -1362,18 +1355,18 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
-   "date": "2026-12-06T21:29Z"
-  },
-  {
    "player": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
-   "date": "2026-12-06T21:27Z"
+   "status": "Out",
+   "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
+   "date": "2026-12-07T17:38Z"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "status": "Out",
+   "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+   "date": "2026-12-07T17:38Z"
   },
   {
    "player": "Julian Reese",
@@ -1381,6 +1374,13 @@
    "status": "Day-To-Day",
    "note": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
    "date": "2026-11-25T16:11Z"
+  },
+  {
+   "player": "Dalton Knecht",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "note": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+   "date": "2026-12-07T16:31Z"
   },
   {
    "player": "OG Anunoby",
@@ -1395,13 +1395,6 @@
    "status": "Out",
    "note": "Clarkson (foot) has been ruled out for Sunday's game against Washington.",
    "date": "2026-12-05T22:13Z"
-  },
-  {
-   "player": "Jaden Akins",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "note": "",
-   "date": "2026-12-05T16:09Z"
   },
   {
    "player": "Jaylin Williams",
@@ -1470,15 +1463,15 @@
    "player": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "note": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
-   "date": "2026-12-03T22:07Z"
+   "note": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
+   "date": "2026-12-07T17:57Z"
   },
   {
    "player": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "note": "Brown (hamstring) is out for Friday's game against Atlanta.",
-   "date": "2026-12-03T22:04Z"
+   "note": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
+   "date": "2026-12-07T17:56Z"
   },
   {
    "player": "Ariel Hukporti",
@@ -1651,10 +1644,28 @@
  ],
  "changes": [
   {
-   "player": "Gary Payton II",
-   "team": "Golden State Warriors",
-   "from": "nuovo",
+   "player": "Luguentz Dort",
+   "team": "Atlanta Hawks",
+   "from": "Day-To-Day",
    "to": "Out"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "team": "New Orleans Pelicans",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Dalton Knecht",
+   "team": "New York Knicks",
+   "from": "nuovo",
+   "to": "Day-To-Day"
   }
  ]
 }
