@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-07T04:04:19.936251Z",
+ "updated": "2026-12-07T07:30:53.521420Z",
  "finished": [
+  {
+   "date": "2026-12-07T02:00Z",
+   "state": "post",
+   "home": "DEN",
+   "away": "SAC",
+   "homeName": "Denver Nuggets",
+   "awayName": "Sacramento Kings",
+   "hs": 115,
+   "as": 102
+  },
   {
    "date": "2026-12-07T00:00Z",
    "state": "post",
@@ -190,31 +200,9 @@
    "awayName": "Los Angeles Lakers",
    "hs": 123,
    "as": 129
-  },
-  {
-   "date": "2026-12-03T01:00Z",
-   "state": "post",
-   "home": "MIL",
-   "away": "NY",
-   "homeName": "Milwaukee Bucks",
-   "awayName": "New York Knicks",
-   "hs": 114,
-   "as": 103
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-07T02:00Z",
-   "state": "in",
-   "home": "DEN",
-   "away": "SAC",
-   "homeName": "Denver Nuggets",
-   "awayName": "Sacramento Kings",
-   "hs": 104,
-   "as": 88,
-   "pHome": 86.5,
-   "why": []
-  },
   {
    "date": "2026-12-08T00:00Z",
    "state": "pre",
@@ -413,7 +401,7 @@
    "awayName": "Denver Nuggets",
    "hs": 0,
    "as": 0,
-   "pHome": 62.3,
+   "pHome": 56.2,
    "why": []
   },
   {
@@ -437,7 +425,7 @@
    "awayName": "Minnesota Timberwolves",
    "hs": 0,
    "as": 0,
-   "pHome": 11.1,
+   "pHome": 10.7,
    "why": [
     "Jaden McDaniels (Day-To-Day, MIN)"
    ]
@@ -577,27 +565,27 @@
    "rank": 20
   },
   {
+   "team": "DEN",
+   "allowed": 113.0,
+   "games": 6,
+   "rank": 21
+  },
+  {
    "team": "DAL",
    "allowed": 113.6,
    "games": 5,
-   "rank": 21
+   "rank": 22
   },
   {
    "team": "NO",
    "allowed": 114.6,
    "games": 5,
-   "rank": 22
+   "rank": 23
   },
   {
    "team": "MIL",
    "allowed": 114.7,
    "games": 7,
-   "rank": 23
-  },
-  {
-   "team": "DEN",
-   "allowed": 115.2,
-   "games": 5,
    "rank": 24
   },
   {
@@ -619,15 +607,15 @@
    "rank": 27
   },
   {
-   "team": "CLE",
-   "allowed": 118.8,
+   "team": "SAC",
+   "allowed": 118.7,
    "games": 6,
    "rank": 28
   },
   {
-   "team": "SAC",
-   "allowed": 119.4,
-   "games": 5,
+   "team": "CLE",
+   "allowed": 118.8,
+   "games": 6,
    "rank": 29
   },
   {
@@ -705,8 +693,8 @@
    "next": {
     "team": "SAC",
     "date": "2026-12-11T03:00Z",
-    "rank": 29,
-    "allowed": 119.4,
+    "rank": 28,
+    "allowed": 118.7,
     "home": false
    }
   },
@@ -741,11 +729,11 @@
     39
    ],
    "next": {
-    "team": "SAC",
-    "date": "2026-12-07T02:00Z",
-    "rank": 29,
-    "allowed": 119.4,
-    "home": true
+    "team": "GS",
+    "date": "2026-12-11T03:00Z",
+    "rank": 14,
+    "allowed": 110.8,
+    "home": false
    }
   },
   {
@@ -817,8 +805,8 @@
    "next": {
     "team": "SAC",
     "date": "2026-12-11T03:00Z",
-    "rank": 29,
-    "allowed": 119.4,
+    "rank": 28,
+    "allowed": 118.7,
     "home": false
    }
   }
@@ -961,7 +949,7 @@
     {
      "team": "Denver Nuggets",
      "abbr": "DEN",
-     "w": 11,
+     "w": 12,
      "l": 9
     },
     {
@@ -1010,7 +998,7 @@
      "team": "Sacramento Kings",
      "abbr": "SAC",
      "w": 2,
-     "l": 19
+     "l": 20
     }
    ]
   }
@@ -1654,30 +1642,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Meleek Thomas",
-   "team": "Cleveland Cavaliers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jaden McDaniels",
-   "team": "Minnesota Timberwolves",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "New York Knicks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Deandre Ayton",
-   "team": "Washington Wizards",
-   "from": "Out",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
