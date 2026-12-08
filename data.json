@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:11:54.937447Z",
+ "updated": "2026-12-08T15:58:59.502389Z",
  "finished": [
   {
    "date": "2026-12-08T01:00Z",
@@ -1156,9 +1156,9 @@
   {
    "player": "Gary Payton II",
    "team": "Golden State Warriors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
-   "date": "2026-12-07T14:59Z"
+   "date": "2026-12-08T15:41Z"
   },
   {
    "player": "Kristaps Porzingis",
@@ -1331,16 +1331,16 @@
   {
    "player": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
-   "date": "2026-12-07T17:38Z"
+   "date": "2026-12-08T15:13Z"
   },
   {
    "player": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
-   "date": "2026-12-07T17:38Z"
+   "date": "2026-12-08T15:13Z"
   },
   {
    "player": "Julian Reese",
@@ -1616,5 +1616,24 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Gary Payton II",
+   "team": "Golden State Warriors",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "team": "New Orleans Pelicans",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "from": "Out",
+   "to": "Day-To-Day"
+  }
+ ]
 }
