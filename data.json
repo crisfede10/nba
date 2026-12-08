@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:58:59.502389Z",
+ "updated": "2026-12-08T18:56:44.575191Z",
  "finished": [
   {
    "date": "2026-12-08T01:00Z",
@@ -224,10 +224,10 @@
    "awayName": "San Antonio Spurs",
    "hs": 0,
    "as": 0,
-   "pHome": 38.6,
+   "pHome": 37.2,
    "why": [
-    "Cedric Coward (Day-To-Day, MEM)",
-    "Ty Jerome (Day-To-Day, MEM)"
+    "Ty Jerome (Out, MEM)",
+    "Cedric Coward (Day-To-Day, MEM)"
    ]
   },
   {
@@ -1224,6 +1224,13 @@
    "date": "2026-08-26T20:04Z"
   },
   {
+   "player": "Ty Jerome",
+   "team": "Memphis Grizzlies",
+   "status": "Out",
+   "note": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-08T17:55Z"
+  },
+  {
    "player": "Cedric Coward",
    "team": "Memphis Grizzlies",
    "status": "Day-To-Day",
@@ -1243,13 +1250,6 @@
    "status": "Out",
    "note": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
    "date": "2026-12-07T23:08Z"
-  },
-  {
-   "player": "Ty Jerome",
-   "team": "Memphis Grizzlies",
-   "status": "Day-To-Day",
-   "note": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:07Z"
   },
   {
    "player": "Cameron Boozer",
@@ -1437,15 +1437,15 @@
    "player": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "note": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
-   "date": "2026-12-07T17:57Z"
+   "note": "Wade (hamstring/illness) didn't practice Tuesday, Ky Carlin of USA Today reports.",
+   "date": "2026-12-08T17:50Z"
   },
   {
    "player": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "note": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
-   "date": "2026-12-07T17:56Z"
+   "note": "Brown (hamstring) was a partial participant in Tuesday's practice, Ky Carlin of USA Today reports.",
+   "date": "2026-12-08T17:45Z"
   },
   {
    "player": "Ariel Hukporti",
@@ -1516,6 +1516,13 @@
    "status": "Out",
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21T04:22Z"
+  },
+  {
+   "player": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "date": "2026-12-08T18:19Z"
   },
   {
    "player": "Tobias Harris",
@@ -1618,22 +1625,16 @@
  ],
  "changes": [
   {
-   "player": "Gary Payton II",
-   "team": "Golden State Warriors",
-   "from": "Out",
-   "to": "Day-To-Day"
+   "player": "Ty Jerome",
+   "team": "Memphis Grizzlies",
+   "from": "Day-To-Day",
+   "to": "Out"
   },
   {
-   "player": "Karlo Matkovic",
-   "team": "New Orleans Pelicans",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
-   "from": "Out",
-   "to": "Day-To-Day"
+   "player": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "from": "nuovo",
+   "to": "Out"
   }
  ]
 }
