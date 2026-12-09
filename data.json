@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T04:25:22.474369Z",
+ "updated": "2026-12-09T07:41:25.236240Z",
  "finished": [
+  {
+   "date": "2026-12-09T02:30Z",
+   "state": "post",
+   "home": "MEM",
+   "away": "SA",
+   "homeName": "Memphis Grizzlies",
+   "awayName": "San Antonio Spurs",
+   "hs": 91,
+   "as": 109
+  },
   {
    "date": "2026-12-09T00:00Z",
    "state": "post",
@@ -190,33 +200,9 @@
    "awayName": "Washington Wizards",
    "hs": 125,
    "as": 121
-  },
-  {
-   "date": "2026-12-03T03:30Z",
-   "state": "post",
-   "home": "LAC",
-   "away": "MIN",
-   "homeName": "LA Clippers",
-   "awayName": "Minnesota Timberwolves",
-   "hs": 122,
-   "as": 124
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-09T02:30Z",
-   "state": "in",
-   "home": "MEM",
-   "away": "SA",
-   "homeName": "Memphis Grizzlies",
-   "awayName": "San Antonio Spurs",
-   "hs": 58,
-   "as": 74,
-   "pHome": 40.0,
-   "why": [
-    "Ty Jerome (Out, MEM)"
-   ]
-  },
   {
    "date": "2026-12-11T00:00Z",
    "state": "pre",
@@ -386,12 +372,14 @@
   {
    "date": "2026-12-12T01:00Z",
    "state": "pre",
-   "home": "TBD",
-   "away": "TBD",
-   "homeName": "TBD",
-   "awayName": "TBD",
+   "home": "BOS",
+   "away": "SA",
+   "homeName": "Boston Celtics",
+   "awayName": "San Antonio Spurs",
    "hs": 0,
-   "as": 0
+   "as": 0,
+   "pHome": 45.1,
+   "why": []
   },
   {
    "date": "2026-12-12T22:00Z",
@@ -402,10 +390,8 @@
    "awayName": "Milwaukee Bucks",
    "hs": 0,
    "as": 0,
-   "pHome": 83.9,
-   "why": [
-    "Ty Jerome (Out, MEM)"
-   ]
+   "pHome": 82.4,
+   "why": []
   },
   {
    "date": "2026-12-13T00:00Z",
@@ -457,6 +443,20 @@
     "Giannis Antetokounmpo (Day-To-Day, MIA)",
     "OG Anunoby (Day-To-Day, NY)"
    ]
+  },
+  {
+   "date": "2026-12-13T02:00Z",
+   "state": "pre",
+   "home": "PHX",
+   "away": "MIN",
+   "homeName": "Phoenix Suns",
+   "awayName": "Minnesota Timberwolves",
+   "hs": 0,
+   "as": 0,
+   "pHome": 32.0,
+   "why": [
+    "Jaden McDaniels (Day-To-Day, MIN)"
+   ]
   }
  ],
  "defense": [
@@ -468,8 +468,8 @@
   },
   {
    "team": "MEM",
-   "allowed": 99.5,
-   "games": 6,
+   "allowed": 100.9,
+   "games": 7,
    "rank": 2
   },
   {
@@ -539,51 +539,51 @@
    "rank": 13
   },
   {
-   "team": "IND",
-   "allowed": 111.0,
-   "games": 5,
+   "team": "SA",
+   "allowed": 110.1,
+   "games": 7,
    "rank": 14
   },
   {
-   "team": "TOR",
+   "team": "IND",
    "allowed": 111.0,
    "games": 5,
    "rank": 15
   },
   {
+   "team": "TOR",
+   "allowed": 111.0,
+   "games": 5,
+   "rank": 16
+  },
+  {
    "team": "PHX",
    "allowed": 111.2,
    "games": 6,
-   "rank": 16
+   "rank": 17
   },
   {
    "team": "DEN",
    "allowed": 111.6,
    "games": 5,
-   "rank": 17
+   "rank": 18
   },
   {
    "team": "GS",
    "allowed": 112.4,
    "games": 5,
-   "rank": 18
+   "rank": 19
   },
   {
    "team": "UTAH",
    "allowed": 112.4,
    "games": 5,
-   "rank": 19
+   "rank": 20
   },
   {
    "team": "CHI",
    "allowed": 112.6,
    "games": 5,
-   "rank": 20
-  },
-  {
-   "team": "SA",
-   "allowed": 113.3,
-   "games": 6,
    "rank": 21
   },
   {
@@ -664,19 +664,20 @@
   {
    "player": "Victor Wembanyama",
    "team": "SA",
-   "avg": 39.5,
-   "games": 4,
+   "avg": 38.6,
+   "games": 5,
    "last": [
     44,
     40,
     34,
-    40
+    40,
+    35
    ],
    "next": {
-    "team": "MEM",
-    "date": "2026-12-09T02:30Z",
-    "rank": 2,
-    "allowed": 99.5,
+    "team": "BOS",
+    "date": "2026-12-12T01:00Z",
+    "rank": 4,
+    "allowed": 102.2,
     "home": false
    }
   },
@@ -692,7 +693,7 @@
    "next": {
     "team": "GS",
     "date": "2026-12-11T03:00Z",
-    "rank": 18,
+    "rank": 19,
     "allowed": 112.4,
     "home": false
    }
@@ -712,7 +713,7 @@
    "next": {
     "team": "UTAH",
     "date": "2026-12-11T03:00Z",
-    "rank": 19,
+    "rank": 20,
     "allowed": 112.4,
     "home": true
    }
@@ -821,7 +822,7 @@
    "next": {
     "team": "PHX",
     "date": "2026-12-11T02:00Z",
-    "rank": 16,
+    "rank": 17,
     "allowed": 111.2,
     "home": false
    }
@@ -929,7 +930,7 @@
     {
      "team": "San Antonio Spurs",
      "abbr": "SA",
-     "w": 19,
+     "w": 20,
      "l": 5
     },
     {
@@ -951,16 +952,16 @@
      "l": 6
     },
     {
-     "team": "Memphis Grizzlies",
-     "abbr": "MEM",
-     "w": 16,
-     "l": 8
-    },
-    {
      "team": "Portland Trail Blazers",
      "abbr": "POR",
      "w": 15,
      "l": 8
+    },
+    {
+     "team": "Memphis Grizzlies",
+     "abbr": "MEM",
+     "w": 16,
+     "l": 9
     },
     {
      "team": "Denver Nuggets",
@@ -1294,18 +1295,18 @@
    "date": "2026-12-08T20:43Z"
   },
   {
+   "player": "Ty Jerome",
+   "team": "Memphis Grizzlies",
+   "status": "Day-To-Day",
+   "note": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-09T05:33Z"
+  },
+  {
    "player": "Jerami Grant",
    "team": "Memphis Grizzlies",
    "status": "Out",
    "note": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-09T01:36Z"
-  },
-  {
-   "player": "Ty Jerome",
-   "team": "Memphis Grizzlies",
-   "status": "Out",
-   "note": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-08T17:55Z"
   },
   {
    "player": "Cameron Boozer",
@@ -1574,18 +1575,25 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
+   "date": "2026-12-09T05:33Z"
+  },
+  {
+   "player": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
+   "date": "2026-12-09T05:03Z"
+  },
+  {
    "player": "Dylan Harper",
    "team": "San Antonio Spurs",
    "status": "Day-To-Day",
    "note": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
    "date": "2026-12-09T03:43Z"
-  },
-  {
-   "player": "Luke Kornet",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "note": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "date": "2026-12-08T18:19Z"
   },
   {
    "player": "Tobias Harris",
@@ -1688,7 +1696,19 @@
  ],
  "changes": [
   {
-   "player": "Dylan Harper",
+   "player": "Ty Jerome",
+   "team": "Memphis Grizzlies",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Keldon Johnson",
    "team": "San Antonio Spurs",
    "from": "nuovo",
    "to": "Day-To-Day"
