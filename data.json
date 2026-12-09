@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:53:58.600826Z",
+ "updated": "2026-12-09T01:13:37.127762Z",
  "finished": [
   {
    "date": "2026-12-08T01:00Z",
@@ -205,13 +205,13 @@
  "upcoming": [
   {
    "date": "2026-12-09T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "ATL",
    "away": "BOS",
    "homeName": "Atlanta Hawks",
    "awayName": "Boston Celtics",
-   "hs": 0,
-   "as": 0,
+   "hs": 45,
+   "as": 62,
    "pHome": 56.5,
    "why": []
   },
@@ -253,7 +253,7 @@
    "awayName": "Chicago Bulls",
    "hs": 0,
    "as": 0,
-   "pHome": 76.0,
+   "pHome": 78.0,
    "why": []
   },
   {
@@ -265,7 +265,7 @@
    "awayName": "Indiana Pacers",
    "hs": 0,
    "as": 0,
-   "pHome": 42.8,
+   "pHome": 43.6,
    "why": []
   },
   {
@@ -327,7 +327,7 @@
    "awayName": "Portland Trail Blazers",
    "hs": 0,
    "as": 0,
-   "pHome": 46.3,
+   "pHome": 42.2,
    "why": []
   },
   {
@@ -351,7 +351,7 @@
    "awayName": "Denver Nuggets",
    "hs": 0,
    "as": 0,
-   "pHome": 60.9,
+   "pHome": 60.3,
    "why": [
     "Jamal Murray (Day-To-Day, DEN)"
    ]
@@ -405,49 +405,100 @@
    "awayName": "TBD",
    "hs": 0,
    "as": 0
+  },
+  {
+   "date": "2026-12-12T22:00Z",
+   "state": "pre",
+   "home": "MEM",
+   "away": "MIL",
+   "homeName": "Memphis Grizzlies",
+   "awayName": "Milwaukee Bucks",
+   "hs": 0,
+   "as": 0,
+   "pHome": 82.2,
+   "why": [
+    "Ty Jerome (Out, MEM)",
+    "Cedric Coward (Day-To-Day, MEM)"
+   ]
+  },
+  {
+   "date": "2026-12-13T00:00Z",
+   "state": "pre",
+   "home": "WSH",
+   "away": "CHA",
+   "homeName": "Washington Wizards",
+   "awayName": "Charlotte Hornets",
+   "hs": 0,
+   "as": 0,
+   "pHome": 59.1,
+   "why": []
+  },
+  {
+   "date": "2026-12-13T00:30Z",
+   "state": "pre",
+   "home": "PHI",
+   "away": "ORL",
+   "homeName": "Philadelphia 76ers",
+   "awayName": "Orlando Magic",
+   "hs": 0,
+   "as": 0,
+   "pHome": 64.3,
+   "why": []
+  },
+  {
+   "date": "2026-12-13T01:00Z",
+   "state": "pre",
+   "home": "CLE",
+   "away": "GS",
+   "homeName": "Cleveland Cavaliers",
+   "awayName": "Golden State Warriors",
+   "hs": 0,
+   "as": 0,
+   "pHome": 44.6,
+   "why": []
   }
  ],
  "defense": [
   {
    "team": "ORL",
-   "allowed": 99.4,
-   "games": 5,
+   "allowed": 98.2,
+   "games": 4,
    "rank": 1
-  },
-  {
-   "team": "DET",
-   "allowed": 99.5,
-   "games": 6,
-   "rank": 2
   },
   {
    "team": "MEM",
    "allowed": 99.5,
    "games": 6,
+   "rank": 2
+  },
+  {
+   "team": "DET",
+   "allowed": 102.2,
+   "games": 5,
    "rank": 3
+  },
+  {
+   "team": "BOS",
+   "allowed": 103.2,
+   "games": 5,
+   "rank": 4
   },
   {
    "team": "PHI",
    "allowed": 104.8,
    "games": 6,
-   "rank": 4
+   "rank": 5
   },
   {
    "team": "ATL",
    "allowed": 104.8,
    "games": 5,
-   "rank": 5
+   "rank": 6
   },
   {
    "team": "HOU",
    "allowed": 105.2,
    "games": 5,
-   "rank": 6
-  },
-  {
-   "team": "BOS",
-   "allowed": 105.3,
-   "games": 6,
    "rank": 7
   },
   {
@@ -505,27 +556,27 @@
    "rank": 16
   },
   {
-   "team": "GS",
-   "allowed": 112.4,
+   "team": "DEN",
+   "allowed": 111.6,
    "games": 5,
    "rank": 17
   },
   {
-   "team": "UTAH",
+   "team": "GS",
    "allowed": 112.4,
    "games": 5,
    "rank": 18
   },
   {
-   "team": "CHI",
-   "allowed": 112.6,
+   "team": "UTAH",
+   "allowed": 112.4,
    "games": 5,
    "rank": 19
   },
   {
-   "team": "DEN",
-   "allowed": 113.0,
-   "games": 6,
+   "team": "CHI",
+   "allowed": 112.6,
+   "games": 5,
    "rank": 20
   },
   {
@@ -535,56 +586,56 @@
    "rank": 21
   },
   {
-   "team": "DAL",
-   "allowed": 113.6,
-   "games": 5,
-   "rank": 22
-  },
-  {
    "team": "OKC",
    "allowed": 113.8,
    "games": 5,
-   "rank": 23
+   "rank": 22
   },
   {
    "team": "NO",
    "allowed": 114.0,
    "games": 5,
-   "rank": 24
+   "rank": 23
   },
   {
    "team": "MIL",
    "allowed": 115.3,
    "games": 6,
-   "rank": 25
+   "rank": 24
   },
   {
    "team": "MIA",
    "allowed": 115.7,
    "games": 6,
-   "rank": 26
+   "rank": 25
   },
   {
    "team": "NY",
    "allowed": 115.7,
    "games": 6,
+   "rank": 26
+  },
+  {
+   "team": "DAL",
+   "allowed": 116.8,
+   "games": 4,
    "rank": 27
+  },
+  {
+   "team": "WSH",
+   "allowed": 117.0,
+   "games": 4,
+   "rank": 28
   },
   {
    "team": "SAC",
    "allowed": 117.8,
    "games": 5,
-   "rank": 28
+   "rank": 29
   },
   {
    "team": "CLE",
    "allowed": 118.2,
-   "games": 5,
-   "rank": 29
-  },
-  {
-   "team": "WSH",
-   "allowed": 119.8,
    "games": 5,
    "rank": 30
   }
@@ -604,7 +655,7 @@
    "next": {
     "team": "MIL",
     "date": "2026-12-11T01:00Z",
-    "rank": 25,
+    "rank": 24,
     "allowed": 115.3,
     "home": false
    }
@@ -623,26 +674,26 @@
    "next": {
     "team": "MEM",
     "date": "2026-12-09T02:30Z",
-    "rank": 3,
+    "rank": 2,
     "allowed": 99.5,
     "home": false
    }
   },
   {
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "avg": 35.0,
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "avg": 37.5,
    "games": 2,
    "last": [
-    33,
-    37
+    36,
+    39
    ],
    "next": {
-    "team": "IND",
-    "date": "2026-12-11T00:00Z",
-    "rank": 14,
-    "allowed": 111.0,
-    "home": true
+    "team": "GS",
+    "date": "2026-12-11T03:00Z",
+    "rank": 18,
+    "allowed": 112.4,
+    "home": false
    }
   },
   {
@@ -660,27 +711,9 @@
    "next": {
     "team": "UTAH",
     "date": "2026-12-11T03:00Z",
-    "rank": 18,
+    "rank": 19,
     "allowed": 112.4,
     "home": true
-   }
-  },
-  {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "avg": 31.7,
-   "games": 3,
-   "last": [
-    20,
-    36,
-    39
-   ],
-   "next": {
-    "team": "GS",
-    "date": "2026-12-11T03:00Z",
-    "rank": 17,
-    "allowed": 112.4,
-    "home": false
    }
   },
   {
@@ -696,7 +729,7 @@
    "next": {
     "team": "NY",
     "date": "2026-12-11T00:00Z",
-    "rank": 27,
+    "rank": 26,
     "allowed": 115.7,
     "home": true
    }
@@ -715,7 +748,7 @@
    "next": {
     "team": "CLE",
     "date": "2026-12-11T00:30Z",
-    "rank": 29,
+    "rank": 30,
     "allowed": 118.2,
     "home": true
    }
@@ -732,8 +765,8 @@
    "next": {
     "team": "WSH",
     "date": "2026-12-11T00:00Z",
-    "rank": 30,
-    "allowed": 119.8,
+    "rank": 28,
+    "allowed": 117.0,
     "home": false
    }
   },
@@ -749,7 +782,7 @@
    "next": {
     "team": "SAC",
     "date": "2026-12-11T03:00Z",
-    "rank": 28,
+    "rank": 29,
     "allowed": 117.8,
     "home": false
    }
@@ -769,6 +802,26 @@
     "date": "2026-12-11T00:00Z",
     "rank": 13,
     "allowed": 110.0,
+    "home": false
+   }
+  },
+  {
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "avg": 30.0,
+   "games": 5,
+   "last": [
+    32,
+    31,
+    31,
+    33,
+    23
+   ],
+   "next": {
+    "team": "PHX",
+    "date": "2026-12-11T02:00Z",
+    "rank": 16,
+    "allowed": 111.2,
     "home": false
    }
   }
@@ -1639,18 +1692,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Luka Doncic",
-   "team": "Los Angeles Lakers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Austin Reaves",
-   "team": "Los Angeles Lakers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
