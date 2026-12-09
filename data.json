@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-09T01:13:37.127762Z",
+ "updated": "2026-12-09T04:25:22.474369Z",
  "finished": [
+  {
+   "date": "2026-12-09T00:00Z",
+   "state": "post",
+   "home": "ATL",
+   "away": "BOS",
+   "homeName": "Atlanta Hawks",
+   "awayName": "Boston Celtics",
+   "hs": 97,
+   "as": 111
+  },
   {
    "date": "2026-12-08T01:00Z",
    "state": "post",
@@ -190,44 +200,21 @@
    "awayName": "Minnesota Timberwolves",
    "hs": 122,
    "as": 124
-  },
-  {
-   "date": "2026-12-03T02:00Z",
-   "state": "post",
-   "home": "PHX",
-   "away": "SAC",
-   "homeName": "Phoenix Suns",
-   "awayName": "Sacramento Kings",
-   "hs": 116,
-   "as": 101
   }
  ],
  "upcoming": [
   {
-   "date": "2026-12-09T00:00Z",
-   "state": "in",
-   "home": "ATL",
-   "away": "BOS",
-   "homeName": "Atlanta Hawks",
-   "awayName": "Boston Celtics",
-   "hs": 45,
-   "as": 62,
-   "pHome": 56.5,
-   "why": []
-  },
-  {
    "date": "2026-12-09T02:30Z",
-   "state": "pre",
+   "state": "in",
    "home": "MEM",
    "away": "SA",
    "homeName": "Memphis Grizzlies",
    "awayName": "San Antonio Spurs",
-   "hs": 0,
-   "as": 0,
-   "pHome": 37.2,
+   "hs": 58,
+   "as": 74,
+   "pHome": 40.0,
    "why": [
-    "Ty Jerome (Out, MEM)",
-    "Cedric Coward (Day-To-Day, MEM)"
+    "Ty Jerome (Out, MEM)"
    ]
   },
   {
@@ -415,10 +402,9 @@
    "awayName": "Milwaukee Bucks",
    "hs": 0,
    "as": 0,
-   "pHome": 82.2,
+   "pHome": 83.9,
    "why": [
-    "Ty Jerome (Out, MEM)",
-    "Cedric Coward (Day-To-Day, MEM)"
+    "Ty Jerome (Out, MEM)"
    ]
   },
   {
@@ -456,6 +442,21 @@
    "as": 0,
    "pHome": 44.6,
    "why": []
+  },
+  {
+   "date": "2026-12-13T01:30Z",
+   "state": "pre",
+   "home": "MIA",
+   "away": "NY",
+   "homeName": "Miami Heat",
+   "awayName": "New York Knicks",
+   "hs": 0,
+   "as": 0,
+   "pHome": 67.6,
+   "why": [
+    "Giannis Antetokounmpo (Day-To-Day, MIA)",
+    "OG Anunoby (Day-To-Day, NY)"
+   ]
   }
  ],
  "defense": [
@@ -479,8 +480,8 @@
   },
   {
    "team": "BOS",
-   "allowed": 103.2,
-   "games": 5,
+   "allowed": 102.2,
+   "games": 6,
    "rank": 4
   },
   {
@@ -490,15 +491,15 @@
    "rank": 5
   },
   {
-   "team": "ATL",
-   "allowed": 104.8,
+   "team": "HOU",
+   "allowed": 105.2,
    "games": 5,
    "rank": 6
   },
   {
-   "team": "HOU",
-   "allowed": 105.2,
-   "games": 5,
+   "team": "ATL",
+   "allowed": 105.8,
+   "games": 6,
    "rank": 7
   },
   {
@@ -839,7 +840,7 @@
     {
      "team": "Boston Celtics",
      "abbr": "BOS",
-     "w": 15,
+     "w": 16,
      "l": 8
     },
     {
@@ -858,7 +859,7 @@
      "team": "Atlanta Hawks",
      "abbr": "ATL",
      "w": 14,
-     "l": 8
+     "l": 9
     },
     {
      "team": "Orlando Magic",
@@ -1293,32 +1294,18 @@
    "date": "2026-12-08T20:43Z"
   },
   {
+   "player": "Jerami Grant",
+   "team": "Memphis Grizzlies",
+   "status": "Out",
+   "note": "Grant (calf) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-09T01:36Z"
+  },
+  {
    "player": "Ty Jerome",
    "team": "Memphis Grizzlies",
    "status": "Out",
    "note": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-08T17:55Z"
-  },
-  {
-   "player": "Cedric Coward",
-   "team": "Memphis Grizzlies",
-   "status": "Day-To-Day",
-   "note": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:14Z"
-  },
-  {
-   "player": "Jerami Grant",
-   "team": "Memphis Grizzlies",
-   "status": "Out",
-   "note": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:09Z"
-  },
-  {
-   "player": "Scotty Pippen Jr.",
-   "team": "Memphis Grizzlies",
-   "status": "Out",
-   "note": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
-   "date": "2026-12-07T23:08Z"
   },
   {
    "player": "Cameron Boozer",
@@ -1587,6 +1574,13 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
+   "date": "2026-12-09T03:43Z"
+  },
+  {
    "player": "Luke Kornet",
    "team": "San Antonio Spurs",
    "status": "Out",
@@ -1692,5 +1686,12 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  }
+ ]
 }
