@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:41:25.236240Z",
+ "updated": "2026-12-09T10:45:06.054907Z",
  "finished": [
   {
    "date": "2026-12-09T02:30Z",
@@ -1694,24 +1694,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Ty Jerome",
-   "team": "Memphis Grizzlies",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Luke Kornet",
-   "team": "San Antonio Spurs",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Keldon Johnson",
-   "team": "San Antonio Spurs",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
