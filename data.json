@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:45:32.187541Z",
+ "updated": "2026-12-10T07:50:36.905989Z",
  "finished": [
   {
    "date": "2026-12-09T02:30Z",
@@ -1680,24 +1680,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Adou Thiero",
-   "team": "Los Angeles Lakers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Joan Beringer",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
