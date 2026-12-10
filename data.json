@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:39:53.684372Z",
+ "updated": "2026-12-10T16:36:46.598460Z",
  "finished": [
   {
    "date": "2026-12-09T02:30Z",
@@ -1225,13 +1225,6 @@
    "date": "2026-10-16T16:11Z"
   },
   {
-   "player": "Johnny Furphy",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "note": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
-   "date": "2026-12-09T22:17Z"
-  },
-  {
    "player": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -1379,18 +1372,25 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player": "Bennedict Mathurin",
+   "player": "DeAndre Jordan",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "note": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
-   "date": "2026-12-09T22:00Z"
+   "note": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
+   "date": "2026-12-10T15:43Z"
   },
   {
    "player": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "note": "Matkovic (Achilles) is probable for Thursday's game against the Nets.",
-   "date": "2026-12-09T21:57Z"
+   "note": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
+   "date": "2026-12-10T15:39Z"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "note": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
+   "date": "2026-12-09T22:00Z"
   },
   {
    "player": "Julian Reese",
@@ -1533,13 +1533,6 @@
    "date": "2026-12-09T22:58Z"
   },
   {
-   "player": "Yang Hansen",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Hansen (ankle) is out for Saturday's game against the Grizzlies.",
-   "date": "2026-12-05T01:11Z"
-  },
-  {
    "player": "Vit Krejci",
    "team": "Portland Trail Blazers",
    "status": "Out",
@@ -1568,18 +1561,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+   "date": "2026-12-10T16:22Z"
+  },
+  {
    "player": "Luke Kornet",
    "team": "San Antonio Spurs",
    "status": "Day-To-Day",
    "note": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
    "date": "2026-12-09T05:33Z"
-  },
-  {
-   "player": "Keldon Johnson",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "note": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes.",
-   "date": "2026-12-09T05:03Z"
   },
   {
    "player": "Dylan Harper",
@@ -1680,5 +1673,18 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "DeAndre Jordan",
+   "team": "New Orleans Pelicans",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "from": "Day-To-Day",
+   "to": "Out"
+  }
+ ]
 }
