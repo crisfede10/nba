@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:29:32.619318Z",
+ "updated": "2026-12-10T04:45:32.187541Z",
  "finished": [
   {
    "date": "2026-12-09T02:30Z",
@@ -1249,8 +1249,8 @@
    "player": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
    "status": "Out",
-   "note": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com.",
-   "date": "2026-12-04T20:51Z"
+   "note": "Niederhauser (toe) is questionable for Thursday's game against the Rockets.",
+   "date": "2026-12-10T01:26Z"
   },
   {
    "player": "Bradley Beal",
@@ -1265,6 +1265,13 @@
    "status": "Out",
    "note": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic.",
    "date": "2026-08-26T20:04Z"
+  },
+  {
+   "player": "Adou Thiero",
+   "team": "Los Angeles Lakers",
+   "status": "Day-To-Day",
+   "note": "Thiero (illness) is listed as questionable for Thursday's game against Utah.",
+   "date": "2026-12-10T01:28Z"
   },
   {
    "player": "Luka Doncic",
@@ -1330,6 +1337,20 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player": "Joan Beringer",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Beringer (knee) is listed as questionable for Thursday's game against the Kings.",
+   "date": "2026-12-10T01:43Z"
+  },
+  {
+   "player": "Terrence Shannon Jr.",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Shannon (knee) is listed as questionable for Thursday's game against the Kings.",
+   "date": "2026-12-10T01:39Z"
+  },
+  {
    "player": "Jaylen Clark",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -1349,13 +1370,6 @@
    "status": "Out",
    "note": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
    "date": "2026-12-07T20:00Z"
-  },
-  {
-   "player": "Jaden McDaniels",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "note": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
-   "date": "2026-12-07T03:11Z"
   },
   {
    "player": "Anthony Edwards",
@@ -1613,8 +1627,15 @@
    "player": "Lauri Markkanen",
    "team": "Utah Jazz",
    "status": "Out",
-   "note": "Markkanen (hand) is participating in portions of practice as he continues to progress in his recovery, Ben Anderson of KSL News Salt Lake City reports.",
-   "date": "2026-12-08T19:12Z"
+   "note": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers.",
+   "date": "2026-12-10T01:57Z"
+  },
+  {
+   "player": "Svi Mykhailiuk",
+   "team": "Utah Jazz",
+   "status": "Out",
+   "note": "Mykhailiuk (calf) has been ruled out for Thursday's game against the Lakers.",
+   "date": "2026-12-10T01:34Z"
   },
   {
    "player": "Jaren Jackson Jr.",
@@ -1622,13 +1643,6 @@
    "status": "Out",
    "note": "Jackson (knee) is now participating in portions of practice, according to Ben Anderson of KSL News Salt Lake City.",
    "date": "2026-12-08T19:08Z"
-  },
-  {
-   "player": "Svi Mykhailiuk",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "note": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks.",
-   "date": "2026-12-06T00:07Z"
   },
   {
    "player": "Josh Green",
@@ -1668,46 +1682,22 @@
  ],
  "changes": [
   {
-   "player": "Walter Clayton Jr.",
-   "team": "Dallas Mavericks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "P.J. Washington",
-   "team": "Dallas Mavericks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Javonte Green",
-   "team": "Detroit Pistons",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Paul Reed",
-   "team": "Detroit Pistons",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Luka Doncic",
+   "player": "Adou Thiero",
    "team": "Los Angeles Lakers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Adem Bona",
-   "team": "Philadelphia 76ers",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "player": "Joan Beringer",
+   "team": "Minnesota Timberwolves",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Terrence Shannon Jr.",
+   "team": "Minnesota Timberwolves",
+   "from": "nuovo",
+   "to": "Day-To-Day"
   }
  ]
 }
