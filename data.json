@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:36:46.598460Z",
+ "updated": "2026-12-10T19:17:26.821505Z",
  "finished": [
   {
    "date": "2026-12-09T02:30Z",
@@ -374,8 +374,10 @@
    "awayName": "San Antonio Spurs",
    "hs": 0,
    "as": 0,
-   "pHome": 45.1,
-   "why": []
+   "pHome": 49.1,
+   "why": [
+    "Victor Wembanyama (Day-To-Day, SA)"
+   ]
   },
   {
    "date": "2026-12-12T22:00Z",
@@ -1071,18 +1073,18 @@
    "date": "2026-12-08T20:35Z"
   },
   {
-   "player": "Josh Giddey",
-   "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "note": "Giddey (hamstring) is probable for Thursday's game against Orlando.",
-   "date": "2026-12-09T19:35Z"
-  },
-  {
    "player": "Caleb Wilson",
    "team": "Chicago Bulls",
    "status": "Out",
-   "note": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports.",
-   "date": "2026-11-12T21:35Z"
+   "note": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
+   "date": "2026-12-10T16:41Z"
+  },
+  {
+   "player": "Meleek Thomas",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "note": "Thomas (illness) is doubtful for Thursday's game in Miami.",
+   "date": "2026-12-10T18:04Z"
   },
   {
    "player": "Craig Porter Jr.",
@@ -1090,13 +1092,6 @@
    "status": "Out",
    "note": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
    "date": "2026-12-09T22:09Z"
-  },
-  {
-   "player": "Meleek Thomas",
-   "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
-   "note": "Thomas (illness) is questionable for Thursday's game in Miami.",
-   "date": "2026-12-09T22:05Z"
   },
   {
    "player": "Evan Mobley",
@@ -1225,6 +1220,13 @@
    "date": "2026-10-16T16:11Z"
   },
   {
+   "player": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "note": "Furphy (reconditioning) is out for Thursday's game against the Wizards.",
+   "date": "2026-12-10T16:43Z"
+  },
+  {
    "player": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -1307,13 +1309,6 @@
    "status": "Out",
    "note": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
    "date": "2026-11-07T17:24Z"
-  },
-  {
-   "player": "Klay Thompson",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "note": "Thompson (ankle) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-   "date": "2026-12-09T18:28Z"
   },
   {
    "player": "Giannis Antetokounmpo",
@@ -1561,32 +1556,39 @@
    "date": "2026-10-21T04:22Z"
   },
   {
-   "player": "Keldon Johnson",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-   "date": "2026-12-10T16:22Z"
-  },
-  {
    "player": "Luke Kornet",
    "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "note": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.",
-   "date": "2026-12-09T05:33Z"
-  },
-  {
-   "player": "Dylan Harper",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "note": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes.",
-   "date": "2026-12-09T03:43Z"
+   "status": "Out",
+   "note": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston.",
+   "date": "2026-12-10T17:35Z"
   },
   {
    "player": "Tobias Harris",
    "team": "San Antonio Spurs",
    "status": "Out",
-   "note": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
-   "date": "2026-12-07T22:59Z"
+   "note": "Harris (calf) has been ruled out for Friday's game against Boston.",
+   "date": "2026-12-10T17:28Z"
+  },
+  {
+   "player": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
+   "date": "2026-12-10T17:26Z"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Wembanyama is questionable for Friday's NBA Cup championship game against Boston due to a left knee contusion.",
+   "date": "2026-12-10T17:25Z"
+  },
+  {
+   "player": "Keldon Johnson",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+   "date": "2026-12-10T16:22Z"
   },
   {
    "player": "Jayden Quaintance",
@@ -1645,6 +1647,13 @@
    "date": "2026-12-05T21:34Z"
   },
   {
+   "player": "AJ Dybantsa",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "note": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
+   "date": "2026-12-10T17:36Z"
+  },
+  {
    "player": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -1675,16 +1684,28 @@
  ],
  "changes": [
   {
-   "player": "DeAndre Jordan",
-   "team": "New Orleans Pelicans",
+   "player": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Luke Kornet",
+   "team": "San Antonio Spurs",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Keldon Johnson",
-   "team": "San Antonio Spurs",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "player": "AJ Dybantsa",
+   "team": "Washington Wizards",
+   "from": "nuovo",
+   "to": "Day-To-Day"
   }
  ]
 }
