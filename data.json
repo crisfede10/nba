@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:41:27.593067Z",
+ "updated": "2026-12-11T10:40:04.058548Z",
  "finished": [
   {
    "date": "2026-12-11T03:30Z",
@@ -1474,7 +1474,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "note": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T07:03Z"
+   "date": "2026-12-11T10:01Z"
   },
   {
    "player": "Mark Williams",
@@ -1631,42 +1631,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "De'Anthony Melton",
-   "team": "Golden State Warriors",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Draymond Green",
-   "team": "Golden State Warriors",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Luka Doncic",
-   "team": "Los Angeles Lakers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Joan Beringer",
-   "team": "Minnesota Timberwolves",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "New York Knicks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Luke Kennard",
-   "team": "Phoenix Suns",
-   "from": "Out",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
