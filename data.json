@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:13:37.416520Z",
+ "updated": "2026-12-11T22:01:58.136212Z",
  "finished": [
   {
    "date": "2026-12-11T03:30Z",
@@ -226,9 +226,10 @@
    "awayName": "Milwaukee Bucks",
    "hs": 0,
    "as": 0,
-   "pHome": 81.1,
+   "pHome": 82.6,
    "why": [
-    "Ty Jerome (Out, MEM)"
+    "Ty Jerome (Out, MEM)",
+    "Kyle Kuzma (Out, MIL)"
    ]
   },
   {
@@ -1022,6 +1023,13 @@
  ],
  "injuries": [
   {
+   "player": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "note": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
+   "date": "2026-12-11T20:12Z"
+  },
+  {
    "player": "Luguentz Dort",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -1041,13 +1049,6 @@
    "status": "Out",
    "note": "McCollum (calf) will miss at least four weeks, per Brad Rowland of the Locked On Podcast Network.",
    "date": "2026-11-17T21:08Z"
-  },
-  {
-   "player": "Mouhamed Gueye",
-   "team": "Atlanta Hawks",
-   "status": "Out",
-   "note": "Gueye (foot) is ready to begin on-court activities and will be re-evaluated in four weeks, Brad Rowland of the Locked On Podcast Network reports.",
-   "date": "2026-11-13T00:06Z"
   },
   {
    "player": "Henri Veesaar",
@@ -1092,18 +1093,18 @@
    "date": "2026-12-10T16:41Z"
   },
   {
-   "player": "Meleek Thomas",
-   "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
-   "note": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
-   "date": "2026-12-11T04:14Z"
-  },
-  {
    "player": "Craig Porter Jr.",
    "team": "Cleveland Cavaliers",
    "status": "Day-To-Day",
-   "note": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
-   "date": "2026-12-11T04:14Z"
+   "note": "Porter (illness) is questionable for Saturday's game against the Warriors.",
+   "date": "2026-12-11T19:49Z"
+  },
+  {
+   "player": "Meleek Thomas",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "note": "Thomas (illness) is questionable for Saturday's game against the Warriors.",
+   "date": "2026-12-11T19:47Z"
   },
   {
    "player": "Norchad Omier",
@@ -1148,6 +1149,13 @@
    "date": "2026-12-02T22:45Z"
   },
   {
+   "player": "Jalen Duren",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "note": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports.",
+   "date": "2026-12-11T20:19Z"
+  },
+  {
    "player": "Paul Reed",
    "team": "Detroit Pistons",
    "status": "Day-To-Day",
@@ -1167,13 +1175,6 @@
    "status": "Out",
    "note": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
    "date": "2026-12-10T20:24Z"
-  },
-  {
-   "player": "Jalen Duren",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "note": "Duren (ankle, hamstring) is out for Thursday's matchup against the 76ers, Eric Vincent of ClutchPoints.com reports.",
-   "date": "2026-12-09T22:35Z"
   },
   {
    "player": "Taurean Prince",
@@ -1302,11 +1303,25 @@
    "date": "2026-11-07T17:24Z"
   },
   {
+   "player": "Pelle Larsson",
+   "team": "Miami Heat",
+   "status": "Day-To-Day",
+   "note": "Larsson supplied 14 points (4-9 FG, 0-3 3Pt, 6-6 FT), six rebounds, two assists and two steals over 29 minutes during Monday's 138-110 loss to the Pacers.",
+   "date": "2026-12-11T21:50Z"
+  },
+  {
    "player": "Gary Trent Jr.",
    "team": "Milwaukee Bucks",
    "status": "Day-To-Day",
-   "note": "Trent (adductor) is out for Thursday's game against Toronto.",
-   "date": "2026-12-11T04:19Z"
+   "note": "Trent (adductor) is listed as questionable for Saturday's game at Memphis.",
+   "date": "2026-12-11T21:38Z"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Kuzma (adductor) is out for Saturday's game at Memphis.",
+   "date": "2026-12-11T21:36Z"
   },
   {
    "player": "Myles Turner",
@@ -1375,8 +1390,8 @@
    "player": "OG Anunoby",
    "team": "New York Knicks",
    "status": "Day-To-Day",
-   "note": "Anunoby (hamstring) is out for Thursday's game against Charlotte.",
-   "date": "2026-12-11T07:03Z"
+   "note": "Anunoby (hamstring) is questionable for Saturday's game against the Heat.",
+   "date": "2026-12-11T21:49Z"
   },
   {
    "player": "Jordan Clarkson",
@@ -1384,13 +1399,6 @@
    "status": "Out",
    "note": "Clarkson (foot) has been ruled out for Thursday's game against Charlotte.",
    "date": "2026-12-09T22:10Z"
-  },
-  {
-   "player": "Dalton Knecht",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "note": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
-   "date": "2026-12-07T16:31Z"
   },
   {
    "player": "Jaylin Williams",
@@ -1481,7 +1489,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "note": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
-   "date": "2026-12-11T19:02Z"
+   "date": "2026-12-11T21:58Z"
   },
   {
    "player": "Mark Williams",
@@ -1533,11 +1541,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
+   "player": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "ESPN's Shams Charania reports Friday that Harper (ankle) is expected to play in the NBA Cup Final against the Celtics.",
+   "date": "2026-12-11T19:09Z"
+  },
+  {
    "player": "Victor Wembanyama",
    "team": "San Antonio Spurs",
    "status": "Day-To-Day",
-   "note": "Wembanyama (knee) went through shootaround, and there's \"optimism\" that he'll play Friday against the Celtics in the NBA Cup Final, Maxime Aubin of L'Equipe reports.",
-   "date": "2026-12-11T17:45Z"
+   "note": "ESPN's Shams Charania reports Friday that Wembanyama (knee) is expected to play in the NBA Cup Final versus Boston.",
+   "date": "2026-12-11T19:05Z"
   },
   {
    "player": "Luke Kornet",
@@ -1552,13 +1567,6 @@
    "status": "Out",
    "note": "Harris (calf) has been ruled out for Friday's game against Boston.",
    "date": "2026-12-10T17:28Z"
-  },
-  {
-   "player": "Dylan Harper",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "note": "Harper (ankle) is listed as questionable for Friday's game against Boston.",
-   "date": "2026-12-10T17:26Z"
   },
   {
    "player": "Keldon Johnson",
@@ -1640,10 +1648,16 @@
  ],
  "changes": [
   {
-   "player": "Charles Bassey",
-   "team": "Golden State Warriors",
+   "player": "Pelle Larsson",
+   "team": "Miami Heat",
    "from": "nuovo",
    "to": "Day-To-Day"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "team": "Milwaukee Bucks",
+   "from": "nuovo",
+   "to": "Out"
   }
  ]
 }
