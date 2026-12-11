@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:15:01.097616Z",
+ "updated": "2026-12-11T01:26:01.459669Z",
  "finished": [
   {
    "date": "2026-12-09T02:30Z",
@@ -205,13 +205,13 @@
  "upcoming": [
   {
    "date": "2026-12-11T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "CHA",
    "away": "NY",
    "homeName": "Charlotte Hornets",
    "awayName": "New York Knicks",
-   "hs": 0,
-   "as": 0,
+   "hs": 62,
+   "as": 51,
    "pHome": 47.6,
    "why": [
     "OG Anunoby (Out, NY)"
@@ -219,87 +219,85 @@
   },
   {
    "date": "2026-12-11T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "ORL",
    "away": "CHI",
    "homeName": "Orlando Magic",
    "awayName": "Chicago Bulls",
-   "hs": 0,
-   "as": 0,
+   "hs": 58,
+   "as": 59,
    "pHome": 78.0,
    "why": []
   },
   {
    "date": "2026-12-11T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "WSH",
    "away": "IND",
    "homeName": "Washington Wizards",
    "awayName": "Indiana Pacers",
-   "hs": 0,
-   "as": 0,
+   "hs": 54,
+   "as": 54,
    "pHome": 43.6,
    "why": []
   },
   {
    "date": "2026-12-11T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "PHI",
    "away": "DET",
    "homeName": "Philadelphia 76ers",
    "awayName": "Detroit Pistons",
-   "hs": 0,
-   "as": 0,
+   "hs": 45,
+   "as": 69,
    "pHome": 64.2,
    "why": []
   },
   {
    "date": "2026-12-11T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": "BKN",
    "away": "NO",
    "homeName": "Brooklyn Nets",
    "awayName": "New Orleans Pelicans",
-   "hs": 0,
-   "as": 0,
+   "hs": 39,
+   "as": 39,
    "pHome": 61.1,
    "why": []
   },
   {
    "date": "2026-12-11T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": "MIA",
    "away": "CLE",
    "homeName": "Miami Heat",
    "awayName": "Cleveland Cavaliers",
-   "hs": 0,
-   "as": 0,
-   "pHome": 69.9,
-   "why": [
-    "Giannis Antetokounmpo (Day-To-Day, MIA)"
-   ]
+   "hs": 55,
+   "as": 32,
+   "pHome": 72.9,
+   "why": []
   },
   {
    "date": "2026-12-11T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "MIL",
    "away": "TOR",
    "homeName": "Milwaukee Bucks",
    "awayName": "Toronto Raptors",
-   "hs": 0,
-   "as": 0,
+   "hs": 14,
+   "as": 11,
    "pHome": 36.3,
    "why": []
   },
   {
    "date": "2026-12-11T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "DAL",
    "away": "POR",
    "homeName": "Dallas Mavericks",
    "awayName": "Portland Trail Blazers",
-   "hs": 0,
-   "as": 0,
+   "hs": 21,
+   "as": 17,
    "pHome": 42.2,
    "why": []
   },
@@ -438,9 +436,8 @@
    "awayName": "New York Knicks",
    "hs": 0,
    "as": 0,
-   "pHome": 69.7,
+   "pHome": 72.6,
    "why": [
-    "Giannis Antetokounmpo (Day-To-Day, MIA)",
     "OG Anunoby (Out, NY)"
    ]
   },
@@ -1069,8 +1066,8 @@
    "player": "Kon Knueppel",
    "team": "Charlotte Hornets",
    "status": "Out",
-   "note": "Knueppel hamstring) has progressed to individual basketball activity, Brett Siegel of ClutchPoints.com reports.",
-   "date": "2026-12-08T20:35Z"
+   "note": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports.",
+   "date": "2026-12-10T22:44Z"
   },
   {
    "player": "Caleb Wilson",
@@ -1082,9 +1079,9 @@
   {
    "player": "Meleek Thomas",
    "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
-   "note": "Thomas (illness) is doubtful for Thursday's game in Miami.",
-   "date": "2026-12-10T18:04Z"
+   "status": "Out",
+   "note": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "date": "2026-12-10T23:15Z"
   },
   {
    "player": "Craig Porter Jr.",
@@ -1092,13 +1089,6 @@
    "status": "Out",
    "note": "Porter has been ruled out for Thursday's game in Miami due to an illness.",
    "date": "2026-12-09T22:09Z"
-  },
-  {
-   "player": "Evan Mobley",
-   "team": "Cleveland Cavaliers",
-   "status": "Out",
-   "note": "Mobley (toe) is listed as probable for Thursday's game against Miami, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
-   "date": "2026-12-09T21:49Z"
   },
   {
    "player": "Norchad Omier",
@@ -1113,20 +1103,6 @@
    "status": "Out",
    "note": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "date": "2026-11-30T18:16Z"
-  },
-  {
-   "player": "Walter Clayton Jr.",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Clayton (knee) is questionable for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-09T22:21Z"
-  },
-  {
-   "player": "P.J. Washington",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Washington (illness) is questionable for Thursday's game against Portland.",
-   "date": "2026-12-09T22:19Z"
   },
   {
    "player": "Dereck Lively II",
@@ -1192,11 +1168,18 @@
    "date": "2026-11-24T18:33Z"
   },
   {
-   "player": "Gary Payton II",
+   "player": "Moses Moody",
    "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "note": "Payton (knee) is questionable for Thursday's game against the Nuggets.",
-   "date": "2026-12-09T21:32Z"
+   "status": "Out",
+   "note": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks.",
+   "date": "2026-12-11T01:09Z"
+  },
+  {
+   "player": "Jimmy Butler III",
+   "team": "Golden State Warriors",
+   "status": "Out",
+   "note": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
+   "date": "2026-12-11T01:02Z"
   },
   {
    "player": "Kristaps Porzingis",
@@ -1204,20 +1187,6 @@
    "status": "Out",
    "note": "Porzingis announced on his social media that he's stepping away from basketball.",
    "date": "2026-11-06T21:26Z"
-  },
-  {
-   "player": "Moses Moody",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "note": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports.",
-   "date": "2026-10-16T16:14Z"
-  },
-  {
-   "player": "Jimmy Butler III",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "note": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports.",
-   "date": "2026-10-16T16:11Z"
   },
   {
    "player": "Johnny Furphy",
@@ -1304,13 +1273,6 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player": "Giannis Antetokounmpo",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "note": "Antetokounmpo (toe) is questionable for Thursday's game against Cleveland, Anthony Chiang of the Miami Herald reports.",
-   "date": "2026-12-09T18:26Z"
-  },
-  {
    "player": "Gary Trent Jr.",
    "team": "Milwaukee Bucks",
    "status": "Out",
@@ -1360,25 +1322,18 @@
    "date": "2026-10-29T18:33Z"
   },
   {
-   "player": "DeAndre Jordan",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Jordan (illness) has been downgraded to questionable for Thursday's game against the Nets.",
-   "date": "2026-12-10T15:43Z"
-  },
-  {
    "player": "Karlo Matkovic",
    "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Matkovic (Achilles) has been downgraded to questionable for Thursday's game against the Nets.",
-   "date": "2026-12-10T15:39Z"
+   "status": "Out",
+   "note": "Matkovic (Achilles) has been ruled out for Thursday's game against the Nets.",
+   "date": "2026-12-10T23:35Z"
   },
   {
    "player": "Bennedict Mathurin",
    "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Mathurin (foot) is questionable for Thursday's game against the Nets.",
-   "date": "2026-12-09T22:00Z"
+   "status": "Out",
+   "note": "Mathurin (foot) is out for Thursday's game against the Nets.",
+   "date": "2026-12-10T23:34Z"
   },
   {
    "player": "Julian Reese",
@@ -1475,15 +1430,8 @@
    "player": "Dean Wade",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "note": "Wade (hamstring/illness) won't play in Thursday's game against the Pistons.",
-   "date": "2026-12-09T22:22Z"
-  },
-  {
-   "player": "Adem Bona",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "Bona (back) is probable for Thursday's game against the Pistons, Keith Pompey of The Philadelphia Inquirer reports.",
-   "date": "2026-12-09T22:14Z"
+   "note": "Wade (hamstring/illness) completed an on-court workout Thursday, Noah Levick of NBC Sports Philadelphia reports.",
+   "date": "2026-12-10T22:32Z"
   },
   {
    "player": "Jaylen Brown",
@@ -1502,9 +1450,9 @@
   {
    "player": "Luke Kennard",
    "team": "Phoenix Suns",
-   "status": "Day-To-Day",
-   "note": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com.",
-   "date": "2026-12-10T21:47Z"
+   "status": "Out",
+   "note": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports.",
+   "date": "2026-12-11T01:09Z"
   },
   {
    "player": "Mark Williams",
@@ -1598,13 +1546,6 @@
    "date": "2026-12-03T23:20Z"
   },
   {
-   "player": "RJ Barrett",
-   "team": "Toronto Raptors",
-   "status": "Out",
-   "note": "Barrett (hamstring) is questionable for Thursday's game in Milwaukee, Esfandiar Baraheni of The Athletic reports.",
-   "date": "2026-12-09T22:32Z"
-  },
-  {
    "player": "Kawhi Leonard",
    "team": "Toronto Raptors",
    "status": "Out",
@@ -1647,13 +1588,6 @@
    "date": "2026-12-05T21:34Z"
   },
   {
-   "player": "AJ Dybantsa",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "note": "Dybantsa (illness) has been downgraded to questionable for Thursday's game against Indiana.",
-   "date": "2026-12-10T17:36Z"
-  },
-  {
    "player": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -1684,34 +1618,28 @@
  ],
  "changes": [
   {
-   "player": "Ty Jerome",
-   "team": "Memphis Grizzlies",
+   "player": "Meleek Thomas",
+   "team": "Cleveland Cavaliers",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Gary Trent Jr.",
-   "team": "Milwaukee Bucks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Joan Beringer",
-   "team": "Minnesota Timberwolves",
+   "player": "Karlo Matkovic",
+   "team": "New Orleans Pelicans",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "OG Anunoby",
-   "team": "New York Knicks",
+   "player": "Bennedict Mathurin",
+   "team": "New Orleans Pelicans",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
    "player": "Luke Kennard",
    "team": "Phoenix Suns",
-   "from": "nuovo",
-   "to": "Day-To-Day"
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
