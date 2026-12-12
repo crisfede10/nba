@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-12T01:23:48.983023Z",
+ "updated": "2026-12-12T04:32:17.088377Z",
  "finished": [
+  {
+   "date": "2026-12-12T01:00Z",
+   "state": "post",
+   "home": "BOS",
+   "away": "SA",
+   "homeName": "Boston Celtics",
+   "awayName": "San Antonio Spurs",
+   "hs": 94,
+   "as": 84
+  },
   {
    "date": "2026-12-11T03:30Z",
    "state": "post",
@@ -190,31 +200,9 @@
    "awayName": "Miami Heat",
    "hs": 138,
    "as": 110
-  },
-  {
-   "date": "2026-12-07T02:00Z",
-   "state": "post",
-   "home": "DEN",
-   "away": "SAC",
-   "homeName": "Denver Nuggets",
-   "awayName": "Sacramento Kings",
-   "hs": 115,
-   "as": 102
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-12T01:00Z",
-   "state": "in",
-   "home": "BOS",
-   "away": "SA",
-   "homeName": "Boston Celtics",
-   "awayName": "San Antonio Spurs",
-   "hs": 12,
-   "as": 12,
-   "pHome": 45.1,
-   "why": []
-  },
   {
    "date": "2026-12-12T22:00Z",
    "state": "pre",
@@ -325,7 +313,7 @@
    "awayName": "Boston Celtics",
    "hs": 0,
    "as": 0,
-   "pHome": 35.2,
+   "pHome": 31.1,
    "why": []
   },
   {
@@ -373,7 +361,7 @@
    "awayName": "LA Clippers",
    "hs": 0,
    "as": 0,
-   "pHome": 91.9,
+   "pHome": 90.4,
    "why": []
   },
   {
@@ -438,7 +426,7 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 79.4,
+   "pHome": 80.3,
    "why": [
     "Back-to-back: BOS"
    ]
@@ -455,6 +443,20 @@
    "pHome": 26.0,
    "why": [
     "Back-to-back: CHI"
+   ]
+  },
+  {
+   "date": "2026-12-15T01:00Z",
+   "state": "pre",
+   "home": "DAL",
+   "away": "MIL",
+   "homeName": "Dallas Mavericks",
+   "awayName": "Milwaukee Bucks",
+   "hs": 0,
+   "as": 0,
+   "pHome": 82.8,
+   "why": [
+    "Kyle Kuzma (Out, MIL)"
    ]
   }
  ],
@@ -479,8 +481,8 @@
   },
   {
    "team": "BOS",
-   "allowed": 105.2,
-   "games": 5,
+   "allowed": 101.7,
+   "games": 6,
    "rank": 4
   },
   {
@@ -502,43 +504,43 @@
    "rank": 7
   },
   {
+   "team": "SA",
+   "allowed": 108.8,
+   "games": 6,
+   "rank": 8
+  },
+  {
    "team": "PHI",
    "allowed": 109.6,
    "games": 5,
-   "rank": 8
+   "rank": 9
   },
   {
    "team": "ATL",
    "allowed": 109.8,
    "games": 5,
-   "rank": 9
+   "rank": 10
   },
   {
    "team": "IND",
    "allowed": 110.0,
    "games": 5,
-   "rank": 10
+   "rank": 11
   },
   {
    "team": "LAC",
    "allowed": 111.0,
    "games": 5,
-   "rank": 11
+   "rank": 12
   },
   {
    "team": "CHA",
    "allowed": 111.4,
    "games": 5,
-   "rank": 12
-  },
-  {
-   "team": "CHI",
-   "allowed": 111.8,
-   "games": 5,
    "rank": 13
   },
   {
-   "team": "SA",
+   "team": "CHI",
    "allowed": 111.8,
    "games": 5,
    "rank": 14
@@ -663,20 +665,21 @@
   {
    "player": "Victor Wembanyama",
    "team": "SA",
-   "avg": 37.2,
-   "games": 4,
+   "avg": 35.8,
+   "games": 5,
    "last": [
     40,
     34,
     40,
-    35
+    35,
+    30
    ],
    "next": {
-    "team": "BOS",
-    "date": "2026-12-12T01:00Z",
-    "rank": 4,
-    "allowed": 105.2,
-    "home": false
+    "team": "LAC",
+    "date": "2026-12-14T00:00Z",
+    "rank": 12,
+    "allowed": 111.0,
+    "home": true
    }
   },
   {
@@ -799,7 +802,7 @@
     "team": "BOS",
     "date": "2026-12-13T20:00Z",
     "rank": 4,
-    "allowed": 105.2,
+    "allowed": 101.7,
     "home": true
    }
   },
@@ -817,7 +820,7 @@
    "next": {
     "team": "PHI",
     "date": "2026-12-13T00:30Z",
-    "rank": 8,
+    "rank": 9,
     "allowed": 109.6,
     "home": false
    }
@@ -1490,7 +1493,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "note": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
-   "date": "2026-12-12T01:18Z"
+   "date": "2026-12-12T04:00Z"
   },
   {
    "player": "Mark Williams",
@@ -1500,18 +1503,18 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player": "Jrue Holiday",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "note": "Holiday (shoulder) won't play in Saturday's game against the Hawks.",
+   "date": "2026-12-12T01:18Z"
+  },
+  {
    "player": "Damian Lillard",
    "team": "Portland Trail Blazers",
    "status": "Out",
    "note": "Lillard (calf) is doubtful for Saturday's game against the Hawks.",
    "date": "2026-12-12T01:16Z"
-  },
-  {
-   "player": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Holiday (shoulder) is out for Thursday's game in Dallas.",
-   "date": "2026-12-12T01:15Z"
   },
   {
    "player": "Vit Krejci",
@@ -1540,6 +1543,13 @@
    "status": "Out",
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21T04:22Z"
+  },
+  {
+   "player": "De'Aaron Fox",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
+   "date": "2026-12-12T02:48Z"
   },
   {
    "player": "Luke Kornet",
@@ -1642,28 +1652,10 @@
  ],
  "changes": [
   {
-   "player": "Miles McBride",
-   "team": "New York Knicks",
+   "player": "De'Aaron Fox",
+   "team": "San Antonio Spurs",
    "from": "nuovo",
    "to": "Out"
-  },
-  {
-   "player": "Alex Morales",
-   "team": "Orlando Magic",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Jusuf Nurkic",
-   "team": "Utah Jazz",
-   "from": "nuovo",
-   "to": "Day-To-Day"
   }
  ]
 }
