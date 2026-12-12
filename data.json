@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:32:17.088377Z",
+ "updated": "2026-12-12T07:24:54.082265Z",
  "finished": [
   {
    "date": "2026-12-12T01:00Z",
@@ -1493,7 +1493,7 @@
    "team": "Phoenix Suns",
    "status": "Day-To-Day",
    "note": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota.",
-   "date": "2026-12-12T04:00Z"
+   "date": "2026-12-12T07:01Z"
   },
   {
    "player": "Mark Williams",
@@ -1547,9 +1547,9 @@
   {
    "player": "De'Aaron Fox",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports.",
-   "date": "2026-12-12T02:48Z"
+   "date": "2026-12-12T06:43Z"
   },
   {
    "player": "Luke Kornet",
@@ -1654,8 +1654,8 @@
   {
    "player": "De'Aaron Fox",
    "team": "San Antonio Spurs",
-   "from": "nuovo",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   }
  ]
 }
