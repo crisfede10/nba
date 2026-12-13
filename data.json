@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:10:43.609297Z",
+ "updated": "2026-12-13T16:00:00.847757Z",
  "finished": [
   {
    "date": "2026-12-13T03:00Z",
@@ -319,9 +319,9 @@
    "awayName": "Philadelphia 76ers",
    "hs": 0,
    "as": 0,
-   "pHome": 45.7,
+   "pHome": 51.1,
    "why": [
-    "Franz Wagner (Out, ORL)"
+    "Franz Wagner (Day-To-Day, ORL)"
    ]
   },
   {
@@ -404,9 +404,9 @@
    "awayName": "Atlanta Hawks",
    "hs": 0,
    "as": 0,
-   "pHome": 49.3,
+   "pHome": 43.3,
    "why": [
-    "Jalen Johnson (Out, ATL)"
+    "Jalen Johnson (Day-To-Day, ATL)"
    ]
   },
   {
@@ -1038,9 +1038,9 @@
   {
    "player": "Jalen Johnson",
    "team": "Atlanta Hawks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Johnson (ankle) will not return to Saturday's game against the Trail Blazers.",
-   "date": "2026-12-13T04:08Z"
+   "date": "2026-12-13T15:52Z"
   },
   {
    "player": "Mouhamed Gueye",
@@ -1076,6 +1076,13 @@
    "status": "Out",
    "note": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
    "date": "2026-09-21T19:50Z"
+  },
+  {
+   "player": "Payton Pritchard",
+   "team": "Boston Celtics",
+   "status": "Out",
+   "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
+   "date": "2026-12-13T15:25Z"
   },
   {
    "player": "Paul George",
@@ -1458,9 +1465,9 @@
   {
    "player": "Franz Wagner",
    "team": "Orlando Magic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando.",
-   "date": "2026-12-13T02:33Z"
+   "date": "2026-12-13T15:52Z"
   },
   {
    "player": "Alex Morales",
@@ -1523,7 +1530,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "date": "2026-12-13T13:01Z"
+   "date": "2026-12-13T15:52Z"
   },
   {
    "player": "Mark Williams",
@@ -1673,5 +1680,24 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Jalen Johnson",
+   "team": "Atlanta Hawks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Payton Pritchard",
+   "team": "Boston Celtics",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Franz Wagner",
+   "team": "Orlando Magic",
+   "from": "Out",
+   "to": "Day-To-Day"
+  }
+ ]
 }
