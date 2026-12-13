@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:00:00.847757Z",
+ "updated": "2026-12-13T19:02:30.720831Z",
  "finished": [
   {
    "date": "2026-12-13T03:00Z",
@@ -212,9 +212,9 @@
    "awayName": "Boston Celtics",
    "hs": 0,
    "as": 0,
-   "pHome": 33.7,
+   "pHome": 36.4,
    "why": [
-    "Paul George (Day-To-Day, BOS)"
+    "Paul George (Out, BOS)"
    ]
   },
   {
@@ -333,10 +333,10 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 79.8,
+   "pHome": 77.8,
    "why": [
     "Back-to-back: BOS",
-    "Paul George (Day-To-Day, BOS)"
+    "Paul George (Out, BOS)"
    ]
   },
   {
@@ -471,9 +471,9 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 83.5,
+   "pHome": 81.8,
    "why": [
-    "Paul George (Day-To-Day, BOS)"
+    "Paul George (Out, BOS)"
    ]
   }
  ],
@@ -1078,25 +1078,25 @@
    "date": "2026-09-21T19:50Z"
   },
   {
+   "player": "Paul George",
+   "team": "Boston Celtics",
+   "status": "Out",
+   "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
+   "date": "2026-12-13T18:54Z"
+  },
+  {
+   "player": "Neemias Queta",
+   "team": "Boston Celtics",
+   "status": "Out",
+   "note": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
+   "date": "2026-12-13T18:50Z"
+  },
+  {
    "player": "Payton Pritchard",
    "team": "Boston Celtics",
    "status": "Out",
    "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
    "date": "2026-12-13T15:25Z"
-  },
-  {
-   "player": "Paul George",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "note": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2026-12-12T21:20Z"
-  },
-  {
-   "player": "Neemias Queta",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "note": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2026-12-12T21:16Z"
   },
   {
    "player": "Grant Nelson",
@@ -1129,9 +1129,9 @@
   {
    "player": "Leonard Miller",
    "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "note": "Miller is questionable for Sunday's game against the Rockets due to illness.",
-   "date": "2026-12-12T20:40Z"
+   "status": "Out",
+   "note": "Miller (illness) is listed as out for Sunday's game versus Houston.",
+   "date": "2026-12-13T18:07Z"
   },
   {
    "player": "Norman Powell",
@@ -1160,6 +1160,13 @@
    "status": "Out",
    "note": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury.",
    "date": "2026-11-30T18:16Z"
+  },
+  {
+   "player": "Jett Howard",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Howard (calf) is available for Saturday's game against the Spurs.",
+   "date": "2026-12-13T16:32Z"
   },
   {
    "player": "Kyrie Irving",
@@ -1258,6 +1265,13 @@
    "status": "Out",
    "note": "Porzingis announced on his social media that he's stepping away from basketball.",
    "date": "2026-11-06T21:26Z"
+  },
+  {
+   "player": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "note": "Furphy (knee) is out for Sunday's game against the Pistons.",
+   "date": "2026-12-13T16:16Z"
   },
   {
    "player": "Tyrese Haliburton",
@@ -1530,7 +1544,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back) won't play in Saturday's game against Minnesota.",
-   "date": "2026-12-13T15:52Z"
+   "date": "2026-12-13T18:50Z"
   },
   {
    "player": "Mark Williams",
@@ -1682,22 +1696,34 @@
  ],
  "changes": [
   {
-   "player": "Jalen Johnson",
-   "team": "Atlanta Hawks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Payton Pritchard",
+   "player": "Paul George",
    "team": "Boston Celtics",
-   "from": "nuovo",
+   "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Franz Wagner",
-   "team": "Orlando Magic",
-   "from": "Out",
+   "player": "Neemias Queta",
+   "team": "Boston Celtics",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Leonard Miller",
+   "team": "Chicago Bulls",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Jett Howard",
+   "team": "Dallas Mavericks",
+   "from": "nuovo",
    "to": "Day-To-Day"
+  },
+  {
+   "player": "Johnny Furphy",
+   "team": "Indiana Pacers",
+   "from": "nuovo",
+   "to": "Out"
   }
  ]
 }
