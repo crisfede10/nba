@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:48:11.897885Z",
+ "updated": "2026-12-14T08:10:53.902218Z",
  "finished": [
   {
    "date": "2026-12-14T02:00Z",
@@ -1566,7 +1566,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-14T04:01Z"
+   "date": "2026-12-14T07:01Z"
   },
   {
    "player": "Khaman Maluach",
@@ -1709,12 +1709,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Jalen Brunson",
-   "team": "New York Knicks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
