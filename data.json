@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:50:02.676916Z",
+ "updated": "2026-12-14T16:35:06.865171Z",
  "finished": [
   {
    "date": "2026-12-14T02:00Z",
@@ -255,10 +255,10 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 78.3,
+   "pHome": 80.2,
    "why": [
     "Back-to-back: BOS",
-    "Paul George (Out, BOS)",
+    "Paul George (Day-To-Day, BOS)",
     "Kyshawn George (Day-To-Day, WSH)"
    ]
   },
@@ -393,9 +393,9 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 82.2,
+   "pHome": 83.9,
    "why": [
-    "Paul George (Out, BOS)",
+    "Paul George (Day-To-Day, BOS)",
     "Kyshawn George (Day-To-Day, WSH)"
    ]
   },
@@ -432,9 +432,9 @@
    "awayName": "Golden State Warriors",
    "hs": 0,
    "as": 0,
-   "pHome": 45.8,
+   "pHome": 47.6,
    "why": [
-    "Tyrese Haliburton (Out, IND)"
+    "Tyrese Haliburton (Day-To-Day, IND)"
    ]
   },
   {
@@ -1081,30 +1081,30 @@
   {
    "player": "Neemias Queta",
    "team": "Boston Celtics",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Queta (rest) is listed as out for Sunday's game versus the Nets.",
-   "date": "2026-12-13T18:58Z"
-  },
-  {
-   "player": "Paul George",
-   "team": "Boston Celtics",
-   "status": "Out",
-   "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
-   "date": "2026-12-13T18:54Z"
+   "date": "2026-12-14T15:08Z"
   },
   {
    "player": "Payton Pritchard",
    "team": "Boston Celtics",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Pritchard (personal) is listed as out for Sunday's game versus Brooklyn.",
-   "date": "2026-12-13T15:25Z"
+   "date": "2026-12-14T15:07Z"
+  },
+  {
+   "player": "Paul George",
+   "team": "Boston Celtics",
+   "status": "Day-To-Day",
+   "note": "George (rest) is listed as out for Sunday's game versus the Nets.",
+   "date": "2026-12-14T15:07Z"
   },
   {
    "player": "Grant Nelson",
    "team": "Brooklyn Nets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports.",
-   "date": "2026-12-12T21:49Z"
+   "date": "2026-12-14T16:26Z"
   },
   {
    "player": "Moritz Wagner",
@@ -1130,16 +1130,16 @@
   {
    "player": "Leonard Miller",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Miller (illness) is listed as out for Sunday's game versus Houston.",
-   "date": "2026-12-13T18:07Z"
+   "date": "2026-12-14T15:14Z"
   },
   {
    "player": "Norman Powell",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Powell (hamstring management) is out for Sunday's game against the Rockets.",
-   "date": "2026-12-12T20:37Z"
+   "date": "2026-12-14T15:13Z"
   },
   {
    "player": "Caleb Wilson",
@@ -1214,16 +1214,16 @@
   {
    "player": "Paul Reed",
    "team": "Detroit Pistons",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Reed (ankle) has been ruled out for Sunday's game against the Pacers.",
-   "date": "2026-12-12T21:43Z"
+   "date": "2026-12-14T15:09Z"
   },
   {
    "player": "Javonte Green",
    "team": "Detroit Pistons",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Green (groin) is out for Sunday's game in Indiana.",
-   "date": "2026-12-12T21:42Z"
+   "date": "2026-12-14T15:09Z"
   },
   {
    "player": "Jalen Duren",
@@ -1284,9 +1284,9 @@
   {
    "player": "Tyrese Haliburton",
    "team": "Indiana Pacers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports.",
-   "date": "2026-12-13T20:27Z"
+   "date": "2026-12-14T15:13Z"
   },
   {
    "player": "Quenton Jackson",
@@ -1301,13 +1301,6 @@
    "status": "Out",
    "note": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports.",
    "date": "2026-10-28T21:41Z"
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LA Clippers",
-   "status": "Out",
-   "note": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-11T01:50Z"
   },
   {
    "player": "Bradley Beal",
@@ -1329,6 +1322,13 @@
    "status": "Out",
    "note": "Doncic (calf) is out for Monday's game against the Pelicans.",
    "date": "2026-12-14T01:05Z"
+  },
+  {
+   "player": "Karim Lopez",
+   "team": "Memphis Grizzlies",
+   "status": "Out",
+   "note": "Lopez (hamstring) has been ruled out for Monday's game against the Warriors.",
+   "date": "2026-12-14T16:08Z"
   },
   {
    "player": "Ty Jerome",
@@ -1366,6 +1366,13 @@
    "date": "2026-12-13T22:14Z"
   },
   {
+   "player": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "date": "2026-12-14T14:59Z"
+  },
+  {
    "player": "Gary Trent Jr.",
    "team": "Milwaukee Bucks",
    "status": "Day-To-Day",
@@ -1387,6 +1394,13 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player": "LaMelo Ball",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "note": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports.",
+   "date": "2026-12-14T15:43Z"
+  },
+  {
    "player": "Terrence Shannon Jr.",
    "team": "Minnesota Timberwolves",
    "status": "Day-To-Day",
@@ -1399,13 +1413,6 @@
    "status": "Day-To-Day",
    "note": "Beringer (knee) is questionable for Monday's game against the Jazz.",
    "date": "2026-12-13T23:57Z"
-  },
-  {
-   "player": "LaMelo Ball",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "note": "Ball (ankle) is questionable for Monday's game against the Jazz.",
-   "date": "2026-12-13T23:55Z"
   },
   {
    "player": "Jaylen Clark",
@@ -1466,9 +1473,9 @@
   {
    "player": "Isaiah Hartenstein",
    "team": "Oklahoma City Thunder",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hartenstein (back) has been ruled out for Sunday's game against the Raptors.",
-   "date": "2026-12-13T19:23Z"
+   "date": "2026-12-14T15:11Z"
   },
   {
    "player": "Jalen Williams",
@@ -1566,7 +1573,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-14T13:01Z"
+   "date": "2026-12-14T16:32Z"
   },
   {
    "player": "Khaman Maluach",
@@ -1613,9 +1620,9 @@
   {
    "player": "Keegan Murray",
    "team": "Sacramento Kings",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murray (ankle) is listed as out for Sunday's game versus New Orleans.",
-   "date": "2026-12-13T21:29Z"
+   "date": "2026-12-14T15:18Z"
   },
   {
    "player": "Ben Simmons",
@@ -1627,16 +1634,16 @@
   {
    "player": "Dylan Harper",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Harper (ankle) has been ruled out for Sunday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.",
-   "date": "2026-12-13T23:17Z"
+   "date": "2026-12-14T15:17Z"
   },
   {
    "player": "De'Aaron Fox",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports.",
-   "date": "2026-12-12T23:31Z"
+   "date": "2026-12-14T15:17Z"
   },
   {
    "player": "Keldon Johnson",
@@ -1655,9 +1662,9 @@
   {
    "player": "Collin Murray-Boyles",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murray-Boyles (leg) won't play in Sunday's game against Oklahoma City, Clemente Almanza of USA Today reports.",
-   "date": "2026-12-13T19:13Z"
+   "date": "2026-12-14T15:11Z"
   },
   {
    "player": "Trayce Jackson-Davis",
@@ -1709,5 +1716,102 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Neemias Queta",
+   "team": "Boston Celtics",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Payton Pritchard",
+   "team": "Boston Celtics",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Paul George",
+   "team": "Boston Celtics",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Grant Nelson",
+   "team": "Brooklyn Nets",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Leonard Miller",
+   "team": "Chicago Bulls",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Norman Powell",
+   "team": "Chicago Bulls",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Paul Reed",
+   "team": "Detroit Pistons",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Javonte Green",
+   "team": "Detroit Pistons",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "team": "Indiana Pacers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Karim Lopez",
+   "team": "Memphis Grizzlies",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Isaiah Hartenstein",
+   "team": "Oklahoma City Thunder",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Keegan Murray",
+   "team": "Sacramento Kings",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "De'Aaron Fox",
+   "team": "San Antonio Spurs",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "team": "Toronto Raptors",
+   "from": "Out",
+   "to": "Day-To-Day"
+  }
+ ]
 }
