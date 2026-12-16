@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:25:44.287301Z",
+ "updated": "2026-12-16T19:22:39.601186Z",
  "finished": [
   {
    "date": "2026-12-16T04:00Z",
@@ -248,9 +248,10 @@
    "awayName": "Golden State Warriors",
    "hs": 0,
    "as": 0,
-   "pHome": 48.6,
+   "pHome": 51.6,
    "why": [
-    "Tyrese Haliburton (Day-To-Day, IND)"
+    "Tyrese Haliburton (Day-To-Day, IND)",
+    "Stephen Curry (Day-To-Day, GS)"
    ]
   },
   {
@@ -289,9 +290,10 @@
    "awayName": "San Antonio Spurs",
    "hs": 0,
    "as": 0,
-   "pHome": 28.5,
+   "pHome": 33.6,
    "why": [
-    "Back-to-back: SA"
+    "Back-to-back: SA",
+    "Victor Wembanyama (Day-To-Day, SA)"
    ]
   },
   {
@@ -358,8 +360,8 @@
    "pHome": 93.2,
    "why": [
     "Alperen Sengun (Day-To-Day, HOU)",
-    "Jaime Jaquez Jr. (Out, MIL)",
-    "Kyle Kuzma (Day-To-Day, MIL)"
+    "Kyle Kuzma (Day-To-Day, MIL)",
+    "Jaime Jaquez Jr. (Out, MIL)"
    ]
   },
   {
@@ -452,8 +454,10 @@
    "awayName": "Golden State Warriors",
    "hs": 0,
    "as": 0,
-   "pHome": 39.4,
-   "why": []
+   "pHome": 42.3,
+   "why": [
+    "Stephen Curry (Day-To-Day, GS)"
+   ]
   },
   {
    "date": "2026-12-19T00:30Z",
@@ -1026,6 +1030,13 @@
  ],
  "injuries": [
   {
+   "player": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "note": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+   "date": "2026-12-16T15:46Z"
+  },
+  {
    "player": "CJ McCollum",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -1038,13 +1049,6 @@
    "status": "Out",
    "note": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
    "date": "2026-12-14T23:24Z"
-  },
-  {
-   "player": "Mouhamed Gueye",
-   "team": "Atlanta Hawks",
-   "status": "Out",
-   "note": "Gueye (foot) is continuing to progress in his on-court activities and will be re-evaluated in approximately three-to-four weeks, Kevin Chouinard of the Hawks' official site reports.",
-   "date": "2026-12-11T20:12Z"
   },
   {
    "player": "Asa Newell",
@@ -1061,25 +1065,11 @@
    "date": "2026-09-21T19:50Z"
   },
   {
-   "player": "Payton Pritchard",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "note": "Pritchard (personal) is listed as probable for Wednesday's game against Washington, per Zack Cox of the Boston Herald.",
-   "date": "2026-12-15T20:10Z"
-  },
-  {
    "player": "Derrick White",
    "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "note": "White (rest) is listed as doubtful for Wednesday's game against Washington, per Justin Turpin of WEEI.com.",
-   "date": "2026-12-15T20:03Z"
-  },
-  {
-   "player": "Day'Ron Sharpe",
-   "team": "Brooklyn Nets",
-   "status": "Day-To-Day",
-   "note": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
-   "date": "2026-12-15T23:58Z"
+   "status": "Out",
+   "note": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
+   "date": "2026-12-16T17:52Z"
   },
   {
    "player": "Moritz Wagner",
@@ -1103,18 +1093,11 @@
    "date": "2026-12-10T22:44Z"
   },
   {
-   "player": "Leonard Miller",
-   "team": "Chicago Bulls",
-   "status": "Out",
-   "note": "Miller (illness) is questionable for Wednesday's game against the Jazz.",
-   "date": "2026-12-15T20:21Z"
-  },
-  {
    "player": "Caleb Wilson",
    "team": "Chicago Bulls",
    "status": "Out",
-   "note": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-10T16:41Z"
+   "note": "Wilson was assigned to the Windy City Bulls in the G League on Wednesday, per Joe Cowley of the Chicago Sun-Times.",
+   "date": "2026-12-16T18:57Z"
   },
   {
    "player": "Nae'Qwan Tomlin",
@@ -1124,32 +1107,25 @@
    "date": "2026-12-14T22:05Z"
   },
   {
+   "player": "Jett Howard",
+   "team": "Dallas Mavericks",
+   "status": "Out",
+   "note": "Howard (calf) is available for Saturday's game against the Spurs.",
+   "date": "2026-12-16T17:46Z"
+  },
+  {
    "player": "Sergio de Larrea",
    "team": "Dallas Mavericks",
    "status": "Out",
-   "note": "De Larrea (knee) is doubtful to play Wednesday in Brooklyn.",
-   "date": "2026-12-15T22:37Z"
+   "note": "De Larrea (knee) has been ruled out for Wednesday's game against the Nets.",
+   "date": "2026-12-16T17:41Z"
   },
   {
    "player": "P.J. Washington",
    "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Washington (finger) is doubtful for Wednesday's game against the Nets.",
-   "date": "2026-12-15T21:38Z"
-  },
-  {
-   "player": "Kyrie Irving",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Irving (thumb) is questionable for Wednesday's game against the Nets.",
-   "date": "2026-12-15T21:36Z"
-  },
-  {
-   "player": "Jett Howard",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Howard (calf) is available for Saturday's game against the Spurs.",
-   "date": "2026-12-13T16:32Z"
+   "status": "Out",
+   "note": "Washington (finger) has been ruled out for Wednesday's game at Brooklyn.",
+   "date": "2026-12-16T17:36Z"
   },
   {
    "player": "Dereck Lively II",
@@ -1171,6 +1147,13 @@
    "status": "Out",
    "note": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports.",
    "date": "2026-12-02T22:45Z"
+  },
+  {
+   "player": "Isaiah Joe",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "note": "Joe (illness) is probable for Wednesday's game against the Suns.",
+   "date": "2026-12-16T18:05Z"
   },
   {
    "player": "Paul Reed",
@@ -1206,6 +1189,13 @@
    "status": "Out",
    "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
    "date": "2026-11-24T18:33Z"
+  },
+  {
+   "player": "Stephen Curry",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "note": "Curry (elbow) has been downgraded to questionable for Wednesday's game against the Pacers.",
+   "date": "2026-12-16T15:07Z"
   },
   {
    "player": "Draymond Green",
@@ -1246,8 +1236,8 @@
    "player": "Johnny Furphy",
    "team": "Indiana Pacers",
    "status": "Out",
-   "note": "Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.",
-   "date": "2026-12-15T22:28Z"
+   "note": "Indiana recalled Furphy (knee) from the G League's Noblesville Boom on Wednesday.",
+   "date": "2026-12-16T16:24Z"
   },
   {
    "player": "Tyrese Haliburton",
@@ -1274,8 +1264,8 @@
    "player": "Yanic Konan Niederhauser",
    "team": "LA Clippers",
    "status": "Out",
-   "note": "Niederhauser (toe) has been ruled out for Wednesday's game against the Hornets.",
-   "date": "2026-12-15T22:05Z"
+   "note": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
+   "date": "2026-12-16T15:57Z"
   },
   {
    "player": "Bradley Beal",
@@ -1348,18 +1338,25 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player": "Nikola Jovic",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "note": "Jovic (elbow) is listed as questionable for Wednesday's game against the Grizzlies.",
-   "date": "2026-12-15T23:08Z"
-  },
-  {
    "player": "Nate Ament",
    "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
+   "date": "2026-12-16T18:26Z"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "team": "Milwaukee Bucks",
    "status": "Day-To-Day",
-   "note": "Ament (back) is listed as questionable for Wednesday's game against the Rockets.",
-   "date": "2026-12-15T22:21Z"
+   "note": "Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets.",
+   "date": "2026-12-16T18:22Z"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Jakucionis was assigned to the G League's Wisconsin Herd on Friday.",
+   "date": "2026-12-16T15:17Z"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -1369,18 +1366,18 @@
    "date": "2026-12-15T22:10Z"
   },
   {
-   "player": "Kyle Kuzma",
-   "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "note": "Kuzma (right adductor injury management) is probable for Wednesday's game against the Rockets.",
-   "date": "2026-12-15T22:08Z"
-  },
-  {
    "player": "Myles Turner",
    "team": "Milwaukee Bucks",
    "status": "Out",
    "note": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks.",
    "date": "2026-11-30T19:18Z"
+  },
+  {
+   "player": "Joan Beringer",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "note": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+   "date": "2026-12-16T17:45Z"
   },
   {
    "player": "Terrence Shannon Jr.",
@@ -1397,13 +1394,6 @@
    "date": "2026-12-15T23:10Z"
   },
   {
-   "player": "Joan Beringer",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "note": "Beringer (knee) is questionable to play Wednesday against the Lakers.",
-   "date": "2026-12-15T23:08Z"
-  },
-  {
    "player": "Donte DiVincenzo",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -1416,6 +1406,13 @@
    "status": "Out",
    "note": "Edwards underwent a successful arthroscopic procedure on his right knee Thursday, the Timberwolves announced.",
    "date": "2026-10-29T18:33Z"
+  },
+  {
+   "player": "AJ Johnson",
+   "team": "New Orleans Pelicans",
+   "status": "Day-To-Day",
+   "note": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday.",
+   "date": "2026-12-16T17:28Z"
   },
   {
    "player": "Karlo Matkovic",
@@ -1523,18 +1520,18 @@
    "date": "2026-12-11T04:48Z"
   },
   {
+   "player": "Labaron Philon Jr.",
+   "team": "Philadelphia 76ers",
+   "status": "Out",
+   "note": "Philon (illness) didn't participate in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
+   "date": "2026-12-16T18:18Z"
+  },
+  {
    "player": "Jaylen Brown",
    "team": "Philadelphia 76ers",
    "status": "Out",
-   "note": "Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports.",
-   "date": "2026-12-14T20:35Z"
-  },
-  {
-   "player": "Dean Wade",
-   "team": "Philadelphia 76ers",
-   "status": "Out",
-   "note": "Wade (hamstring) won't play in Monday's game against Orlando.",
-   "date": "2026-12-13T22:13Z"
+   "note": "Brown (hamstring) was a full participant in Wednesday's practice, Noah Levick of NBC Sports Philadelphia reports.",
+   "date": "2026-12-16T17:59Z"
   },
   {
    "player": "Ariel Hukporti",
@@ -1548,7 +1545,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-16T08:01Z"
+   "date": "2026-12-16T19:01Z"
   },
   {
    "player": "Koa Peat",
@@ -1607,13 +1604,6 @@
    "date": "2026-08-24T20:23Z"
   },
   {
-   "player": "Keegan Murray",
-   "team": "Sacramento Kings",
-   "status": "Day-To-Day",
-   "note": "Murray (ankle) is listed as questionable for Wednesday's game against the Thunder.",
-   "date": "2026-12-15T22:28Z"
-  },
-  {
    "player": "Ben Simmons",
    "team": "Sacramento Kings",
    "status": "Out",
@@ -1621,18 +1611,32 @@
    "date": "2026-10-21T04:22Z"
   },
   {
-   "player": "Dylan Harper",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "note": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "date": "2026-12-15T23:38Z"
-  },
-  {
    "player": "Luke Kornet",
    "team": "San Antonio Spurs",
    "status": "Out",
-   "note": "Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "date": "2026-12-14T22:28Z"
+   "note": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+   "date": "2026-12-16T18:50Z"
+  },
+  {
+   "player": "Tobias Harris",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
+   "date": "2026-12-16T18:48Z"
+  },
+  {
+   "player": "Dylan Harper",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic.",
+   "date": "2026-12-16T18:34Z"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.",
+   "date": "2026-12-16T18:31Z"
   },
   {
    "player": "Jayden Quaintance",
@@ -1654,6 +1658,13 @@
    "status": "Out",
    "note": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
    "date": "2026-12-10T16:22Z"
+  },
+  {
+   "player": "Jamison Battle",
+   "team": "Toronto Raptors",
+   "status": "Day-To-Day",
+   "note": "Battle (back) is questionable for Wednesday's game against the Spurs due to lower back tightness, Josh Lewenberg of TSN reports.",
+   "date": "2026-12-16T18:15Z"
   },
   {
    "player": "Collin Murray-Boyles",
@@ -1691,13 +1702,6 @@
    "date": "2026-12-05T21:34Z"
   },
   {
-   "player": "Alex Sarr",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "note": "Sarr (foot) is questionable for Wednesday's game against the Celtics.",
-   "date": "2026-12-15T21:48Z"
-  },
-  {
    "player": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
@@ -1723,108 +1727,84 @@
   {
    "player": "Derrick White",
    "team": "Boston Celtics",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Jett Howard",
+   "team": "Dallas Mavericks",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "P.J. Washington",
+   "team": "Dallas Mavericks",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Isaiah Joe",
+   "team": "Detroit Pistons",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Day'Ron Sharpe",
-   "team": "Brooklyn Nets",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Draymond Green",
+   "player": "Stephen Curry",
    "team": "Golden State Warriors",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Johnny Furphy",
-   "team": "Indiana Pacers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LA Clippers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Bronny James",
-   "team": "Los Angeles Lakers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Karim Lopez",
-   "team": "Memphis Grizzlies",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Lawson Lovering",
-   "team": "Memphis Grizzlies",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Nikola Jovic",
-   "team": "Miami Heat",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
    "player": "Nate Ament",
    "team": "Milwaukee Bucks",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "team": "Milwaukee Bucks",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Joan Beringer",
+   "team": "Minnesota Timberwolves",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "AJ Johnson",
+   "team": "New Orleans Pelicans",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Jaime Jaquez Jr.",
-   "team": "Milwaukee Bucks",
-   "from": "Day-To-Day",
+   "player": "Labaron Philon Jr.",
+   "team": "Philadelphia 76ers",
+   "from": "nuovo",
    "to": "Out"
   },
   {
-   "player": "Mohamed Diawara",
-   "team": "New York Knicks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Miles McBride",
-   "team": "New York Knicks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Koa Peat",
-   "team": "Phoenix Suns",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Collin Gillespie",
-   "team": "Phoenix Suns",
-   "from": "Day-To-Day",
+   "player": "Tobias Harris",
+   "team": "San Antonio Spurs",
+   "from": "nuovo",
    "to": "Out"
   },
   {
    "player": "Dylan Harper",
    "team": "San Antonio Spurs",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
-   "player": "Darryn Peterson",
-   "team": "Utah Jazz",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "player": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
+   "from": "nuovo",
+   "to": "Day-To-Day"
   },
   {
-   "player": "Alex Sarr",
-   "team": "Washington Wizards",
+   "player": "Jamison Battle",
+   "team": "Toronto Raptors",
    "from": "nuovo",
    "to": "Day-To-Day"
   }
