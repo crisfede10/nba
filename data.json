@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-17T01:44:31.960384Z",
+ "updated": "2026-12-17T09:28:47.202040Z",
  "finished": [
+  {
+   "date": "2026-12-17T02:47Z",
+   "state": "post",
+   "home": "MIN",
+   "away": "LAL",
+   "homeName": "Minnesota Timberwolves",
+   "awayName": "Los Angeles Lakers",
+   "hs": 118,
+   "as": 121
+  },
+  {
+   "date": "2026-12-17T01:30Z",
+   "state": "post",
+   "home": "HOU",
+   "away": "MIL",
+   "homeName": "Houston Rockets",
+   "awayName": "Milwaukee Bucks",
+   "hs": 122,
+   "as": 111
+  },
+  {
+   "date": "2026-12-17T01:00Z",
+   "state": "post",
+   "home": "OKC",
+   "away": "SAC",
+   "homeName": "Oklahoma City Thunder",
+   "awayName": "Sacramento Kings",
+   "hs": 113,
+   "as": 102
+  },
+  {
+   "date": "2026-12-17T01:00Z",
+   "state": "post",
+   "home": "NO",
+   "away": "NY",
+   "homeName": "New Orleans Pelicans",
+   "awayName": "New York Knicks",
+   "hs": 113,
+   "as": 114
+  },
+  {
+   "date": "2026-12-17T01:00Z",
+   "state": "post",
+   "home": "MEM",
+   "away": "MIA",
+   "homeName": "Memphis Grizzlies",
+   "awayName": "Miami Heat",
+   "hs": 113,
+   "as": 106
+  },
+  {
+   "date": "2026-12-17T01:00Z",
+   "state": "post",
+   "home": "CHI",
+   "away": "UTAH",
+   "homeName": "Chicago Bulls",
+   "awayName": "Utah Jazz",
+   "hs": 131,
+   "as": 96
+  },
+  {
+   "date": "2026-12-17T00:30Z",
+   "state": "post",
+   "home": "TOR",
+   "away": "SA",
+   "homeName": "Toronto Raptors",
+   "awayName": "San Antonio Spurs",
+   "hs": 93,
+   "as": 106
+  },
+  {
+   "date": "2026-12-17T00:30Z",
+   "state": "post",
+   "home": "BKN",
+   "away": "DAL",
+   "homeName": "Brooklyn Nets",
+   "awayName": "Dallas Mavericks",
+   "hs": 118,
+   "as": 124
+  },
+  {
+   "date": "2026-12-17T00:00Z",
+   "state": "post",
+   "home": "ORL",
+   "away": "CLE",
+   "homeName": "Orlando Magic",
+   "awayName": "Cleveland Cavaliers",
+   "hs": 112,
+   "as": 130
+  },
+  {
+   "date": "2026-12-17T00:00Z",
+   "state": "post",
+   "home": "IND",
+   "away": "GS",
+   "homeName": "Indiana Pacers",
+   "awayName": "Golden State Warriors",
+   "hs": 129,
+   "as": 106
+  },
+  {
+   "date": "2026-12-17T00:00Z",
+   "state": "post",
+   "home": "DET",
+   "away": "PHX",
+   "homeName": "Detroit Pistons",
+   "awayName": "Phoenix Suns",
+   "hs": 108,
+   "as": 120
+  },
+  {
+   "date": "2026-12-17T00:00Z",
+   "state": "post",
+   "home": "CHA",
+   "away": "LAC",
+   "homeName": "Charlotte Hornets",
+   "awayName": "LA Clippers",
+   "hs": 109,
+   "as": 86
+  },
+  {
+   "date": "2026-12-17T00:00Z",
+   "state": "post",
+   "home": "BOS",
+   "away": "WSH",
+   "homeName": "Boston Celtics",
+   "awayName": "Washington Wizards",
+   "hs": 119,
+   "as": 114
+  },
   {
    "date": "2026-12-16T04:00Z",
    "state": "post",
@@ -70,311 +200,9 @@
    "awayName": "Golden State Warriors",
    "hs": 135,
    "as": 129
-  },
-  {
-   "date": "2026-12-15T01:00Z",
-   "state": "post",
-   "home": "DAL",
-   "away": "MIL",
-   "homeName": "Dallas Mavericks",
-   "awayName": "Milwaukee Bucks",
-   "hs": 119,
-   "as": 104
-  },
-  {
-   "date": "2026-12-15T01:00Z",
-   "state": "post",
-   "home": "CHI",
-   "away": "MIA",
-   "homeName": "Chicago Bulls",
-   "awayName": "Miami Heat",
-   "hs": 120,
-   "as": 125
-  },
-  {
-   "date": "2026-12-15T00:30Z",
-   "state": "post",
-   "home": "BOS",
-   "away": "WSH",
-   "homeName": "Boston Celtics",
-   "awayName": "Washington Wizards",
-   "hs": 134,
-   "as": 103
-  },
-  {
-   "date": "2026-12-15T00:00Z",
-   "state": "post",
-   "home": "ORL",
-   "away": "PHI",
-   "homeName": "Orlando Magic",
-   "awayName": "Philadelphia 76ers",
-   "hs": 133,
-   "as": 101
-  },
-  {
-   "date": "2026-12-15T00:00Z",
-   "state": "post",
-   "home": "DET",
-   "away": "BKN",
-   "homeName": "Detroit Pistons",
-   "awayName": "Brooklyn Nets",
-   "hs": 106,
-   "as": 108
-  },
-  {
-   "date": "2026-12-15T00:00Z",
-   "state": "post",
-   "home": "CHA",
-   "away": "TOR",
-   "homeName": "Charlotte Hornets",
-   "awayName": "Toronto Raptors",
-   "hs": 110,
-   "as": 99
-  },
-  {
-   "date": "2026-12-14T02:00Z",
-   "state": "post",
-   "home": "SAC",
-   "away": "NO",
-   "homeName": "Sacramento Kings",
-   "awayName": "New Orleans Pelicans",
-   "hs": 110,
-   "as": 122
-  },
-  {
-   "date": "2026-12-14T00:00Z",
-   "state": "post",
-   "home": "SA",
-   "away": "LAC",
-   "homeName": "San Antonio Spurs",
-   "awayName": "LA Clippers",
-   "hs": 111,
-   "as": 106
-  },
-  {
-   "date": "2026-12-13T23:00Z",
-   "state": "post",
-   "home": "CHI",
-   "away": "HOU",
-   "homeName": "Chicago Bulls",
-   "awayName": "Houston Rockets",
-   "hs": 115,
-   "as": 107
-  },
-  {
-   "date": "2026-12-13T22:00Z",
-   "state": "post",
-   "home": "IND",
-   "away": "DET",
-   "homeName": "Indiana Pacers",
-   "awayName": "Detroit Pistons",
-   "hs": 122,
-   "as": 108
-  },
-  {
-   "date": "2026-12-13T20:30Z",
-   "state": "post",
-   "home": "OKC",
-   "away": "TOR",
-   "homeName": "Oklahoma City Thunder",
-   "awayName": "Toronto Raptors",
-   "hs": 116,
-   "as": 110
-  },
-  {
-   "date": "2026-12-13T20:00Z",
-   "state": "post",
-   "home": "BKN",
-   "away": "BOS",
-   "homeName": "Brooklyn Nets",
-   "awayName": "Boston Celtics",
-   "hs": 105,
-   "as": 115
-  },
-  {
-   "date": "2026-12-13T03:00Z",
-   "state": "post",
-   "home": "POR",
-   "away": "ATL",
-   "homeName": "Portland Trail Blazers",
-   "awayName": "Atlanta Hawks",
-   "hs": 114,
-   "as": 121
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-17T00:00Z",
-   "state": "in",
-   "home": "BOS",
-   "away": "WSH",
-   "homeName": "Boston Celtics",
-   "awayName": "Washington Wizards",
-   "hs": 68,
-   "as": 62,
-   "pHome": 84.8,
-   "why": [
-    "Paul George (Out, BOS)"
-   ]
-  },
-  {
-   "date": "2026-12-17T00:00Z",
-   "state": "in",
-   "home": "CHA",
-   "away": "LAC",
-   "homeName": "Charlotte Hornets",
-   "awayName": "LA Clippers",
-   "hs": 80,
-   "as": 61,
-   "pHome": 68.8,
-   "why": []
-  },
-  {
-   "date": "2026-12-17T00:00Z",
-   "state": "in",
-   "home": "DET",
-   "away": "PHX",
-   "homeName": "Detroit Pistons",
-   "awayName": "Phoenix Suns",
-   "hs": 65,
-   "as": 80,
-   "pHome": 70.3,
-   "why": []
-  },
-  {
-   "date": "2026-12-17T00:00Z",
-   "state": "in",
-   "home": "IND",
-   "away": "GS",
-   "homeName": "Indiana Pacers",
-   "awayName": "Golden State Warriors",
-   "hs": 92,
-   "as": 67,
-   "pHome": 56.6,
-   "why": [
-    "Tyrese Haliburton (Day-To-Day, IND)",
-    "Stephen Curry (Out, GS)"
-   ]
-  },
-  {
-   "date": "2026-12-17T00:00Z",
-   "state": "in",
-   "home": "ORL",
-   "away": "CLE",
-   "homeName": "Orlando Magic",
-   "awayName": "Cleveland Cavaliers",
-   "hs": 62,
-   "as": 80,
-   "pHome": 79.8,
-   "why": [
-    "Franz Wagner (Out, ORL)",
-    "Back-to-back: CLE"
-   ]
-  },
-  {
-   "date": "2026-12-17T00:30Z",
-   "state": "in",
-   "home": "BKN",
-   "away": "DAL",
-   "homeName": "Brooklyn Nets",
-   "awayName": "Dallas Mavericks",
-   "hs": 61,
-   "as": 58,
-   "pHome": 36.3,
-   "why": []
-  },
-  {
-   "date": "2026-12-17T00:30Z",
-   "state": "in",
-   "home": "TOR",
-   "away": "SA",
-   "homeName": "Toronto Raptors",
-   "awayName": "San Antonio Spurs",
-   "hs": 50,
-   "as": 56,
-   "pHome": 29.8,
-   "why": [
-    "Back-to-back: SA"
-   ]
-  },
-  {
-   "date": "2026-12-17T01:00Z",
-   "state": "in",
-   "home": "CHI",
-   "away": "UTAH",
-   "homeName": "Chicago Bulls",
-   "awayName": "Utah Jazz",
-   "hs": 40,
-   "as": 33,
-   "pHome": 66.7,
-   "why": [
-    "Darryn Peterson (Out, UTAH)"
-   ]
-  },
-  {
-   "date": "2026-12-17T01:00Z",
-   "state": "in",
-   "home": "MEM",
-   "away": "MIA",
-   "homeName": "Memphis Grizzlies",
-   "awayName": "Miami Heat",
-   "hs": 30,
-   "as": 36,
-   "pHome": 58.2,
-   "why": []
-  },
-  {
-   "date": "2026-12-17T01:00Z",
-   "state": "in",
-   "home": "NO",
-   "away": "NY",
-   "homeName": "New Orleans Pelicans",
-   "awayName": "New York Knicks",
-   "hs": 35,
-   "as": 42,
-   "pHome": 38.2,
-   "why": []
-  },
-  {
-   "date": "2026-12-17T01:00Z",
-   "state": "in",
-   "home": "OKC",
-   "away": "SAC",
-   "homeName": "Oklahoma City Thunder",
-   "awayName": "Sacramento Kings",
-   "hs": 33,
-   "as": 33,
-   "pHome": 87.9,
-   "why": []
-  },
-  {
-   "date": "2026-12-17T01:30Z",
-   "state": "in",
-   "home": "HOU",
-   "away": "MIL",
-   "homeName": "Houston Rockets",
-   "awayName": "Milwaukee Bucks",
-   "hs": 6,
-   "as": 2,
-   "pHome": 93.4,
-   "why": [
-    "Jaime Jaquez Jr. (Out, MIL)"
-   ]
-  },
-  {
-   "date": "2026-12-17T02:30Z",
-   "state": "pre",
-   "home": "MIN",
-   "away": "LAL",
-   "homeName": "Minnesota Timberwolves",
-   "awayName": "Los Angeles Lakers",
-   "hs": 0,
-   "as": 0,
-   "pHome": 55.2,
-   "why": [
-    "Bones Hyland (Day-To-Day, MIN)"
-   ]
-  },
   {
    "date": "2026-12-18T00:00Z",
    "state": "pre",
@@ -384,7 +212,7 @@
    "awayName": "Portland Trail Blazers",
    "hs": 0,
    "as": 0,
-   "pHome": 49.5,
+   "pHome": 51.6,
    "why": [
     "Back-to-back: IND",
     "Tyrese Haliburton (Day-To-Day, IND)"
@@ -399,7 +227,7 @@
    "awayName": "Dallas Mavericks",
    "hs": 0,
    "as": 0,
-   "pHome": 58.2,
+   "pHome": 56.9,
    "why": [
     "Back-to-back: DAL"
    ]
@@ -427,7 +255,7 @@
    "awayName": "Oklahoma City Thunder",
    "hs": 0,
    "as": 0,
-   "pHome": 36.5,
+   "pHome": 39.7,
    "why": []
   },
   {
@@ -439,7 +267,7 @@
    "awayName": "New York Knicks",
    "hs": 0,
    "as": 0,
-   "pHome": 37.2,
+   "pHome": 35.0,
    "why": []
   },
   {
@@ -451,7 +279,7 @@
    "awayName": "Golden State Warriors",
    "hs": 0,
    "as": 0,
-   "pHome": 48.4,
+   "pHome": 49.8,
    "why": [
     "Stephen Curry (Out, GS)"
    ]
@@ -465,78 +293,250 @@
    "awayName": "Utah Jazz",
    "hs": 0,
    "as": 0,
-   "pHome": 89.0,
+   "pHome": 90.1,
    "why": [
     "Paul George (Out, BOS)",
     "Darryn Peterson (Out, UTAH)"
    ]
+  },
+  {
+   "date": "2026-12-19T00:30Z",
+   "state": "pre",
+   "home": "BKN",
+   "away": "ORL",
+   "homeName": "Brooklyn Nets",
+   "awayName": "Orlando Magic",
+   "hs": 0,
+   "as": 0,
+   "pHome": 45.0,
+   "why": [
+    "Franz Wagner (Out, ORL)"
+   ]
+  },
+  {
+   "date": "2026-12-19T00:30Z",
+   "state": "pre",
+   "home": "DET",
+   "away": "CLE",
+   "homeName": "Detroit Pistons",
+   "awayName": "Cleveland Cavaliers",
+   "hs": 0,
+   "as": 0,
+   "pHome": 73.5,
+   "why": []
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "state": "pre",
+   "home": "MIA",
+   "away": "LAC",
+   "homeName": "Miami Heat",
+   "awayName": "LA Clippers",
+   "hs": 0,
+   "as": 0,
+   "pHome": 89.7,
+   "why": []
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "state": "pre",
+   "home": "MEM",
+   "away": "HOU",
+   "homeName": "Memphis Grizzlies",
+   "awayName": "Houston Rockets",
+   "hs": 0,
+   "as": 0,
+   "pHome": 56.1,
+   "why": []
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "state": "pre",
+   "home": "MIL",
+   "away": "PHX",
+   "homeName": "Milwaukee Bucks",
+   "awayName": "Phoenix Suns",
+   "hs": 0,
+   "as": 0,
+   "pHome": 22.8,
+   "why": [
+    "Jaime Jaquez Jr. (Out, MIL)"
+   ]
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "state": "pre",
+   "home": "MIN",
+   "away": "LAL",
+   "homeName": "Minnesota Timberwolves",
+   "awayName": "Los Angeles Lakers",
+   "hs": 0,
+   "as": 0,
+   "pHome": 49.8,
+   "why": [
+    "Bones Hyland (Out, MIN)"
+   ]
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "state": "pre",
+   "home": "NO",
+   "away": "SAC",
+   "homeName": "New Orleans Pelicans",
+   "awayName": "Sacramento Kings",
+   "hs": 0,
+   "as": 0,
+   "pHome": 75.2,
+   "why": []
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "state": "pre",
+   "home": "SA",
+   "away": "CHI",
+   "homeName": "San Antonio Spurs",
+   "awayName": "Chicago Bulls",
+   "hs": 0,
+   "as": 0,
+   "pHome": 84.0,
+   "why": []
+  },
+  {
+   "date": "2026-12-19T23:00Z",
+   "state": "pre",
+   "home": "CHA",
+   "away": "POR",
+   "homeName": "Charlotte Hornets",
+   "awayName": "Portland Trail Blazers",
+   "hs": 0,
+   "as": 0,
+   "pHome": 44.7,
+   "why": [
+    "Back-to-back: CHA"
+   ]
+  },
+  {
+   "date": "2026-12-20T00:00Z",
+   "state": "pre",
+   "home": "ATL",
+   "away": "ORL",
+   "homeName": "Atlanta Hawks",
+   "awayName": "Orlando Magic",
+   "hs": 0,
+   "as": 0,
+   "pHome": 60.1,
+   "why": [
+    "Jalen Johnson (Out, ATL)",
+    "Back-to-back: ORL",
+    "Franz Wagner (Out, ORL)"
+   ]
+  },
+  {
+   "date": "2026-12-20T01:00Z",
+   "state": "pre",
+   "home": "DAL",
+   "away": "CHI",
+   "homeName": "Dallas Mavericks",
+   "awayName": "Chicago Bulls",
+   "hs": 0,
+   "as": 0,
+   "pHome": 79.3,
+   "why": [
+    "Back-to-back: CHI"
+   ]
+  },
+  {
+   "date": "2026-12-20T02:00Z",
+   "state": "pre",
+   "home": "DEN",
+   "away": "LAL",
+   "homeName": "Denver Nuggets",
+   "awayName": "Los Angeles Lakers",
+   "hs": 0,
+   "as": 0,
+   "pHome": 49.1,
+   "why": [
+    "Back-to-back: LAL"
+   ]
+  },
+  {
+   "date": "2026-12-20T20:00Z",
+   "state": "pre",
+   "home": "BKN",
+   "away": "WSH",
+   "homeName": "Brooklyn Nets",
+   "awayName": "Washington Wizards",
+   "hs": 0,
+   "as": 0,
+   "pHome": 66.8,
+   "why": []
   }
  ],
  "defense": [
   {
    "team": "BOS",
-   "allowed": 98.4,
-   "games": 5,
+   "allowed": 101.0,
+   "games": 6,
    "rank": 1
   },
   {
-   "team": "ORL",
-   "allowed": 103.0,
-   "games": 4,
+   "team": "CHA",
+   "allowed": 101.2,
+   "games": 5,
    "rank": 2
   },
   {
-   "team": "CHA",
-   "allowed": 105.0,
-   "games": 4,
+   "team": "SA",
+   "allowed": 103.2,
+   "games": 6,
    "rank": 3
   },
   {
-   "team": "SA",
-   "allowed": 105.2,
+   "team": "MEM",
+   "allowed": 107.0,
    "games": 5,
    "rank": 4
   },
   {
-   "team": "BKN",
-   "allowed": 107.0,
+   "team": "IND",
+   "allowed": 107.5,
    "games": 4,
    "rank": 5
   },
   {
-   "team": "MEM",
-   "allowed": 107.2,
+   "team": "OKC",
+   "allowed": 108.2,
    "games": 4,
    "rank": 6
   },
   {
-   "team": "NY",
-   "allowed": 107.2,
-   "games": 4,
+   "team": "ORL",
+   "allowed": 108.4,
+   "games": 5,
    "rank": 7
   },
   {
-   "team": "IND",
-   "allowed": 108.0,
-   "games": 3,
+   "team": "NY",
+   "allowed": 108.4,
+   "games": 5,
    "rank": 8
   },
   {
-   "team": "DAL",
-   "allowed": 109.3,
-   "games": 3,
+   "team": "BKN",
+   "allowed": 110.4,
+   "games": 5,
    "rank": 9
   },
   {
-   "team": "DET",
-   "allowed": 110.0,
-   "games": 4,
+   "team": "CHI",
+   "allowed": 110.5,
+   "games": 6,
    "rank": 10
   },
   {
-   "team": "OKC",
-   "allowed": 110.3,
-   "games": 3,
+   "team": "DAL",
+   "allowed": 111.5,
+   "games": 4,
    "rank": 11
   },
   {
@@ -546,63 +546,63 @@
    "rank": 12
   },
   {
-   "team": "MIN",
-   "allowed": 111.8,
-   "games": 4,
+   "team": "DET",
+   "allowed": 112.0,
+   "games": 5,
    "rank": 13
   },
   {
-   "team": "LAL",
-   "allowed": 112.0,
-   "games": 3,
+   "team": "HOU",
+   "allowed": 112.4,
+   "games": 5,
    "rank": 14
   },
   {
-   "team": "HOU",
-   "allowed": 112.8,
-   "games": 4,
+   "team": "TOR",
+   "allowed": 112.4,
+   "games": 5,
    "rank": 15
+  },
+  {
+   "team": "LAC",
+   "allowed": 113.0,
+   "games": 4,
+   "rank": 16
   },
   {
    "team": "MIA",
    "allowed": 113.2,
-   "games": 5,
-   "rank": 16
-  },
-  {
-   "team": "CHI",
-   "allowed": 113.4,
-   "games": 5,
+   "games": 6,
    "rank": 17
   },
   {
-   "team": "TOR",
-   "allowed": 114.0,
+   "team": "LAL",
+   "allowed": 113.5,
    "games": 4,
    "rank": 18
   },
   {
-   "team": "LAC",
-   "allowed": 114.3,
-   "games": 3,
+   "team": "MIN",
+   "allowed": 113.6,
+   "games": 5,
    "rank": 19
   },
   {
    "team": "SAC",
-   "allowed": 114.3,
-   "games": 3,
+   "allowed": 114.0,
+   "games": 4,
    "rank": 20
   },
   {
    "team": "WSH",
-   "allowed": 114.4,
-   "games": 5,
+   "allowed": 115.2,
+   "games": 6,
    "rank": 21
   },
   {
    "team": "NO",
-   "allowed": 115.5,
-   "games": 4,
+   "allowed": 115.2,
+   "games": 5,
    "rank": 22
   },
   {
@@ -619,14 +619,14 @@
   },
   {
    "team": "CLE",
-   "allowed": 118.8,
-   "games": 5,
+   "allowed": 117.7,
+   "games": 6,
    "rank": 25
   },
   {
-   "team": "GS",
-   "allowed": 119.2,
-   "games": 4,
+   "team": "PHX",
+   "allowed": 117.8,
+   "games": 5,
    "rank": 26
   },
   {
@@ -636,21 +636,21 @@
    "rank": 27
   },
   {
-   "team": "PHX",
-   "allowed": 120.2,
-   "games": 4,
+   "team": "GS",
+   "allowed": 121.2,
+   "games": 5,
    "rank": 28
   },
   {
    "team": "UTAH",
-   "allowed": 120.4,
-   "games": 5,
+   "allowed": 122.2,
+   "games": 6,
    "rank": 29
   },
   {
    "team": "MIL",
-   "allowed": 130.2,
-   "games": 4,
+   "allowed": 128.6,
+   "games": 5,
    "rank": 30
   }
  ],
@@ -665,31 +665,48 @@
     40
    ],
    "next": {
-    "team": "IND",
-    "date": "2026-12-17T00:00Z",
-    "rank": 8,
-    "allowed": 108.0,
+    "team": "TOR",
+    "date": "2026-12-19T00:00Z",
+    "rank": 15,
+    "allowed": 112.4,
+    "home": false
+   }
+  },
+  {
+   "player": "Devin Booker",
+   "team": "PHX",
+   "avg": 36.5,
+   "games": 2,
+   "last": [
+    33,
+    40
+   ],
+   "next": {
+    "team": "MIL",
+    "date": "2026-12-19T01:00Z",
+    "rank": 30,
+    "allowed": 128.6,
     "home": false
    }
   },
   {
    "player": "Victor Wembanyama",
    "team": "SA",
-   "avg": 38.0,
-   "games": 5,
+   "avg": 36.0,
+   "games": 6,
    "last": [
-    40,
     35,
     30,
     46,
-    39
+    39,
+    26
    ],
    "next": {
-    "team": "TOR",
-    "date": "2026-12-17T00:30Z",
-    "rank": 18,
-    "allowed": 114.0,
-    "home": false
+    "team": "CHI",
+    "date": "2026-12-19T01:00Z",
+    "rank": 10,
+    "allowed": 110.5,
+    "home": true
    }
   },
   {
@@ -702,10 +719,27 @@
     38
    ],
    "next": {
-    "team": "ORL",
-    "date": "2026-12-17T00:00Z",
-    "rank": 2,
-    "allowed": 103.0,
+    "team": "DET",
+    "date": "2026-12-19T00:30Z",
+    "rank": 13,
+    "allowed": 112.0,
+    "home": false
+   }
+  },
+  {
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "avg": 34.5,
+   "games": 2,
+   "last": [
+    27,
+    42
+   ],
+   "next": {
+    "team": "MIN",
+    "date": "2026-12-19T01:00Z",
+    "rank": 19,
+    "allowed": 113.6,
     "home": false
    }
   },
@@ -721,29 +755,49 @@
     29
    ],
    "next": {
-    "team": "SA",
-    "date": "2026-12-17T00:30Z",
-    "rank": 4,
-    "allowed": 105.2,
+    "team": "GS",
+    "date": "2026-12-19T00:00Z",
+    "rank": 28,
+    "allowed": 121.2,
     "home": true
    }
   },
   {
    "player": "Cooper Flagg",
    "team": "DAL",
-   "avg": 32.7,
-   "games": 3,
+   "avg": 33.2,
+   "games": 4,
    "last": [
     38,
     25,
+    35,
     35
    ],
    "next": {
-    "team": "BKN",
-    "date": "2026-12-17T00:30Z",
-    "rank": 5,
-    "allowed": 107.0,
+    "team": "PHI",
+    "date": "2026-12-18T00:00Z",
+    "rank": 24,
+    "allowed": 117.0,
     "home": false
+   }
+  },
+  {
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "avg": 33.0,
+   "games": 4,
+   "last": [
+    27,
+    33,
+    36,
+    36
+   ],
+   "next": {
+    "team": "UTAH",
+    "date": "2026-12-19T00:30Z",
+    "rank": 29,
+    "allowed": 122.2,
+    "home": true
    }
   },
   {
@@ -757,9 +811,9 @@
    ],
    "next": {
     "team": "MIN",
-    "date": "2026-12-17T02:30Z",
-    "rank": 13,
-    "allowed": 111.8,
+    "date": "2026-12-19T01:00Z",
+    "rank": 19,
+    "allowed": 113.6,
     "home": false
    }
   },
@@ -773,63 +827,10 @@
     36
    ],
    "next": {
-    "team": "OKC",
-    "date": "2026-12-17T01:00Z",
-    "rank": 11,
-    "allowed": 110.3,
-    "home": false
-   }
-  },
-  {
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "avg": 32.0,
-   "games": 3,
-   "last": [
-    27,
-    33,
-    36
-   ],
-   "next": {
-    "team": "WSH",
-    "date": "2026-12-17T00:00Z",
-    "rank": 21,
-    "allowed": 114.4,
-    "home": true
-   }
-  },
-  {
-   "player": "Dillon Brooks",
-   "team": "PHX",
-   "avg": 31.0,
-   "games": 3,
-   "last": [
-    32,
-    33,
-    28
-   ],
-   "next": {
-    "team": "DET",
-    "date": "2026-12-17T00:00Z",
-    "rank": 10,
-    "allowed": 110.0,
-    "home": false
-   }
-  },
-  {
-   "player": "Anthony Davis",
-   "team": "WSH",
-   "avg": 31.0,
-   "games": 2,
-   "last": [
-    37,
-    25
-   ],
-   "next": {
-    "team": "BOS",
-    "date": "2026-12-17T00:00Z",
-    "rank": 1,
-    "allowed": 98.4,
+    "team": "NO",
+    "date": "2026-12-19T01:00Z",
+    "rank": 22,
+    "allowed": 115.2,
     "home": false
    }
   }
@@ -841,19 +842,19 @@
     {
      "team": "Boston Celtics",
      "abbr": "BOS",
-     "w": 18,
-     "l": 8
-    },
-    {
-     "team": "Miami Heat",
-     "abbr": "MIA",
-     "w": 17,
+     "w": 19,
      "l": 8
     },
     {
      "team": "Philadelphia 76ers",
      "abbr": "PHI",
      "w": 18,
+     "l": 9
+    },
+    {
+     "team": "Miami Heat",
+     "abbr": "MIA",
+     "w": 17,
      "l": 9
     },
     {
@@ -866,41 +867,41 @@
      "team": "Detroit Pistons",
      "abbr": "DET",
      "w": 15,
-     "l": 10
-    },
-    {
-     "team": "Orlando Magic",
-     "abbr": "ORL",
-     "w": 13,
      "l": 11
     },
     {
      "team": "New York Knicks",
      "abbr": "NY",
-     "w": 14,
+     "w": 15,
      "l": 12
     },
     {
-     "team": "Toronto Raptors",
-     "abbr": "TOR",
-     "w": 10,
-     "l": 15
+     "team": "Orlando Magic",
+     "abbr": "ORL",
+     "w": 13,
+     "l": 12
     },
     {
      "team": "Chicago Bulls",
      "abbr": "CHI",
-     "w": 10,
+     "w": 11,
      "l": 15
     },
     {
      "team": "Indiana Pacers",
      "abbr": "IND",
-     "w": 10,
+     "w": 11,
      "l": 15
     },
     {
      "team": "Cleveland Cavaliers",
      "abbr": "CLE",
+     "w": 11,
+     "l": 16
+    },
+    {
+     "team": "Toronto Raptors",
+     "abbr": "TOR",
      "w": 10,
      "l": 16
     },
@@ -908,25 +909,25 @@
      "team": "Brooklyn Nets",
      "abbr": "BKN",
      "w": 9,
-     "l": 16
+     "l": 17
     },
     {
      "team": "Washington Wizards",
      "abbr": "WSH",
      "w": 9,
-     "l": 17
+     "l": 18
     },
     {
      "team": "Charlotte Hornets",
      "abbr": "CHA",
-     "w": 7,
+     "w": 8,
      "l": 17
     },
     {
      "team": "Milwaukee Bucks",
      "abbr": "MIL",
      "w": 5,
-     "l": 22
+     "l": 23
     }
    ]
   },
@@ -936,37 +937,37 @@
     {
      "team": "San Antonio Spurs",
      "abbr": "SA",
-     "w": 22,
+     "w": 23,
      "l": 5
     },
     {
      "team": "Los Angeles Lakers",
      "abbr": "LAL",
-     "w": 19,
+     "w": 20,
      "l": 6
+    },
+    {
+     "team": "Houston Rockets",
+     "abbr": "HOU",
+     "w": 20,
+     "l": 7
     },
     {
      "team": "Minnesota Timberwolves",
      "abbr": "MIN",
      "w": 20,
-     "l": 7
-    },
-    {
-     "team": "Houston Rockets",
-     "abbr": "HOU",
-     "w": 19,
-     "l": 7
+     "l": 8
     },
     {
      "team": "Memphis Grizzlies",
      "abbr": "MEM",
-     "w": 18,
+     "w": 19,
      "l": 9
     },
     {
      "team": "Dallas Mavericks",
      "abbr": "DAL",
-     "w": 14,
+     "w": 15,
      "l": 10
     },
     {
@@ -982,46 +983,46 @@
      "l": 11
     },
     {
+     "team": "Oklahoma City Thunder",
+     "abbr": "OKC",
+     "w": 14,
+     "l": 12
+    },
+    {
      "team": "Golden State Warriors",
      "abbr": "GS",
      "w": 14,
-     "l": 11
-    },
-    {
-     "team": "Oklahoma City Thunder",
-     "abbr": "OKC",
-     "w": 13,
      "l": 12
     },
     {
      "team": "Phoenix Suns",
      "abbr": "PHX",
-     "w": 11,
+     "w": 12,
      "l": 14
     },
     {
      "team": "New Orleans Pelicans",
      "abbr": "NO",
      "w": 8,
-     "l": 19
+     "l": 20
     },
     {
      "team": "Utah Jazz",
      "abbr": "UTAH",
      "w": 7,
-     "l": 20
+     "l": 21
     },
     {
      "team": "LA Clippers",
      "abbr": "LAC",
      "w": 5,
-     "l": 19
+     "l": 20
     },
     {
      "team": "Sacramento Kings",
      "abbr": "SAC",
      "w": 3,
-     "l": 21
+     "l": 22
     }
    ]
   }
@@ -1241,8 +1242,8 @@
    "player": "Tyrese Haliburton",
    "team": "Indiana Pacers",
    "status": "Day-To-Day",
-   "note": "Haliburton (calf) is available for Wednesday's game against the Warriors.",
-   "date": "2026-12-17T01:37Z"
+   "note": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports.",
+   "date": "2026-12-17T01:43Z"
   },
   {
    "player": "Johnny Furphy",
@@ -1385,18 +1386,18 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player": "Bones Hyland",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "note": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
+   "date": "2026-12-17T01:49Z"
+  },
+  {
    "player": "Terrence Shannon Jr.",
    "team": "Minnesota Timberwolves",
    "status": "Out",
    "note": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
    "date": "2026-12-16T19:21Z"
-  },
-  {
-   "player": "Bones Hyland",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "note": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.",
-   "date": "2026-12-16T19:20Z"
   },
   {
    "player": "Joan Beringer",
@@ -1460,6 +1461,13 @@
    "status": "Out",
    "note": "McBride (groin) won't play Wednesday in New Orleans.",
    "date": "2026-12-15T22:48Z"
+  },
+  {
+   "player": "Alex Caruso",
+   "team": "Oklahoma City Thunder",
+   "status": "Day-To-Day",
+   "note": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
+   "date": "2026-12-17T05:33Z"
   },
   {
    "player": "Isaiah Hartenstein",
@@ -1564,7 +1572,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-17T01:40Z"
+   "date": "2026-12-17T09:01Z"
   },
   {
    "player": "Koa Peat",
@@ -1730,100 +1738,16 @@
  ],
  "changes": [
   {
-   "player": "Payton Pritchard",
-   "team": "Boston Celtics",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Paul George",
-   "team": "Boston Celtics",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Tobi Lawal",
-   "team": "Dallas Mavericks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Isaiah Joe",
-   "team": "Detroit Pistons",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "De'Anthony Melton",
-   "team": "Golden State Warriors",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Cameron Carr",
-   "team": "Los Angeles Lakers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Quinten Post",
-   "team": "Memphis Grizzlies",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Kyle Kuzma",
-   "team": "Milwaukee Bucks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "Minnesota Timberwolves",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
    "player": "Bones Hyland",
    "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Day-To-Day"
+   "from": "Day-To-Day",
+   "to": "Out"
   },
   {
-   "player": "Isaiah Hartenstein",
+   "player": "Alex Caruso",
    "team": "Oklahoma City Thunder",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Labaron Philon Jr.",
-   "team": "Philadelphia 76ers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Dean Wade",
-   "team": "Philadelphia 76ers",
    "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Jamison Battle",
-   "team": "Toronto Raptors",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Collin Murray-Boyles",
-   "team": "Toronto Raptors",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "to": "Day-To-Day"
   }
  ]
 }
