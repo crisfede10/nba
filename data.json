@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:47:09.080238Z",
+ "updated": "2026-12-18T12:20:19.747033Z",
  "finished": [
   {
    "date": "2026-12-18T02:00Z",
@@ -1030,9 +1030,9 @@
   {
    "player": "Aaron Wiggins",
    "team": "Atlanta Hawks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
-   "date": "2026-12-18T03:38Z"
+   "date": "2026-12-18T04:43Z"
   },
   {
    "player": "Mouhamed Gueye",
@@ -1182,25 +1182,25 @@
    "date": "2026-12-01T23:22Z"
   },
   {
-   "player": "Rui Hachimura",
-   "team": "Denver Nuggets",
-   "status": "Out",
-   "note": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-   "date": "2026-12-17T19:18Z"
-  },
-  {
    "player": "Derrick Jones Jr.",
    "team": "Denver Nuggets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-   "date": "2026-12-17T19:16Z"
+   "date": "2026-12-18T04:44Z"
+  },
+  {
+   "player": "Rui Hachimura",
+   "team": "Denver Nuggets",
+   "status": "Day-To-Day",
+   "note": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
+   "date": "2026-12-18T04:44Z"
   },
   {
    "player": "Kris Dunn",
    "team": "Denver Nuggets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post.",
-   "date": "2026-12-17T19:13Z"
+   "date": "2026-12-18T04:44Z"
   },
   {
    "player": "Spencer Jones",
@@ -1627,7 +1627,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back) won't play in Friday's game against the Bucks.",
-   "date": "2026-12-18T04:44Z"
+   "date": "2026-12-18T12:01Z"
   },
   {
    "player": "Koa Peat",
@@ -1802,104 +1802,26 @@
   {
    "player": "Aaron Wiggins",
    "team": "Atlanta Hawks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Baylor Scheierman",
-   "team": "Boston Celtics",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Coby White",
-   "team": "Charlotte Hornets",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Jett Howard",
-   "team": "Dallas Mavericks",
    "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Kyrie Irving",
-   "team": "Dallas Mavericks",
+   "player": "Derrick Jones Jr.",
+   "team": "Denver Nuggets",
    "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Tyrese Haliburton",
-   "team": "Indiana Pacers",
+   "player": "Rui Hachimura",
+   "team": "Denver Nuggets",
    "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Zeke Nnaji",
-   "team": "LA Clippers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Aaron Gordon",
-   "team": "LA Clippers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Luka Doncic",
-   "team": "Los Angeles Lakers",
-   "from": "nuovo",
+   "player": "Kris Dunn",
+   "team": "Denver Nuggets",
+   "from": "Out",
    "to": "Day-To-Day"
-  },
-  {
-   "player": "Bronny James",
-   "team": "Los Angeles Lakers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Tyler Herro",
-   "team": "Milwaukee Bucks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "team": "Milwaukee Bucks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Jonathan Kuminga",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Alex Caruso",
-   "team": "Oklahoma City Thunder",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Koa Peat",
-   "team": "Phoenix Suns",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Collin Gillespie",
-   "team": "Phoenix Suns",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Keegan Murray",
-   "team": "Sacramento Kings",
-   "from": "nuovo",
-   "to": "Out"
   }
  ]
 }
