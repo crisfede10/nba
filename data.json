@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-17T21:55:06.129467Z",
+ "updated": "2026-12-18T04:47:09.080238Z",
  "finished": [
+  {
+   "date": "2026-12-18T02:00Z",
+   "state": "post",
+   "home": "DEN",
+   "away": "ATL",
+   "homeName": "Denver Nuggets",
+   "awayName": "Atlanta Hawks",
+   "hs": 115,
+   "as": 122
+  },
+  {
+   "date": "2026-12-18T00:00Z",
+   "state": "post",
+   "home": "PHI",
+   "away": "DAL",
+   "homeName": "Philadelphia 76ers",
+   "awayName": "Dallas Mavericks",
+   "hs": 111,
+   "as": 108
+  },
+  {
+   "date": "2026-12-18T00:00Z",
+   "state": "post",
+   "home": "IND",
+   "away": "POR",
+   "homeName": "Indiana Pacers",
+   "awayName": "Portland Trail Blazers",
+   "hs": 100,
+   "as": 108
+  },
   {
    "date": "2026-12-17T02:47Z",
    "state": "post",
@@ -170,82 +200,9 @@
    "awayName": "Minnesota Timberwolves",
    "hs": 115,
    "as": 119
-  },
-  {
-   "date": "2026-12-15T02:00Z",
-   "state": "post",
-   "home": "PHX",
-   "away": "ATL",
-   "homeName": "Phoenix Suns",
-   "awayName": "Atlanta Hawks",
-   "hs": 124,
-   "as": 106
-  },
-  {
-   "date": "2026-12-15T01:30Z",
-   "state": "post",
-   "home": "HOU",
-   "away": "NY",
-   "homeName": "Houston Rockets",
-   "awayName": "New York Knicks",
-   "hs": 107,
-   "as": 113
-  },
-  {
-   "date": "2026-12-15T01:00Z",
-   "state": "post",
-   "home": "MEM",
-   "away": "GS",
-   "homeName": "Memphis Grizzlies",
-   "awayName": "Golden State Warriors",
-   "hs": 135,
-   "as": 129
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-18T00:00Z",
-   "state": "pre",
-   "home": "IND",
-   "away": "POR",
-   "homeName": "Indiana Pacers",
-   "awayName": "Portland Trail Blazers",
-   "hs": 0,
-   "as": 0,
-   "pHome": 49.3,
-   "why": [
-    "Back-to-back: IND",
-    "Tyrese Haliburton (Out, IND)"
-   ]
-  },
-  {
-   "date": "2026-12-18T00:00Z",
-   "state": "pre",
-   "home": "PHI",
-   "away": "DAL",
-   "homeName": "Philadelphia 76ers",
-   "awayName": "Dallas Mavericks",
-   "hs": 0,
-   "as": 0,
-   "pHome": 56.9,
-   "why": [
-    "Back-to-back: DAL"
-   ]
-  },
-  {
-   "date": "2026-12-18T02:00Z",
-   "state": "pre",
-   "home": "DEN",
-   "away": "ATL",
-   "homeName": "Denver Nuggets",
-   "awayName": "Atlanta Hawks",
-   "hs": 0,
-   "as": 0,
-   "pHome": 65.0,
-   "why": [
-    "Jalen Johnson (Out, ATL)"
-   ]
-  },
   {
    "date": "2026-12-19T00:00Z",
    "state": "pre",
@@ -294,10 +251,9 @@
    "awayName": "Utah Jazz",
    "hs": 0,
    "as": 0,
-   "pHome": 90.6,
+   "pHome": 89.7,
    "why": [
-    "Paul George (Day-To-Day, BOS)",
-    "Darryn Peterson (Out, UTAH)"
+    "Baylor Scheierman (Day-To-Day, BOS)"
    ]
   },
   {
@@ -359,9 +315,10 @@
    "awayName": "Phoenix Suns",
    "hs": 0,
    "as": 0,
-   "pHome": 24.1,
+   "pHome": 21.2,
    "why": [
-    "Jaime Jaquez Jr. (Day-To-Day, MIL)"
+    "Tyler Herro (Day-To-Day, MIL)",
+    "Jaime Jaquez Jr. (Out, MIL)"
    ]
   },
   {
@@ -373,9 +330,11 @@
    "awayName": "Los Angeles Lakers",
    "hs": 0,
    "as": 0,
-   "pHome": 51.6,
+   "pHome": 53.4,
    "why": [
-    "Bones Hyland (Day-To-Day, MIN)"
+    "Jonathan Kuminga (Day-To-Day, MIN)",
+    "Bones Hyland (Day-To-Day, MIN)",
+    "Luka Doncic (Day-To-Day, LAL)"
    ]
   },
   {
@@ -411,7 +370,7 @@
    "awayName": "Portland Trail Blazers",
    "hs": 0,
    "as": 0,
-   "pHome": 44.7,
+   "pHome": 43.7,
    "why": [
     "Back-to-back: CHA"
    ]
@@ -425,7 +384,7 @@
    "awayName": "Orlando Magic",
    "hs": 0,
    "as": 0,
-   "pHome": 60.1,
+   "pHome": 63.5,
    "why": [
     "Jalen Johnson (Out, ATL)",
     "Back-to-back: ORL",
@@ -441,7 +400,7 @@
    "awayName": "Chicago Bulls",
    "hs": 0,
    "as": 0,
-   "pHome": 79.3,
+   "pHome": 76.7,
    "why": [
     "Back-to-back: CHI"
    ]
@@ -455,9 +414,10 @@
    "awayName": "Los Angeles Lakers",
    "hs": 0,
    "as": 0,
-   "pHome": 49.1,
+   "pHome": 49.0,
    "why": [
-    "Back-to-back: LAL"
+    "Back-to-back: LAL",
+    "Luka Doncic (Day-To-Day, LAL)"
    ]
   },
   {
@@ -470,6 +430,44 @@
    "hs": 0,
    "as": 0,
    "pHome": 66.8,
+   "why": []
+  },
+  {
+   "date": "2026-12-20T20:30Z",
+   "state": "pre",
+   "home": "TOR",
+   "away": "HOU",
+   "homeName": "Toronto Raptors",
+   "awayName": "Houston Rockets",
+   "hs": 0,
+   "as": 0,
+   "pHome": 19.1,
+   "why": [
+    "Scottie Barnes (Out, TOR)"
+   ]
+  },
+  {
+   "date": "2026-12-20T21:00Z",
+   "state": "pre",
+   "home": "MEM",
+   "away": "PHX",
+   "homeName": "Memphis Grizzlies",
+   "awayName": "Phoenix Suns",
+   "hs": 0,
+   "as": 0,
+   "pHome": 78.5,
+   "why": []
+  },
+  {
+   "date": "2026-12-20T23:00Z",
+   "state": "pre",
+   "home": "CLE",
+   "away": "UTAH",
+   "homeName": "Cleveland Cavaliers",
+   "awayName": "Utah Jazz",
+   "hs": 0,
+   "as": 0,
+   "pHome": 65.0,
    "why": []
   }
  ],
@@ -500,8 +498,8 @@
   },
   {
    "team": "IND",
-   "allowed": 107.5,
-   "games": 4,
+   "allowed": 107.6,
+   "games": 5,
    "rank": 5
   },
   {
@@ -523,27 +521,27 @@
    "rank": 8
   },
   {
-   "team": "BKN",
-   "allowed": 110.4,
+   "team": "CHI",
+   "allowed": 109.4,
    "games": 5,
    "rank": 9
   },
   {
-   "team": "CHI",
-   "allowed": 110.5,
-   "games": 6,
+   "team": "BKN",
+   "allowed": 110.4,
+   "games": 5,
    "rank": 10
   },
   {
    "team": "DAL",
-   "allowed": 111.5,
-   "games": 4,
+   "allowed": 111.4,
+   "games": 5,
    "rank": 11
   },
   {
-   "team": "ATL",
-   "allowed": 111.8,
-   "games": 4,
+   "team": "MIA",
+   "allowed": 111.6,
+   "games": 5,
    "rank": 12
   },
   {
@@ -553,87 +551,87 @@
    "rank": 13
   },
   {
-   "team": "HOU",
+   "team": "ATL",
    "allowed": 112.4,
    "games": 5,
    "rank": 14
   },
   {
-   "team": "TOR",
+   "team": "HOU",
    "allowed": 112.4,
    "games": 5,
    "rank": 15
   },
   {
-   "team": "LAC",
-   "allowed": 113.0,
-   "games": 4,
+   "team": "TOR",
+   "allowed": 112.4,
+   "games": 5,
    "rank": 16
   },
   {
-   "team": "MIA",
-   "allowed": 113.2,
-   "games": 6,
+   "team": "LAC",
+   "allowed": 113.0,
+   "games": 4,
    "rank": 17
+  },
+  {
+   "team": "WSH",
+   "allowed": 113.2,
+   "games": 5,
+   "rank": 18
   },
   {
    "team": "LAL",
    "allowed": 113.5,
    "games": 4,
-   "rank": 18
+   "rank": 19
   },
   {
    "team": "MIN",
    "allowed": 113.6,
    "games": 5,
-   "rank": 19
+   "rank": 20
   },
   {
    "team": "SAC",
    "allowed": 114.0,
    "games": 4,
-   "rank": 20
+   "rank": 21
   },
   {
-   "team": "WSH",
+   "team": "POR",
+   "allowed": 114.4,
+   "games": 5,
+   "rank": 22
+  },
+  {
+   "team": "PHI",
    "allowed": 115.2,
-   "games": 6,
-   "rank": 21
+   "games": 5,
+   "rank": 23
   },
   {
    "team": "NO",
    "allowed": 115.2,
    "games": 5,
-   "rank": 22
-  },
-  {
-   "team": "POR",
-   "allowed": 116.2,
-   "games": 5,
-   "rank": 23
-  },
-  {
-   "team": "PHI",
-   "allowed": 117.0,
-   "games": 4,
    "rank": 24
-  },
-  {
-   "team": "CLE",
-   "allowed": 117.7,
-   "games": 6,
-   "rank": 25
   },
   {
    "team": "PHX",
    "allowed": 117.8,
    "games": 5,
-   "rank": 26
+   "rank": 25
   },
   {
    "team": "DEN",
-   "allowed": 119.5,
-   "games": 4,
+   "allowed": 120.0,
+   "games": 5,
+   "rank": 26
+  },
+  {
+   "team": "CLE",
+   "allowed": 120.4,
+   "games": 5,
    "rank": 27
   },
   {
@@ -644,8 +642,8 @@
   },
   {
    "team": "UTAH",
-   "allowed": 122.2,
-   "games": 6,
+   "allowed": 123.0,
+   "games": 5,
    "rank": 29
   },
   {
@@ -668,7 +666,7 @@
    "next": {
     "team": "TOR",
     "date": "2026-12-19T00:00Z",
-    "rank": 15,
+    "rank": 16,
     "allowed": 112.4,
     "home": false
    }
@@ -705,8 +703,8 @@
    "next": {
     "team": "CHI",
     "date": "2026-12-19T01:00Z",
-    "rank": 10,
-    "allowed": 110.5,
+    "rank": 9,
+    "allowed": 109.4,
     "home": true
    }
   },
@@ -739,7 +737,7 @@
    "next": {
     "team": "MIN",
     "date": "2026-12-19T01:00Z",
-    "rank": 19,
+    "rank": 20,
     "allowed": 113.6,
     "home": false
    }
@@ -775,11 +773,11 @@
     35
    ],
    "next": {
-    "team": "PHI",
-    "date": "2026-12-18T00:00Z",
-    "rank": 24,
-    "allowed": 117.0,
-    "home": false
+    "team": "CHI",
+    "date": "2026-12-20T01:00Z",
+    "rank": 9,
+    "allowed": 109.4,
+    "home": true
    }
   },
   {
@@ -797,7 +795,7 @@
     "team": "UTAH",
     "date": "2026-12-19T00:30Z",
     "rank": 29,
-    "allowed": 122.2,
+    "allowed": 123.0,
     "home": true
    }
   },
@@ -813,7 +811,7 @@
    "next": {
     "team": "MIN",
     "date": "2026-12-19T01:00Z",
-    "rank": 19,
+    "rank": 20,
     "allowed": 113.6,
     "home": false
    }
@@ -830,7 +828,7 @@
    "next": {
     "team": "NO",
     "date": "2026-12-19T01:00Z",
-    "rank": 22,
+    "rank": 24,
     "allowed": 115.2,
     "home": false
    }
@@ -849,7 +847,7 @@
     {
      "team": "Philadelphia 76ers",
      "abbr": "PHI",
-     "w": 18,
+     "w": 19,
      "l": 9
     },
     {
@@ -861,7 +859,7 @@
     {
      "team": "Atlanta Hawks",
      "abbr": "ATL",
-     "w": 15,
+     "w": 16,
      "l": 10
     },
     {
@@ -889,14 +887,14 @@
      "l": 15
     },
     {
-     "team": "Indiana Pacers",
-     "abbr": "IND",
-     "w": 11,
-     "l": 15
-    },
-    {
      "team": "Cleveland Cavaliers",
      "abbr": "CLE",
+     "w": 11,
+     "l": 16
+    },
+    {
+     "team": "Indiana Pacers",
+     "abbr": "IND",
      "w": 11,
      "l": 16
     },
@@ -966,21 +964,21 @@
      "l": 9
     },
     {
+     "team": "Portland Trail Blazers",
+     "abbr": "POR",
+     "w": 16,
+     "l": 11
+    },
+    {
      "team": "Dallas Mavericks",
      "abbr": "DAL",
      "w": 15,
-     "l": 10
+     "l": 11
     },
     {
      "team": "Denver Nuggets",
      "abbr": "DEN",
      "w": 14,
-     "l": 10
-    },
-    {
-     "team": "Portland Trail Blazers",
-     "abbr": "POR",
-     "w": 15,
      "l": 11
     },
     {
@@ -1030,6 +1028,13 @@
  ],
  "injuries": [
   {
+   "player": "Aaron Wiggins",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "note": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes.",
+   "date": "2026-12-18T03:38Z"
+  },
+  {
    "player": "Mouhamed Gueye",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -1065,25 +1070,18 @@
    "date": "2026-09-21T19:50Z"
   },
   {
-   "player": "Derrick White",
+   "player": "Baylor Scheierman",
    "team": "Boston Celtics",
    "status": "Day-To-Day",
-   "note": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.",
-   "date": "2026-12-17T14:47Z"
-  },
-  {
-   "player": "Paul George",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "note": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports.",
-   "date": "2026-12-17T14:47Z"
+   "note": "Scheierman (rest) is listed as questionable for Friday's game against the Jazz.",
+   "date": "2026-12-17T22:17Z"
   },
   {
    "player": "Payton Pritchard",
    "team": "Boston Celtics",
    "status": "Out",
-   "note": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports.",
-   "date": "2026-12-17T00:12Z"
+   "note": "Pritchard (personal) is listed as questionable ahead of Friday's game against Utah.",
+   "date": "2026-12-17T22:14Z"
   },
   {
    "player": "Moritz Wagner",
@@ -1098,6 +1096,13 @@
    "status": "Out",
    "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
    "date": "2026-11-23T15:22Z"
+  },
+  {
+   "player": "Coby White",
+   "team": "Charlotte Hornets",
+   "status": "Out",
+   "note": "White (left calf) is out for Friday's game against the Thunder.",
+   "date": "2026-12-17T22:18Z"
   },
   {
    "player": "Kon Knueppel",
@@ -1128,32 +1133,32 @@
    "date": "2026-12-14T22:05Z"
   },
   {
-   "player": "Sergio de Larrea",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "De Larrea (knee) is doubtful for Thursday's game against the 76ers.",
-   "date": "2026-12-17T19:03Z"
-  },
-  {
    "player": "Tobi Lawal",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "note": "Lawal (left ankle sprain) is listed as questionable for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-   "date": "2026-12-17T18:23Z"
+   "note": "Lawal (ankle) has been ruled out for Thursday's game against the 76ers.",
+   "date": "2026-12-18T04:17Z"
   },
   {
    "player": "Jett Howard",
    "team": "Dallas Mavericks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Howard (right knee sprain) is out for Thursday's game against the 76ers, per Kyle Neubeck of AllPHLY.com.",
-   "date": "2026-12-17T18:22Z"
+   "date": "2026-12-18T04:17Z"
   },
   {
    "player": "Kyrie Irving",
    "team": "Dallas Mavericks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Irving (knee) has been ruled out for Thursday's game against Philadelphia due to left knee injury management.",
-   "date": "2026-12-17T18:14Z"
+   "date": "2026-12-18T04:16Z"
+  },
+  {
+   "player": "Sergio de Larrea",
+   "team": "Dallas Mavericks",
+   "status": "Out",
+   "note": "De Larrea (knee) has been ruled out for Thursday's game against the 76ers.",
+   "date": "2026-12-17T22:33Z"
   },
   {
    "player": "P.J. Washington",
@@ -1205,25 +1210,25 @@
    "date": "2026-12-17T00:06Z"
   },
   {
-   "player": "Isaiah Joe",
-   "team": "Detroit Pistons",
-   "status": "Day-To-Day",
-   "note": "Joe (illness) has been ruled out for Wednesday's game against the Suns.",
-   "date": "2026-12-17T14:49Z"
-  },
-  {
    "player": "Paul Reed",
    "team": "Detroit Pistons",
    "status": "Out",
-   "note": "Reed (ankle) won't play in Wednesday's game against the Suns.",
-   "date": "2026-12-15T22:16Z"
+   "note": "Reed (right ankle sprain) is doubtful for Friday's matchup against the Cavaliers, per Hunter Patterson of The Athletic.",
+   "date": "2026-12-17T22:13Z"
+  },
+  {
+   "player": "Isaiah Joe",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "note": "Joe (illness) is listed as questionable for Friday's game against the Cavaliers.",
+   "date": "2026-12-17T22:10Z"
   },
   {
    "player": "Javonte Green",
    "team": "Detroit Pistons",
    "status": "Out",
-   "note": "Green (adductor) is out for Wednesday's game versus the Suns.",
-   "date": "2026-12-15T22:15Z"
+   "note": "Green (adductor) is listed as doubtful for Friday's game against Cleveland.",
+   "date": "2026-12-17T22:07Z"
   },
   {
    "player": "Cade Cunningham",
@@ -1243,8 +1248,15 @@
    "player": "Draymond Green",
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
-   "note": "Green (shoulder) is available for Wednesday's game in Indiana.",
-   "date": "2026-12-17T21:44Z"
+   "note": "Green (left abdominal injury management) is questionable for Friday's game in Toronto, Luca Evans of the San Francisco Chronicle reports.",
+   "date": "2026-12-17T21:51Z"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "note": "Melton (left knee soreness) is questionable for Friday's game against Toronto, Luca Evans of the San Francisco Chronicle reports.",
+   "date": "2026-12-17T21:48Z"
   },
   {
    "player": "Stephen Curry",
@@ -1252,13 +1264,6 @@
    "status": "Day-To-Day",
    "note": "Curry (right elbow soreness) is questionable for Friday's game against the Raptors.",
    "date": "2026-12-17T21:35Z"
-  },
-  {
-   "player": "De'Anthony Melton",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "note": "Melton (knee) has been ruled out for Wednesday's game at Indiana.",
-   "date": "2026-12-17T14:50Z"
   },
   {
    "player": "Moses Moody",
@@ -1285,8 +1290,15 @@
    "player": "Steven Adams",
    "team": "Houston Rockets",
    "status": "Day-To-Day",
-   "note": "Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.",
-   "date": "2026-12-17T15:21Z"
+   "note": "Adams (back) is questionable for Friday's game against Memphis.",
+   "date": "2026-12-17T23:17Z"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "team": "Indiana Pacers",
+   "status": "Day-To-Day",
+   "note": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
+   "date": "2026-12-18T04:42Z"
   },
   {
    "player": "Johnny Furphy",
@@ -1294,20 +1306,6 @@
    "status": "Out",
    "note": "Furphy (reconditioning) has been ruled out for Thursday's game against Portland.",
    "date": "2026-12-17T18:23Z"
-  },
-  {
-   "player": "Tyrese Haliburton",
-   "team": "Indiana Pacers",
-   "status": "Out",
-   "note": "Haliburton (left leg soreness) has been ruled out for Thursday's game against Portland, per Dustin Dopirak of The Indianapolis Star.",
-   "date": "2026-12-17T18:20Z"
-  },
-  {
-   "player": "T.J. McConnell",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "note": "McConnell (left hamstring injury management) is questionable for Thursday's game against the Trail Blazers.",
-   "date": "2026-12-17T18:13Z"
   },
   {
    "player": "Quenton Jackson",
@@ -1326,23 +1324,16 @@
   {
    "player": "Zeke Nnaji",
    "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "The Nuggets are trading Nnaji to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
-   "date": "2026-12-17T15:18Z"
+   "status": "Out",
+   "note": "Nnaji is out for Friday's game against the Heat, per Tomer Azarly of ClutchPoints.com.",
+   "date": "2026-12-17T22:16Z"
   },
   {
    "player": "Aaron Gordon",
    "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "The Nuggets are trading Gordon to the Los Angeles Clippers for Rui Hachimura, Derrick Jones and Kris Dunn, Shams Charania of ESPN reports.",
-   "date": "2026-12-17T15:18Z"
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LA Clippers",
    "status": "Out",
-   "note": "The Clippers recalled Niederhauser (toe) from the G League's San Diego Clippers on Tuesday.",
-   "date": "2026-12-16T15:57Z"
+   "note": "Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
+   "date": "2026-12-17T22:15Z"
   },
   {
    "player": "Bradley Beal",
@@ -1359,25 +1350,25 @@
    "date": "2026-08-26T20:04Z"
   },
   {
-   "player": "Bronny James",
+   "player": "Luka Doncic",
    "team": "Los Angeles Lakers",
    "status": "Day-To-Day",
-   "note": "James (illness) is out for Wednesday's game in Minnesota.",
-   "date": "2026-12-17T15:00Z"
+   "note": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
+   "date": "2026-12-17T23:10Z"
   },
   {
-   "player": "Cameron Carr",
+   "player": "Bronny James",
    "team": "Los Angeles Lakers",
-   "status": "Day-To-Day",
-   "note": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-   "date": "2026-12-17T15:00Z"
+   "status": "Out",
+   "note": "James (illness) is listed as out for Friday's game in Minnesota.",
+   "date": "2026-12-17T23:06Z"
   },
   {
    "player": "Quinten Post",
    "team": "Memphis Grizzlies",
    "status": "Day-To-Day",
-   "note": "Post (ankle) has been ruled out for Wednesday's game against the Heat.",
-   "date": "2026-12-17T14:54Z"
+   "note": "Post (ankle) is doubtful for Friday's game against Houston.",
+   "date": "2026-12-17T23:19Z"
   },
   {
    "player": "Karim Lopez",
@@ -1422,25 +1413,32 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player": "Nate Ament",
+   "player": "Tyler Herro",
    "team": "Milwaukee Bucks",
    "status": "Day-To-Day",
-   "note": "Ament (back) is listed as out for Wednesday's game against the Rockets.",
-   "date": "2026-12-17T15:00Z"
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "note": "Jaquez (left ankle inflammation) is out for Wednesday's game against the Rockets.",
-   "date": "2026-12-17T14:59Z"
+   "note": "Herro (foot) is listed as questionable for Friday's game against the Suns.",
+   "date": "2026-12-18T00:05Z"
   },
   {
    "player": "Kyle Kuzma",
    "team": "Milwaukee Bucks",
    "status": "Out",
-   "note": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets.",
-   "date": "2026-12-17T00:28Z"
+   "note": "Kuzma (groin) is listed as probable for Friday's game against the Suns.",
+   "date": "2026-12-17T22:58Z"
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "Milwaukee Bucks",
+   "status": "Out",
+   "note": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix.",
+   "date": "2026-12-17T22:54Z"
+  },
+  {
+   "player": "Nate Ament",
+   "team": "Milwaukee Bucks",
+   "status": "Day-To-Day",
+   "note": "Ament (back) is listed as doubtful for Friday's game against the Suns.",
+   "date": "2026-12-17T22:53Z"
   },
   {
    "player": "Myles Turner",
@@ -1450,18 +1448,25 @@
    "date": "2026-11-30T19:18Z"
   },
   {
-   "player": "Bones Hyland",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "note": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports.",
-   "date": "2026-12-17T15:00Z"
-  },
-  {
    "player": "Terrence Shannon Jr.",
    "team": "Minnesota Timberwolves",
    "status": "Out",
-   "note": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers.",
-   "date": "2026-12-16T19:21Z"
+   "note": "Shannon (wrist) is listed as questionable for Friday's game against the Lakers.",
+   "date": "2026-12-17T23:14Z"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Kuminga (foot) is listed as questionable for Friday's game against the Lakers.",
+   "date": "2026-12-17T23:11Z"
+  },
+  {
+   "player": "Bones Hyland",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Hyland (ankle) is listed as questionable for Friday's game against the Lakers.",
+   "date": "2026-12-17T23:10Z"
   },
   {
    "player": "Joan Beringer",
@@ -1534,18 +1539,11 @@
    "date": "2026-12-15T22:48Z"
   },
   {
-   "player": "Isaiah Hartenstein",
-   "team": "Oklahoma City Thunder",
-   "status": "Day-To-Day",
-   "note": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento.",
-   "date": "2026-12-17T14:56Z"
-  },
-  {
    "player": "Alex Caruso",
    "team": "Oklahoma City Thunder",
-   "status": "Day-To-Day",
-   "note": "Caruso did not return to Wednesday's 113-102 win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports.",
-   "date": "2026-12-17T05:33Z"
+   "status": "Out",
+   "note": "Caruso (ankle) won't play in Friday's game against the Hornets.",
+   "date": "2026-12-17T22:25Z"
   },
   {
    "player": "Jalen Williams",
@@ -1611,32 +1609,11 @@
    "date": "2026-12-11T04:48Z"
   },
   {
-   "player": "Labaron Philon Jr.",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "Philon (illness) has been upgraded to probable for Thursday's game against the Mavericks.",
-   "date": "2026-12-17T17:56Z"
-  },
-  {
    "player": "Jabari Walker",
    "team": "Philadelphia 76ers",
    "status": "Day-To-Day",
-   "note": "Walker (illness) has been downgraded to questionable for Thursday's game against Dallas.",
-   "date": "2026-12-17T17:50Z"
-  },
-  {
-   "player": "Jaylen Brown",
-   "team": "Philadelphia 76ers",
-   "status": "Out",
-   "note": "Brown (hamstring) is listed as questionable for Thursday's game against the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-   "date": "2026-12-16T22:16Z"
-  },
-  {
-   "player": "Dean Wade",
-   "team": "Philadelphia 76ers",
-   "status": "Out",
-   "note": "Wade (hamstring) is questionable for Thursday's game versus the Mavericks, Adam Aaronson of PhillyVoice.com reports.",
-   "date": "2026-12-16T22:14Z"
+   "note": "Walker (illness) is out Thursday against Dallas.",
+   "date": "2026-12-18T04:18Z"
   },
   {
    "player": "Ariel Hukporti",
@@ -1649,22 +1626,22 @@
    "player": "Luke Kennard",
    "team": "Phoenix Suns",
    "status": "Out",
-   "note": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports.",
-   "date": "2026-12-17T21:44Z"
+   "note": "Kennard (back) won't play in Friday's game against the Bucks.",
+   "date": "2026-12-18T04:44Z"
   },
   {
    "player": "Koa Peat",
    "team": "Phoenix Suns",
-   "status": "Day-To-Day",
-   "note": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-17T14:49Z"
+   "status": "Out",
+   "note": "Peat (ankle) has been ruled out for Friday's game against the Bucks.",
+   "date": "2026-12-17T23:27Z"
   },
   {
    "player": "Collin Gillespie",
    "team": "Phoenix Suns",
-   "status": "Day-To-Day",
-   "note": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-17T14:49Z"
+   "status": "Out",
+   "note": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks.",
+   "date": "2026-12-17T23:18Z"
   },
   {
    "player": "Mark Williams",
@@ -1674,18 +1651,18 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player": "Jrue Holiday",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "note": "Holiday (shoulder) is listed as out for Thursday's game versus the Pacers.",
+   "date": "2026-12-17T22:30Z"
+  },
+  {
    "player": "Yang Hansen",
    "team": "Portland Trail Blazers",
    "status": "Out",
    "note": "Hansen (ankle) won't play in Thursday's game against the Pacers.",
    "date": "2026-12-16T22:03Z"
-  },
-  {
-   "player": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
-   "status": "Out",
-   "note": "Holiday (shoulder) is doubtful to play Thursday in Indiana.",
-   "date": "2026-12-16T21:54Z"
   },
   {
    "player": "Damian Lillard",
@@ -1709,25 +1686,18 @@
    "date": "2026-08-24T20:23Z"
   },
   {
+   "player": "Keegan Murray",
+   "team": "Sacramento Kings",
+   "status": "Out",
+   "note": "Murray (ankle) is listed as out for Friday's game against New Orleans.",
+   "date": "2026-12-17T22:52Z"
+  },
+  {
    "player": "Ben Simmons",
    "team": "Sacramento Kings",
    "status": "Out",
    "note": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports.",
    "date": "2026-10-21T04:22Z"
-  },
-  {
-   "player": "Luke Kornet",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "note": "Kornet (personal) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-   "date": "2026-12-17T14:53Z"
-  },
-  {
-   "player": "Tobias Harris",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "note": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic.",
-   "date": "2026-12-17T14:53Z"
   },
   {
    "player": "Jayden Quaintance",
@@ -1830,69 +1800,105 @@
  ],
  "changes": [
   {
+   "player": "Aaron Wiggins",
+   "team": "Atlanta Hawks",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Baylor Scheierman",
+   "team": "Boston Celtics",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Coby White",
+   "team": "Charlotte Hornets",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
    "player": "Jett Howard",
    "team": "Dallas Mavericks",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
    "player": "Kyrie Irving",
    "team": "Dallas Mavericks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Rui Hachimura",
-   "team": "Denver Nuggets",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Derrick Jones Jr.",
-   "team": "Denver Nuggets",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Kris Dunn",
-   "team": "Denver Nuggets",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Draymond Green",
-   "team": "Golden State Warriors",
-   "from": "nuovo",
+   "from": "Out",
    "to": "Day-To-Day"
   },
   {
    "player": "Tyrese Haliburton",
    "team": "Indiana Pacers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Zeke Nnaji",
+   "team": "LA Clippers",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "T.J. McConnell",
-   "team": "Indiana Pacers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Bryce McGowens",
-   "team": "New Orleans Pelicans",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jabari Walker",
-   "team": "Philadelphia 76ers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Scottie Barnes",
-   "team": "Toronto Raptors",
+   "player": "Aaron Gordon",
+   "team": "LA Clippers",
    "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Luka Doncic",
+   "team": "Los Angeles Lakers",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Bronny James",
+   "team": "Los Angeles Lakers",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Tyler Herro",
+   "team": "Milwaukee Bucks",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "Milwaukee Bucks",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "team": "Minnesota Timberwolves",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Alex Caruso",
+   "team": "Oklahoma City Thunder",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Koa Peat",
+   "team": "Phoenix Suns",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Collin Gillespie",
+   "team": "Phoenix Suns",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Keegan Murray",
+   "team": "Sacramento Kings",
+   "from": "nuovo",
    "to": "Out"
   }
  ]
