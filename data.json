@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-20T04:28:10.525697Z",
+ "updated": "2026-12-20T11:52:01.063773Z",
  "finished": [
+  {
+   "date": "2026-12-20T02:00Z",
+   "state": "post",
+   "home": "DEN",
+   "away": "LAL",
+   "homeName": "Denver Nuggets",
+   "awayName": "Los Angeles Lakers",
+   "hs": 106,
+   "as": 114
+  },
   {
    "date": "2026-12-20T01:00Z",
    "state": "post",
@@ -190,34 +200,9 @@
    "awayName": "Los Angeles Lakers",
    "hs": 118,
    "as": 121
-  },
-  {
-   "date": "2026-12-17T01:30Z",
-   "state": "post",
-   "home": "HOU",
-   "away": "MIL",
-   "homeName": "Houston Rockets",
-   "awayName": "Milwaukee Bucks",
-   "hs": 122,
-   "as": 111
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-20T02:00Z",
-   "state": "in",
-   "home": "DEN",
-   "away": "LAL",
-   "homeName": "Denver Nuggets",
-   "awayName": "Los Angeles Lakers",
-   "hs": 103,
-   "as": 104,
-   "pHome": 52.3,
-   "why": [
-    "Back-to-back: LAL",
-    "Luka Doncic (Out, LAL)"
-   ]
-  },
   {
    "date": "2026-12-20T20:00Z",
    "state": "pre",
@@ -476,11 +461,26 @@
    "awayName": "Indiana Pacers",
    "hs": 0,
    "as": 0,
-   "pHome": 78.6,
+   "pHome": 80.6,
    "why": [
     "Luka Doncic (Out, LAL)",
     "Back-to-back: IND",
     "Tyrese Haliburton (Out, IND)"
+   ]
+  },
+  {
+   "date": "2026-12-22T03:30Z",
+   "state": "pre",
+   "home": "LAC",
+   "away": "DEN",
+   "homeName": "LA Clippers",
+   "awayName": "Denver Nuggets",
+   "hs": 0,
+   "as": 0,
+   "pHome": 22.0,
+   "why": [
+    "Back-to-back: LAC",
+    "Brandon Ingram (Day-To-Day, LAC)"
    ]
   }
  ],
@@ -582,20 +582,20 @@
    "rank": 16
   },
   {
-   "team": "SAC",
-   "allowed": 113.6,
-   "games": 5,
+   "team": "LAL",
+   "allowed": 112.7,
+   "games": 6,
    "rank": 17
   },
   {
-   "team": "LAC",
-   "allowed": 113.8,
+   "team": "SAC",
+   "allowed": 113.6,
    "games": 5,
    "rank": 18
   },
   {
-   "team": "LAL",
-   "allowed": 114.0,
+   "team": "LAC",
+   "allowed": 113.8,
    "games": 5,
    "rank": 19
   },
@@ -636,15 +636,15 @@
    "rank": 25
   },
   {
-   "team": "CLE",
-   "allowed": 120.0,
+   "team": "DEN",
+   "allowed": 119.0,
    "games": 6,
    "rank": 26
   },
   {
-   "team": "DEN",
+   "team": "CLE",
    "allowed": 120.0,
-   "games": 5,
+   "games": 6,
    "rank": 27
   },
   {
@@ -678,11 +678,11 @@
     42
    ],
    "next": {
-    "team": "DEN",
-    "date": "2026-12-20T02:00Z",
-    "rank": 27,
-    "allowed": 120.0,
-    "home": false
+    "team": "IND",
+    "date": "2026-12-22T03:00Z",
+    "rank": 6,
+    "allowed": 107.6,
+    "home": true
    }
   },
   {
@@ -799,23 +799,6 @@
    }
   },
   {
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "avg": 32.5,
-   "games": 2,
-   "last": [
-    34,
-    31
-   ],
-   "next": {
-    "team": "DEN",
-    "date": "2026-12-20T02:00Z",
-    "rank": 27,
-    "allowed": 120.0,
-    "home": false
-   }
-  },
-  {
    "player": "Darius Acuff Jr.",
    "team": "SAC",
    "avg": 32.5,
@@ -833,20 +816,39 @@
    }
   },
   {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "avg": 32.0,
-   "games": 2,
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "avg": 31.7,
+   "games": 3,
    "last": [
     31,
-    33
+    38,
+    26
    ],
    "next": {
-    "team": "LAL",
-    "date": "2026-12-20T02:00Z",
-    "rank": 19,
-    "allowed": 114.0,
+    "team": "UTAH",
+    "date": "2026-12-20T23:00Z",
+    "rank": 29,
+    "allowed": 126.5,
     "home": true
+   }
+  },
+  {
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "avg": 31.0,
+   "games": 3,
+   "last": [
+    32,
+    33,
+    28
+   ],
+   "next": {
+    "team": "MEM",
+    "date": "2026-12-20T21:00Z",
+    "rank": 20,
+    "allowed": 115.6,
+    "home": false
    }
   }
  ],
@@ -958,7 +960,7 @@
     {
      "team": "Los Angeles Lakers",
      "abbr": "LAL",
-     "w": 21,
+     "w": 22,
      "l": 6
     },
     {
@@ -995,7 +997,7 @@
      "team": "Denver Nuggets",
      "abbr": "DEN",
      "w": 14,
-     "l": 11
+     "l": 12
     },
     {
      "team": "Oklahoma City Thunder",
@@ -1671,7 +1673,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
-   "date": "2026-12-20T04:01Z"
+   "date": "2026-12-20T11:02Z"
   },
   {
    "player": "Koa Peat",
@@ -1863,66 +1865,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Noa Essengue",
-   "team": "Chicago Bulls",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Jalen Smith",
-   "team": "Chicago Bulls",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Braden Smith",
-   "team": "Indiana Pacers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LA Clippers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Aaron Gordon",
-   "team": "LA Clippers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Matisse Thybulle",
-   "team": "Los Angeles Lakers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Adou Thiero",
-   "team": "Los Angeles Lakers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Goga Bitadze",
-   "team": "Orlando Magic",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Collin Gillespie",
-   "team": "Phoenix Suns",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Tobias Harris",
-   "team": "San Antonio Spurs",
-   "from": "nuovo",
-   "to": "Out"
-  }
- ]
+ "changes": []
 }
