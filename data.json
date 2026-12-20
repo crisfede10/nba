@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:52:01.063773Z",
+ "updated": "2026-12-20T17:04:06.799449Z",
  "finished": [
   {
    "date": "2026-12-20T02:00Z",
@@ -461,9 +461,9 @@
    "awayName": "Indiana Pacers",
    "hs": 0,
    "as": 0,
-   "pHome": 80.6,
+   "pHome": 83.2,
    "why": [
-    "Luka Doncic (Out, LAL)",
+    "Luka Doncic (Day-To-Day, LAL)",
     "Back-to-back: IND",
     "Tyrese Haliburton (Out, IND)"
    ]
@@ -1111,16 +1111,16 @@
   {
    "player": "Noa Essengue",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-19T23:46Z"
+   "date": "2026-12-20T15:27Z"
   },
   {
    "player": "Jalen Smith",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports.",
-   "date": "2026-12-19T23:44Z"
+   "date": "2026-12-20T15:26Z"
   },
   {
    "player": "Caleb Wilson",
@@ -1135,6 +1135,13 @@
    "status": "Out",
    "note": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-14T22:05Z"
+  },
+  {
+   "player": "Kyrie Irving",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
+   "date": "2026-12-20T15:28Z"
   },
   {
    "player": "Sergio de Larrea",
@@ -1158,13 +1165,6 @@
    "date": "2026-12-18T23:18Z"
   },
   {
-   "player": "Kyrie Irving",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Irving (knee) has been ruled out for Saturday's game against the Bulls.",
-   "date": "2026-12-18T22:56Z"
-  },
-  {
    "player": "P.J. Washington",
    "team": "Dallas Mavericks",
    "status": "Out",
@@ -1181,9 +1181,9 @@
   {
    "player": "Trevon Brazile",
    "team": "Denver Nuggets",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain.",
-   "date": "2026-12-19T00:20Z"
+   "date": "2026-12-20T15:30Z"
   },
   {
    "player": "Javonte Green",
@@ -1354,18 +1354,25 @@
    "date": "2026-08-26T20:04Z"
   },
   {
-   "player": "Matisse Thybulle",
-   "team": "Los Angeles Lakers",
-   "status": "Out",
-   "note": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
-   "date": "2026-12-20T00:41Z"
-  },
-  {
    "player": "Adou Thiero",
    "team": "Los Angeles Lakers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Thiero (face) is out for Saturday's game against the Nuggets.",
-   "date": "2026-12-20T00:37Z"
+   "date": "2026-12-20T15:30Z"
+  },
+  {
+   "player": "Matisse Thybulle",
+   "team": "Los Angeles Lakers",
+   "status": "Day-To-Day",
+   "note": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports.",
+   "date": "2026-12-20T15:29Z"
+  },
+  {
+   "player": "Luka Doncic",
+   "team": "Los Angeles Lakers",
+   "status": "Day-To-Day",
+   "note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
+   "date": "2026-12-20T15:29Z"
   },
   {
    "player": "Bronny James",
@@ -1375,11 +1382,11 @@
    "date": "2026-12-19T20:13Z"
   },
   {
-   "player": "Luka Doncic",
-   "team": "Los Angeles Lakers",
+   "player": "Cameron Boozer",
+   "team": "Memphis Grizzlies",
    "status": "Out",
-   "note": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports.",
-   "date": "2026-12-19T20:10Z"
+   "note": "Boozer (ankle) has been ruled out for Sunday's game against the Suns.",
+   "date": "2026-12-20T16:03Z"
   },
   {
    "player": "Karim Lopez",
@@ -1394,13 +1401,6 @@
    "status": "Out",
    "note": "Post (ankle) has been ruled out for Sunday's game against the Suns.",
    "date": "2026-12-19T23:29Z"
-  },
-  {
-   "player": "Cameron Boozer",
-   "team": "Memphis Grizzlies",
-   "status": "Out",
-   "note": "Boozer (ankle) is listed as doubtful for Sunday's game against the Suns.",
-   "date": "2026-12-19T23:26Z"
   },
   {
    "player": "Lawson Lovering",
@@ -1615,9 +1615,9 @@
   {
    "player": "Goga Bitadze",
    "team": "Orlando Magic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes.",
-   "date": "2026-12-20T02:47Z"
+   "date": "2026-12-20T15:25Z"
   },
   {
    "player": "Noah Penda",
@@ -1673,7 +1673,7 @@
    "team": "Phoenix Suns",
    "status": "Out",
    "note": "Kennard (back) is questionable to play Sunday against the Grizzlies.",
-   "date": "2026-12-20T11:02Z"
+   "date": "2026-12-20T16:02Z"
   },
   {
    "player": "Koa Peat",
@@ -1865,5 +1865,54 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Noa Essengue",
+   "team": "Chicago Bulls",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "Chicago Bulls",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Kyrie Irving",
+   "team": "Dallas Mavericks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Trevon Brazile",
+   "team": "Denver Nuggets",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Adou Thiero",
+   "team": "Los Angeles Lakers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Matisse Thybulle",
+   "team": "Los Angeles Lakers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Luka Doncic",
+   "team": "Los Angeles Lakers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Goga Bitadze",
+   "team": "Orlando Magic",
+   "from": "Out",
+   "to": "Day-To-Day"
+  }
+ ]
 }
