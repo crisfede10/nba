@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-21T04:53:45.880838Z",
+ "updated": "2026-12-21T14:43:47.237310Z",
  "finished": [
+  {
+   "date": "2026-12-21T03:00Z",
+   "state": "post",
+   "home": "LAC",
+   "away": "IND",
+   "homeName": "LA Clippers",
+   "awayName": "Indiana Pacers",
+   "hs": 124,
+   "as": 132
+  },
   {
    "date": "2026-12-21T01:00Z",
    "state": "post",
@@ -190,33 +200,9 @@
    "awayName": "LA Clippers",
    "hs": 117,
    "as": 106
-  },
-  {
-   "date": "2026-12-19T00:30Z",
-   "state": "post",
-   "home": "DET",
-   "away": "CLE",
-   "homeName": "Detroit Pistons",
-   "awayName": "Cleveland Cavaliers",
-   "hs": 118,
-   "as": 109
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-21T03:00Z",
-   "state": "in",
-   "home": "LAC",
-   "away": "IND",
-   "homeName": "LA Clippers",
-   "awayName": "Indiana Pacers",
-   "hs": 98,
-   "as": 105,
-   "pHome": 32.2,
-   "why": [
-    "Tyrese Haliburton (Out, IND)"
-   ]
-  },
   {
    "date": "2026-12-22T00:00Z",
    "state": "pre",
@@ -345,7 +331,7 @@
    "awayName": "Indiana Pacers",
    "hs": 0,
    "as": 0,
-   "pHome": 84.8,
+   "pHome": 85.3,
    "why": [
     "Back-to-back: IND",
     "Tyrese Haliburton (Out, IND)"
@@ -360,7 +346,7 @@
    "awayName": "Denver Nuggets",
    "hs": 0,
    "as": 0,
-   "pHome": 21.5,
+   "pHome": 21.4,
    "why": [
     "Back-to-back: LAC"
    ]
@@ -478,6 +464,20 @@
    "as": 0,
    "pHome": 75.1,
    "why": []
+  },
+  {
+   "date": "2026-12-24T00:30Z",
+   "state": "pre",
+   "home": "NY",
+   "away": "UTAH",
+   "homeName": "New York Knicks",
+   "awayName": "Utah Jazz",
+   "hs": 0,
+   "as": 0,
+   "pHome": 80.2,
+   "why": [
+    "Jalen Brunson (Out, NY)"
+   ]
   }
  ],
  "defense": [
@@ -518,27 +518,27 @@
    "rank": 6
   },
   {
-   "team": "IND",
-   "allowed": 107.6,
-   "games": 5,
-   "rank": 7
-  },
-  {
    "team": "BKN",
    "allowed": 107.9,
    "games": 7,
-   "rank": 8
+   "rank": 7
   },
   {
    "team": "OKC",
    "allowed": 109.4,
    "games": 5,
-   "rank": 9
+   "rank": 8
   },
   {
    "team": "MIA",
    "allowed": 110.1,
    "games": 7,
+   "rank": 9
+  },
+  {
+   "team": "IND",
+   "allowed": 110.3,
+   "games": 6,
    "rank": 10
   },
   {
@@ -614,26 +614,26 @@
    "rank": 22
   },
   {
-   "team": "LAC",
-   "allowed": 116.0,
-   "games": 4,
-   "rank": 23
-  },
-  {
    "team": "PHI",
    "allowed": 117.2,
    "games": 4,
-   "rank": 24
+   "rank": 23
   },
   {
    "team": "GS",
    "allowed": 117.4,
    "games": 7,
-   "rank": 25
+   "rank": 24
   },
   {
    "team": "MIN",
    "allowed": 119.0,
+   "games": 5,
+   "rank": 25
+  },
+  {
+   "team": "LAC",
+   "allowed": 119.2,
    "games": 5,
    "rank": 26
   },
@@ -675,8 +675,8 @@
    "next": {
     "team": "IND",
     "date": "2026-12-22T03:00Z",
-    "rank": 7,
-    "allowed": 107.6,
+    "rank": 10,
+    "allowed": 110.3,
     "home": true
    }
   },
@@ -694,7 +694,7 @@
    "next": {
     "team": "GS",
     "date": "2026-12-23T03:30Z",
-    "rank": 25,
+    "rank": 24,
     "allowed": 117.4,
     "home": false
    }
@@ -713,7 +713,7 @@
    "next": {
     "team": "MIN",
     "date": "2026-12-22T01:00Z",
-    "rank": 26,
+    "rank": 25,
     "allowed": 119.0,
     "home": false
    }
@@ -827,8 +827,8 @@
    "next": {
     "team": "LAC",
     "date": "2026-12-22T03:30Z",
-    "rank": 23,
-    "allowed": 116.0,
+    "rank": 26,
+    "allowed": 119.2,
     "home": false
    }
   },
@@ -845,8 +845,8 @@
    "next": {
     "team": "IND",
     "date": "2026-12-22T03:00Z",
-    "rank": 7,
-    "allowed": 107.6,
+    "rank": 10,
+    "allowed": 110.3,
     "home": true
    }
   }
@@ -910,16 +910,16 @@
      "l": 16
     },
     {
+     "team": "Indiana Pacers",
+     "abbr": "IND",
+     "w": 12,
+     "l": 16
+    },
+    {
      "team": "Cleveland Cavaliers",
      "abbr": "CLE",
      "w": 12,
      "l": 17
-    },
-    {
-     "team": "Indiana Pacers",
-     "abbr": "IND",
-     "w": 11,
-     "l": 16
     },
     {
      "team": "Brooklyn Nets",
@@ -1032,7 +1032,7 @@
      "team": "LA Clippers",
      "abbr": "LAC",
      "w": 5,
-     "l": 21
+     "l": 22
     },
     {
      "team": "Sacramento Kings",
@@ -1808,108 +1808,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Neemias Queta",
-   "team": "Boston Celtics",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Nic Claxton",
-   "team": "Chicago Bulls",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jalen Smith",
-   "team": "Chicago Bulls",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Trevon Brazile",
-   "team": "Denver Nuggets",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "De'Anthony Melton",
-   "team": "Golden State Warriors",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Jabari Smith Jr.",
-   "team": "Houston Rockets",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Braden Smith",
-   "team": "Indiana Pacers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Andrew Wiggins",
-   "team": "Miami Heat",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Tyler Herro",
-   "team": "Milwaukee Bucks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Bones Hyland",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Trendon Watford",
-   "team": "New Orleans Pelicans",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Landry Shamet",
-   "team": "New York Knicks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Jalen Brunson",
-   "team": "New York Knicks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Jaylin Williams",
-   "team": "Oklahoma City Thunder",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Rayan Rupert",
-   "team": "Philadelphia 76ers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Jrue Holiday",
-   "team": "Portland Trail Blazers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
