@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-23T05:32:08.336659Z",
+ "updated": "2026-12-23T13:27:01.415648Z",
  "finished": [
+  {
+   "date": "2026-12-23T03:30Z",
+   "state": "post",
+   "home": "GS",
+   "away": "DAL",
+   "homeName": "Golden State Warriors",
+   "awayName": "Dallas Mavericks",
+   "hs": 118,
+   "as": 128
+  },
   {
    "date": "2026-12-23T01:00Z",
    "state": "post",
@@ -190,33 +200,9 @@
    "awayName": "Utah Jazz",
    "hs": 119,
    "as": 115
-  },
-  {
-   "date": "2026-12-20T21:00Z",
-   "state": "post",
-   "home": "MEM",
-   "away": "PHX",
-   "homeName": "Memphis Grizzlies",
-   "awayName": "Phoenix Suns",
-   "hs": 96,
-   "as": 105
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-23T03:30Z",
-   "state": "in",
-   "home": "GS",
-   "away": "DAL",
-   "homeName": "Golden State Warriors",
-   "awayName": "Dallas Mavericks",
-   "hs": 90,
-   "as": 103,
-   "pHome": 34.8,
-   "why": [
-    "Stephen Curry (Out, GS)"
-   ]
-  },
   {
    "date": "2026-12-24T00:00Z",
    "state": "pre",
@@ -402,7 +388,7 @@
    "awayName": "Dallas Mavericks",
    "hs": 0,
    "as": 0,
-   "pHome": 20.2,
+   "pHome": 19.5,
    "why": [
     "Back-to-back: DAL"
    ]
@@ -416,7 +402,7 @@
    "awayName": "Golden State Warriors",
    "hs": 0,
    "as": 0,
-   "pHome": 28.2,
+   "pHome": 31.0,
    "why": [
     "Keaton Wagler (Out, LAC)",
     "Back-to-back: GS",
@@ -476,6 +462,20 @@
    "why": [
     "Bones Hyland (Day-To-Day, MIN)"
    ]
+  },
+  {
+   "date": "2026-12-26T03:30Z",
+   "state": "pre",
+   "home": "GS",
+   "away": "DEN",
+   "homeName": "Golden State Warriors",
+   "awayName": "Denver Nuggets",
+   "hs": 0,
+   "as": 0,
+   "pHome": 38.1,
+   "why": [
+    "Stephen Curry (Out, GS)"
+   ]
   }
  ],
  "defense": [
@@ -504,27 +504,27 @@
    "rank": 4
   },
   {
-   "team": "DAL",
-   "allowed": 107.0,
-   "games": 5,
-   "rank": 5
-  },
-  {
    "team": "MIA",
    "allowed": 107.9,
    "games": 7,
-   "rank": 6
+   "rank": 5
   },
   {
    "team": "BOS",
    "allowed": 108.3,
    "games": 6,
-   "rank": 7
+   "rank": 6
   },
   {
    "team": "BKN",
    "allowed": 108.4,
    "games": 7,
+   "rank": 7
+  },
+  {
+   "team": "DAL",
+   "allowed": 108.8,
+   "games": 6,
    "rank": 8
   },
   {
@@ -624,15 +624,15 @@
    "rank": 24
   },
   {
-   "team": "GS",
-   "allowed": 117.2,
+   "team": "SAC",
+   "allowed": 118.0,
    "games": 6,
    "rank": 25
   },
   {
-   "team": "SAC",
-   "allowed": 118.0,
-   "games": 6,
+   "team": "GS",
+   "allowed": 118.7,
+   "games": 7,
    "rank": 26
   },
   {
@@ -700,25 +700,6 @@
    }
   },
   {
-   "player": "Cooper Flagg",
-   "team": "DAL",
-   "avg": 35.8,
-   "games": 4,
-   "last": [
-    25,
-    35,
-    35,
-    48
-   ],
-   "next": {
-    "team": "GS",
-    "date": "2026-12-23T03:30Z",
-    "rank": 25,
-    "allowed": 117.2,
-    "home": false
-   }
-  },
-  {
    "player": "Jayson Tatum",
    "team": "BOS",
    "avg": 35.5,
@@ -755,6 +736,26 @@
    }
   },
   {
+   "player": "Cooper Flagg",
+   "team": "DAL",
+   "avg": 34.4,
+   "games": 5,
+   "last": [
+    25,
+    35,
+    35,
+    48,
+    29
+   ],
+   "next": {
+    "team": "SAC",
+    "date": "2026-12-24T03:00Z",
+    "rank": 25,
+    "allowed": 118.0,
+    "home": false
+   }
+  },
+  {
    "player": "Victor Wembanyama",
    "team": "SA",
    "avg": 32.7,
@@ -769,7 +770,7 @@
    "next": {
     "team": "BKN",
     "date": "2026-12-24T00:30Z",
-    "rank": 8,
+    "rank": 7,
     "allowed": 108.4,
     "home": false
    }
@@ -787,7 +788,7 @@
    "next": {
     "team": "MIA",
     "date": "2026-12-24T00:30Z",
-    "rank": 6,
+    "rank": 5,
     "allowed": 107.9,
     "home": false
    }
@@ -979,7 +980,7 @@
     {
      "team": "Dallas Mavericks",
      "abbr": "DAL",
-     "w": 16,
+     "w": 17,
      "l": 11
     },
     {
@@ -995,14 +996,14 @@
      "l": 12
     },
     {
-     "team": "Golden State Warriors",
-     "abbr": "GS",
-     "w": 15,
-     "l": 13
-    },
-    {
      "team": "Oklahoma City Thunder",
      "abbr": "OKC",
+     "w": 15,
+     "l": 14
+    },
+    {
+     "team": "Golden State Warriors",
+     "abbr": "GS",
      "w": 15,
      "l": 14
     },
@@ -1860,84 +1861,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Trevon Brazile",
-   "team": "Denver Nuggets",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Johnny Furphy",
-   "team": "Indiana Pacers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Ivica Zubac",
-   "team": "Indiana Pacers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Isaiah Jackson",
-   "team": "LA Clippers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Keaton Wagler",
-   "team": "LA Clippers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Cedric Coward",
-   "team": "Memphis Grizzlies",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Nate Ament",
-   "team": "Milwaukee Bucks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jaylin Williams",
-   "team": "Oklahoma City Thunder",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Dillon Brooks",
-   "team": "Phoenix Suns",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Leaky Black",
-   "team": "Sacramento Kings",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Domantas Sabonis",
-   "team": "Sacramento Kings",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Daeqwon Plowden",
-   "team": "Sacramento Kings",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
