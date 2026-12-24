@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:59:11.532635Z",
+ "updated": "2026-12-24T18:31:57.662958Z",
  "finished": [
   {
    "date": "2026-12-24T03:30Z",
@@ -369,8 +369,9 @@
    "awayName": "Memphis Grizzlies",
    "hs": 0,
    "as": 0,
-   "pHome": 14.5,
+   "pHome": 13.7,
    "why": [
+    "Darius Garland (Day-To-Day, LAC)",
     "Keaton Wagler (Out, LAC)"
    ]
   },
@@ -1306,6 +1307,13 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player": "Darius Garland",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
+   "date": "2026-12-24T15:59Z"
+  },
+  {
    "player": "Keaton Wagler",
    "team": "LA Clippers",
    "status": "Out",
@@ -1430,13 +1438,6 @@
    "status": "Out",
    "note": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
    "date": "2026-12-20T22:56Z"
-  },
-  {
-   "player": "Donte DiVincenzo",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "note": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports.",
-   "date": "2026-12-20T18:24Z"
   },
   {
    "player": "Joan Beringer",
@@ -1798,32 +1799,8 @@
  ],
  "changes": [
   {
-   "player": "Coby White",
-   "team": "Charlotte Hornets",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Grayson Allen",
-   "team": "Charlotte Hornets",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Naji Marshall",
-   "team": "Dallas Mavericks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Braden Smith",
-   "team": "Indiana Pacers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Luka Doncic",
-   "team": "Los Angeles Lakers",
+   "player": "Darius Garland",
+   "team": "LA Clippers",
    "from": "nuovo",
    "to": "Day-To-Day"
   }
