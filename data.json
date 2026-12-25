@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:03:40.479133Z",
+ "updated": "2026-12-25T18:33:21.739076Z",
  "finished": [
   {
    "date": "2026-12-24T03:30Z",
@@ -205,13 +205,13 @@
  "upcoming": [
   {
    "date": "2026-12-25T17:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "NY",
    "away": "SA",
    "homeName": "New York Knicks",
    "awayName": "San Antonio Spurs",
-   "hs": 0,
-   "as": 0,
+   "hs": 44,
+   "as": 54,
    "pHome": 25.8,
    "why": []
   },
@@ -279,10 +279,10 @@
    "awayName": "Portland Trail Blazers",
    "hs": 0,
    "as": 0,
-   "pHome": 38.0,
+   "pHome": 40.2,
    "why": [
-    "Anthony Davis (Out, WSH)",
-    "Ja Morant (Out, POR)"
+    "Anthony Davis (Day-To-Day, WSH)",
+    "Ja Morant (Day-To-Day, POR)"
    ]
   },
   {
@@ -320,9 +320,9 @@
    "awayName": "New Orleans Pelicans",
    "hs": 0,
    "as": 0,
-   "pHome": 78.4,
+   "pHome": 75.7,
    "why": [
-    "Zion Williamson (Out, NO)"
+    "Zion Williamson (Day-To-Day, NO)"
    ]
   },
   {
@@ -372,10 +372,10 @@
    "awayName": "Memphis Grizzlies",
    "hs": 0,
    "as": 0,
-   "pHome": 13.7,
+   "pHome": 15.2,
    "why": [
-    "Darius Garland (Day-To-Day, LAC)",
-    "Keaton Wagler (Out, LAC)"
+    "Keaton Wagler (Day-To-Day, LAC)",
+    "Darius Garland (Day-To-Day, LAC)"
    ]
   },
   {
@@ -399,10 +399,10 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 80.1,
+   "pHome": 77.5,
    "why": [
     "Back-to-back: WSH",
-    "Anthony Davis (Out, WSH)"
+    "Anthony Davis (Day-To-Day, WSH)"
    ]
   },
   {
@@ -471,10 +471,10 @@
    "awayName": "Portland Trail Blazers",
    "hs": 0,
    "as": 0,
-   "pHome": 52.3,
+   "pHome": 50.8,
    "why": [
     "Back-to-back: DET",
-    "Ja Morant (Out, POR)"
+    "Ja Morant (Day-To-Day, POR)"
    ]
   }
  ],
@@ -1101,6 +1101,13 @@
    "date": "2026-11-23T15:22Z"
   },
   {
+   "player": "Moussa Diabate",
+   "team": "Charlotte Hornets",
+   "status": "Day-To-Day",
+   "note": "Diabate (concussion) is out for Wednesday's game against the Magic.",
+   "date": "2026-12-25T15:45Z"
+  },
+  {
    "player": "Coby White",
    "team": "Charlotte Hornets",
    "status": "Day-To-Day",
@@ -1115,13 +1122,6 @@
    "date": "2026-12-24T01:33Z"
   },
   {
-   "player": "Moussa Diabate",
-   "team": "Charlotte Hornets",
-   "status": "Out",
-   "note": "Diabate (concussion) is out for Wednesday's game against the Magic.",
-   "date": "2026-12-22T22:05Z"
-  },
-  {
    "player": "Kon Knueppel",
    "team": "Charlotte Hornets",
    "status": "Out",
@@ -1129,18 +1129,18 @@
    "date": "2026-12-20T22:08Z"
   },
   {
-   "player": "Patrick Williams",
-   "team": "Chicago Bulls",
-   "status": "Out",
-   "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
-   "date": "2026-12-23T23:20Z"
-  },
-  {
    "player": "Noa Essengue",
    "team": "Chicago Bulls",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Essengue (hip) has been ruled out for Wednesday's game at Miami.",
-   "date": "2026-12-23T23:19Z"
+   "date": "2026-12-25T16:06Z"
+  },
+  {
+   "player": "Patrick Williams",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "note": "Williams (hamstring) has been ruled out for Wednesday's game at Miami.",
+   "date": "2026-12-25T16:05Z"
   },
   {
    "player": "Caleb Wilson",
@@ -1171,25 +1171,25 @@
    "date": "2026-12-14T22:05Z"
   },
   {
+   "player": "Tobi Lawal",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-25T16:03Z"
+  },
+  {
+   "player": "Naji Marshall",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+   "date": "2026-12-25T16:02Z"
+  },
+  {
    "player": "Tarik Biberovic",
    "team": "Dallas Mavericks",
    "status": "Out",
    "note": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
    "date": "2026-12-24T02:50Z"
-  },
-  {
-   "player": "Naji Marshall",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
-   "date": "2026-12-24T02:48Z"
-  },
-  {
-   "player": "Tobi Lawal",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings.",
-   "date": "2026-12-23T23:36Z"
   },
   {
    "player": "Jett Howard",
@@ -1313,9 +1313,9 @@
   {
    "player": "Braden Smith",
    "team": "Indiana Pacers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-   "date": "2026-12-24T01:04Z"
+   "date": "2026-12-25T15:49Z"
   },
   {
    "player": "Tyrese Haliburton",
@@ -1339,25 +1339,25 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player": "Isaiah Jackson",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+   "date": "2026-12-25T16:10Z"
+  },
+  {
+   "player": "Keaton Wagler",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
+   "date": "2026-12-25T16:09Z"
+  },
+  {
    "player": "Darius Garland",
    "team": "LA Clippers",
    "status": "Day-To-Day",
    "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
    "date": "2026-12-24T15:59Z"
-  },
-  {
-   "player": "Keaton Wagler",
-   "team": "LA Clippers",
-   "status": "Out",
-   "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-24T01:47Z"
-  },
-  {
-   "player": "Isaiah Jackson",
-   "team": "LA Clippers",
-   "status": "Out",
-   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-   "date": "2026-12-23T01:07Z"
   },
   {
    "player": "Bradley Beal",
@@ -1502,9 +1502,9 @@
   {
    "player": "Zion Williamson",
    "team": "New Orleans Pelicans",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans.",
-   "date": "2026-12-23T17:51Z"
+   "date": "2026-12-25T15:53Z"
   },
   {
    "player": "Karlo Matkovic",
@@ -1533,13 +1533,6 @@
    "status": "Out",
    "note": "Shamet (calf) won't play Friday against the Spurs.",
    "date": "2026-12-24T21:50Z"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "status": "Out",
-   "note": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs.",
-   "date": "2026-12-24T21:48Z"
   },
   {
    "player": "Mohamed Diawara",
@@ -1593,9 +1586,9 @@
   {
    "player": "Jase Richardson",
    "team": "Orlando Magic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte.",
-   "date": "2026-12-23T17:24Z"
+   "date": "2026-12-25T15:57Z"
   },
   {
    "player": "Franz Wagner",
@@ -1640,6 +1633,13 @@
    "date": "2026-12-11T04:48Z"
   },
   {
+   "player": "Joel Embiid",
+   "team": "Philadelphia 76ers",
+   "status": "Out",
+   "note": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report.",
+   "date": "2026-12-25T16:11Z"
+  },
+  {
    "player": "Adem Bona",
    "team": "Philadelphia 76ers",
    "status": "Day-To-Day",
@@ -1652,13 +1652,6 @@
    "status": "Day-To-Day",
    "note": "James (back) is probable for Friday's game against the Lakers.",
    "date": "2026-12-25T01:07Z"
-  },
-  {
-   "player": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "status": "Out",
-   "note": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
-   "date": "2026-12-20T22:08Z"
   },
   {
    "player": "Ariel Hukporti",
@@ -1698,9 +1691,9 @@
   {
    "player": "Ja Morant",
    "team": "Portland Trail Blazers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Morant (nose) is out for Wednesday's game against the Celtics.",
-   "date": "2026-12-23T18:19Z"
+   "date": "2026-12-25T15:43Z"
   },
   {
    "player": "Damian Lillard",
@@ -1775,9 +1768,9 @@
   {
    "player": "Jamison Battle",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports.",
-   "date": "2026-12-23T23:40Z"
+   "date": "2026-12-25T15:56Z"
   },
   {
    "player": "Jakob Poeltl",
@@ -1824,9 +1817,9 @@
   {
    "player": "Anthony Davis",
    "team": "Washington Wizards",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Davis (back) has been ruled out for Wednesday's game against Cleveland.",
-   "date": "2026-12-23T23:01Z"
+   "date": "2026-12-25T15:44Z"
   },
   {
    "player": "Tristan Vukcevic",
@@ -1852,15 +1845,81 @@
  ],
  "changes": [
   {
-   "player": "Luka Doncic",
-   "team": "Los Angeles Lakers",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "player": "Moussa Diabate",
+   "team": "Charlotte Hornets",
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
-   "player": "Adem Bona",
-   "team": "Philadelphia 76ers",
-   "from": "nuovo",
+   "player": "Noa Essengue",
+   "team": "Chicago Bulls",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Patrick Williams",
+   "team": "Chicago Bulls",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Tobi Lawal",
+   "team": "Dallas Mavericks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Naji Marshall",
+   "team": "Dallas Mavericks",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Braden Smith",
+   "team": "Indiana Pacers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Isaiah Jackson",
+   "team": "LA Clippers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Keaton Wagler",
+   "team": "LA Clippers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Zion Williamson",
+   "team": "New Orleans Pelicans",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jase Richardson",
+   "team": "Orlando Magic",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Ja Morant",
+   "team": "Portland Trail Blazers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jamison Battle",
+   "team": "Toronto Raptors",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Anthony Davis",
+   "team": "Washington Wizards",
+   "from": "Out",
    "to": "Day-To-Day"
   }
  ]
