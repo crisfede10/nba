@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:10:46.675349Z",
+ "updated": "2026-12-25T10:03:40.479133Z",
  "finished": [
   {
    "date": "2026-12-24T03:30Z",
@@ -236,9 +236,9 @@
    "awayName": "Philadelphia 76ers",
    "hs": 0,
    "as": 0,
-   "pHome": 77.2,
+   "pHome": 72.7,
    "why": [
-    "Luka Doncic (Day-To-Day, LAL)",
+    "Luka Doncic (Out, LAL)",
     "Joel Embiid (Out, PHI)"
    ]
   },
@@ -1223,8 +1223,8 @@
    "player": "Spencer Jones",
    "team": "Denver Nuggets",
    "status": "Out",
-   "note": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers.",
-   "date": "2026-12-25T00:56Z"
+   "note": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
+   "date": "2026-12-25T01:03Z"
   },
   {
    "player": "Trevon Brazile",
@@ -1376,9 +1376,9 @@
   {
    "player": "Luka Doncic",
    "team": "Los Angeles Lakers",
-   "status": "Day-To-Day",
-   "note": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-   "date": "2026-12-24T05:47Z"
+   "status": "Out",
+   "note": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+   "date": "2026-12-25T01:17Z"
   },
   {
    "player": "Quinten Post",
@@ -1640,11 +1640,18 @@
    "date": "2026-12-11T04:48Z"
   },
   {
+   "player": "Adem Bona",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "note": "Bona (hamstring) is probable for Friday's game against the Lakers.",
+   "date": "2026-12-25T01:23Z"
+  },
+  {
    "player": "LeBron James",
    "team": "Philadelphia 76ers",
    "status": "Day-To-Day",
-   "note": "James (back) won't play in Wednesday's game against the Rockets.",
-   "date": "2026-12-24T18:41Z"
+   "note": "James (back) is probable for Friday's game against the Lakers.",
+   "date": "2026-12-25T01:07Z"
   },
   {
    "player": "Joel Embiid",
@@ -1845,51 +1852,15 @@
  ],
  "changes": [
   {
-   "player": "Spencer Jones",
-   "team": "Denver Nuggets",
-   "from": "nuovo",
+   "player": "Luka Doncic",
+   "team": "Los Angeles Lakers",
+   "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "DeMar DeRozan",
-   "team": "Denver Nuggets",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Draymond Green",
-   "team": "Golden State Warriors",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Donte DiVincenzo",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Bones Hyland",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Jonathan Kuminga",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "LeBron James",
+   "player": "Adem Bona",
    "team": "Philadelphia 76ers",
-   "from": "Out",
+   "from": "nuovo",
    "to": "Day-To-Day"
   }
  ]
