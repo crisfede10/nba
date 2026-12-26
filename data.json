@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-26T17:32:04.275565Z",
+ "updated": "2026-12-26T21:35:25.128704Z",
  "finished": [
+  {
+   "date": "2026-12-26T18:00Z",
+   "state": "post",
+   "home": "WSH",
+   "away": "POR",
+   "homeName": "Washington Wizards",
+   "awayName": "Portland Trail Blazers",
+   "hs": 123,
+   "as": 113
+  },
   {
    "date": "2026-12-26T03:30Z",
    "state": "post",
@@ -190,46 +200,21 @@
    "awayName": "Charlotte Hornets",
    "hs": 114,
    "as": 129
-  },
-  {
-   "date": "2026-12-24T00:00Z",
-   "state": "post",
-   "home": "ATL",
-   "away": "DET",
-   "homeName": "Atlanta Hawks",
-   "awayName": "Detroit Pistons",
-   "hs": 129,
-   "as": 102
   }
  ],
  "upcoming": [
   {
-   "date": "2026-12-26T18:00Z",
-   "state": "pre",
-   "home": "WSH",
-   "away": "POR",
-   "homeName": "Washington Wizards",
-   "awayName": "Portland Trail Blazers",
-   "hs": 0,
-   "as": 0,
-   "pHome": 31.8,
-   "why": [
-    "Kyshawn George (Out, WSH)",
-    "Anthony Davis (Out, WSH)"
-   ]
-  },
-  {
    "date": "2026-12-26T20:30Z",
-   "state": "pre",
+   "state": "in",
    "home": "ATL",
    "away": "CHA",
    "homeName": "Atlanta Hawks",
    "awayName": "Charlotte Hornets",
-   "hs": 0,
-   "as": 0,
-   "pHome": 71.1,
+   "hs": 66,
+   "as": 62,
+   "pHome": 73.1,
    "why": [
-    "Grayson Allen (Day-To-Day, CHA)"
+    "Grayson Allen (Out, CHA)"
    ]
   },
   {
@@ -241,10 +226,8 @@
    "awayName": "Indiana Pacers",
    "hs": 0,
    "as": 0,
-   "pHome": 31.3,
-   "why": [
-    "Lauri Markkanen (Day-To-Day, UTAH)"
-   ]
+   "pHome": 32.2,
+   "why": []
   },
   {
    "date": "2026-12-26T23:00Z",
@@ -331,7 +314,7 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 82.7,
+   "pHome": 79.5,
    "why": [
     "Back-to-back: WSH",
     "Kyshawn George (Out, WSH)",
@@ -347,10 +330,10 @@
    "awayName": "Charlotte Hornets",
    "hs": 0,
    "as": 0,
-   "pHome": 72.1,
+   "pHome": 74.1,
    "why": [
     "Back-to-back: CHA",
-    "Grayson Allen (Day-To-Day, CHA)"
+    "Grayson Allen (Out, CHA)"
    ]
   },
   {
@@ -390,10 +373,9 @@
    "awayName": "Utah Jazz",
    "hs": 0,
    "as": 0,
-   "pHome": 53.4,
+   "pHome": 52.4,
    "why": [
-    "Back-to-back: UTAH",
-    "Lauri Markkanen (Day-To-Day, UTAH)"
+    "Back-to-back: UTAH"
    ]
   },
   {
@@ -405,7 +387,7 @@
    "awayName": "Portland Trail Blazers",
    "hs": 0,
    "as": 0,
-   "pHome": 49.8,
+   "pHome": 51.3,
    "why": [
     "Back-to-back: DET"
    ]
@@ -479,6 +461,20 @@
    "why": [
     "Luka Doncic (Day-To-Day, LAL)",
     "Back-to-back: MEM"
+   ]
+  },
+  {
+   "date": "2026-12-29T00:30Z",
+   "state": "pre",
+   "home": "TOR",
+   "away": "NO",
+   "homeName": "Toronto Raptors",
+   "awayName": "New Orleans Pelicans",
+   "hs": 0,
+   "as": 0,
+   "pHome": 65.0,
+   "why": [
+    "Scottie Barnes (Out, TOR)"
    ]
   }
  ],
@@ -568,26 +564,26 @@
    "rank": 14
   },
   {
-   "team": "POR",
-   "allowed": 111.3,
+   "team": "DAL",
+   "allowed": 111.5,
    "games": 6,
    "rank": 15
   },
   {
-   "team": "DAL",
-   "allowed": 111.5,
-   "games": 6,
-   "rank": 16
-  },
-  {
    "team": "WSH",
-   "allowed": 112.3,
-   "games": 7,
-   "rank": 17
+   "allowed": 112.4,
+   "games": 8,
+   "rank": 16
   },
   {
    "team": "CLE",
    "allowed": 112.9,
+   "games": 7,
+   "rank": 17
+  },
+  {
+   "team": "POR",
+   "allowed": 113.0,
    "games": 7,
    "rank": 18
   },
@@ -736,7 +732,7 @@
    "next": {
     "team": "DAL",
     "date": "2026-12-27T01:00Z",
-    "rank": 16,
+    "rank": 15,
     "allowed": 111.5,
     "home": false
    }
@@ -776,9 +772,26 @@
    "next": {
     "team": "CLE",
     "date": "2026-12-29T01:00Z",
-    "rank": 18,
+    "rank": 17,
     "allowed": 112.9,
     "home": true
+   }
+  },
+  {
+   "player": "Ja Morant",
+   "team": "POR",
+   "avg": 33.0,
+   "games": 2,
+   "last": [
+    31,
+    35
+   ],
+   "next": {
+    "team": "DET",
+    "date": "2026-12-28T00:00Z",
+    "rank": 26,
+    "allowed": 117.6,
+    "home": false
    }
   },
   {
@@ -835,26 +848,6 @@
     "rank": 27,
     "allowed": 118.0,
     "home": false
-   }
-  },
-  {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "avg": 31.8,
-   "games": 5,
-   "last": [
-    31,
-    33,
-    29,
-    39,
-    27
-   ],
-   "next": {
-    "team": "IND",
-    "date": "2026-12-28T01:00Z",
-    "rank": 4,
-    "allowed": 106.2,
-    "home": true
    }
   }
  ],
@@ -935,16 +928,16 @@
      "l": 18
     },
     {
+     "team": "Washington Wizards",
+     "abbr": "WSH",
+     "w": 12,
+     "l": 20
+    },
+    {
      "team": "Brooklyn Nets",
      "abbr": "BKN",
      "w": 11,
      "l": 19
-    },
-    {
-     "team": "Washington Wizards",
-     "abbr": "WSH",
-     "w": 11,
-     "l": 20
     },
     {
      "team": "Milwaukee Bucks",
@@ -1003,7 +996,7 @@
      "team": "Portland Trail Blazers",
      "abbr": "POR",
      "w": 17,
-     "l": 13
+     "l": 14
     },
     {
      "team": "Oklahoma City Thunder",
@@ -1111,8 +1104,15 @@
    "player": "Coby White",
    "team": "Charlotte Hornets",
    "status": "Out",
-   "note": "White (groin) has been ruled out for Saturday's game against the Hawks.",
-   "date": "2026-12-25T22:36Z"
+   "note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
+   "date": "2026-12-26T19:42Z"
+  },
+  {
+   "player": "Grayson Allen",
+   "team": "Charlotte Hornets",
+   "status": "Out",
+   "note": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
+   "date": "2026-12-26T19:03Z"
   },
   {
    "player": "Moussa Diabate",
@@ -1122,13 +1122,6 @@
    "date": "2026-12-25T22:28Z"
   },
   {
-   "player": "Grayson Allen",
-   "team": "Charlotte Hornets",
-   "status": "Day-To-Day",
-   "note": "Allen (knee) is listed as questionable for Saturday's game against the Hawks.",
-   "date": "2026-12-25T22:25Z"
-  },
-  {
    "player": "Kon Knueppel",
    "team": "Charlotte Hornets",
    "status": "Out",
@@ -1136,18 +1129,25 @@
    "date": "2026-12-20T22:08Z"
   },
   {
-   "player": "Caleb Wilson",
+   "player": "Noa Essengue",
    "team": "Chicago Bulls",
-   "status": "Out",
-   "note": "Wilson (hand) is listed as questionable for Saturday's game against Detroit.",
-   "date": "2026-12-25T23:49Z"
+   "status": "Day-To-Day",
+   "note": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit.",
+   "date": "2026-12-26T17:50Z"
   },
   {
    "player": "Patrick Williams",
    "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "note": "Williams (hamstring) is listed as questionable for Saturday's game against Detroit.",
-   "date": "2026-12-25T23:18Z"
+   "status": "Out",
+   "note": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
+   "date": "2026-12-26T17:46Z"
+  },
+  {
+   "player": "Caleb Wilson",
+   "team": "Chicago Bulls",
+   "status": "Out",
+   "note": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons.",
+   "date": "2026-12-26T17:38Z"
   },
   {
    "player": "Jalen Smith",
@@ -1155,13 +1155,6 @@
    "status": "Out",
    "note": "Smith (calf) has been ruled out for Saturday's game against the Pistons.",
    "date": "2026-12-25T23:13Z"
-  },
-  {
-   "player": "Noa Essengue",
-   "team": "Chicago Bulls",
-   "status": "Day-To-Day",
-   "note": "Essengue (hip) is questionable for Saturday's game against the Pistons.",
-   "date": "2026-12-25T23:06Z"
   },
   {
    "player": "Jaylon Tyson",
@@ -1178,25 +1171,25 @@
    "date": "2026-12-14T22:05Z"
   },
   {
-   "player": "Tobi Lawal",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Lawal (ankle) is questionable for Saturday's game against the Suns.",
-   "date": "2026-12-25T23:42Z"
-  },
-  {
    "player": "Tarik Biberovic",
    "team": "Dallas Mavericks",
    "status": "Out",
-   "note": "Biberovic (heel) is questionable for Saturday's game against Phoenix.",
-   "date": "2026-12-25T23:35Z"
+   "note": "Biberovic (heel) has been upgraded to probable for Saturday's game against the Suns.",
+   "date": "2026-12-26T17:57Z"
+  },
+  {
+   "player": "Tobi Lawal",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix.",
+   "date": "2026-12-26T17:53Z"
   },
   {
    "player": "Naji Marshall",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "note": "Marshall (shoulder) is questionable for Saturday's game against the Suns.",
-   "date": "2026-12-25T23:31Z"
+   "note": "Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix.",
+   "date": "2026-12-26T17:44Z"
   },
   {
    "player": "Kyrie Irving",
@@ -1307,8 +1300,8 @@
    "player": "Jabari Smith Jr.",
    "team": "Houston Rockets",
    "status": "Day-To-Day",
-   "note": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
-   "date": "2026-12-26T16:32Z"
+   "note": "Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports.",
+   "date": "2026-12-26T18:28Z"
   },
   {
    "player": "Tyrese Haliburton",
@@ -1484,20 +1477,6 @@
    "status": "Out",
    "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
    "date": "2026-12-24T19:06Z"
-  },
-  {
-   "player": "Karlo Matkovic",
-   "team": "New Orleans Pelicans",
-   "status": "Out",
-   "note": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn.",
-   "date": "2026-12-25T22:48Z"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
-   "status": "Out",
-   "note": "Mathurin (foot) is questionable for Saturday's game against the Nets.",
-   "date": "2026-12-25T22:45Z"
   },
   {
    "player": "Miles McBride",
@@ -1759,39 +1738,25 @@
    "date": "2026-12-17T19:26Z"
   },
   {
-   "player": "Lauri Markkanen",
-   "team": "Utah Jazz",
-   "status": "Day-To-Day",
-   "note": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana.",
-   "date": "2026-12-26T00:21Z"
-  },
-  {
    "player": "Jusuf Nurkic",
    "team": "Utah Jazz",
-   "status": "Day-To-Day",
-   "note": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury.",
-   "date": "2026-12-26T00:15Z"
+   "status": "Out",
+   "note": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
+   "date": "2026-12-26T21:14Z"
   },
   {
    "player": "Josh Green",
    "team": "Utah Jazz",
    "status": "Out",
-   "note": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
-   "date": "2026-12-22T18:34Z"
+   "note": "Green (ankle) was cleared to return to practice Saturday.",
+   "date": "2026-12-26T20:08Z"
   },
   {
    "player": "Darryn Peterson",
    "team": "Utah Jazz",
    "status": "Out",
-   "note": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
-   "date": "2026-12-15T17:32Z"
-  },
-  {
-   "player": "Deandre Ayton",
-   "team": "Washington Wizards",
-   "status": "Out",
-   "note": "Ayton is questionable to face the Trail Blazers on Saturday due to an illness.",
-   "date": "2026-12-26T17:12Z"
+   "note": "Peterson (adductor) will be re-evaluated in one week.",
+   "date": "2026-12-26T20:06Z"
   },
   {
    "player": "Kyshawn George",
@@ -1831,62 +1796,20 @@
  ],
  "changes": [
   {
-   "player": "Amari Williams",
-   "team": "Boston Celtics",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Rui Hachimura",
-   "team": "Denver Nuggets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jabari Smith Jr.",
-   "team": "Houston Rockets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Luka Doncic",
-   "team": "Los Angeles Lakers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Nate Ament",
-   "team": "Milwaukee Bucks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jase Richardson",
-   "team": "Orlando Magic",
+   "player": "Grayson Allen",
+   "team": "Charlotte Hornets",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Leaky Black",
-   "team": "Sacramento Kings",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Deandre Ayton",
-   "team": "Washington Wizards",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Kyshawn George",
-   "team": "Washington Wizards",
+   "player": "Patrick Williams",
+   "team": "Chicago Bulls",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Anthony Davis",
-   "team": "Washington Wizards",
+   "player": "Jusuf Nurkic",
+   "team": "Utah Jazz",
    "from": "Day-To-Day",
    "to": "Out"
   }
