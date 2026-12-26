@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-26T00:59:50.918385Z",
+ "updated": "2026-12-26T09:37:02.613002Z",
  "finished": [
+  {
+   "date": "2026-12-26T03:30Z",
+   "state": "post",
+   "home": "GS",
+   "away": "DEN",
+   "homeName": "Golden State Warriors",
+   "awayName": "Denver Nuggets",
+   "hs": 108,
+   "as": 116
+  },
+  {
+   "date": "2026-12-26T01:00Z",
+   "state": "post",
+   "home": "MIN",
+   "away": "OKC",
+   "homeName": "Minnesota Timberwolves",
+   "awayName": "Oklahoma City Thunder",
+   "hs": 107,
+   "as": 114
+  },
   {
    "date": "2026-12-25T22:00Z",
    "state": "post",
@@ -180,58 +200,9 @@
    "awayName": "Detroit Pistons",
    "hs": 129,
    "as": 102
-  },
-  {
-   "date": "2026-12-23T03:30Z",
-   "state": "post",
-   "home": "GS",
-   "away": "DAL",
-   "homeName": "Golden State Warriors",
-   "awayName": "Dallas Mavericks",
-   "hs": 118,
-   "as": 128
-  },
-  {
-   "date": "2026-12-23T01:00Z",
-   "state": "post",
-   "home": "OKC",
-   "away": "DET",
-   "homeName": "Oklahoma City Thunder",
-   "awayName": "Detroit Pistons",
-   "hs": 117,
-   "as": 127
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-26T01:00Z",
-   "state": "pre",
-   "home": "MIN",
-   "away": "OKC",
-   "homeName": "Minnesota Timberwolves",
-   "awayName": "Oklahoma City Thunder",
-   "hs": 0,
-   "as": 0,
-   "pHome": 63.3,
-   "why": [
-    "Bones Hyland (Out, MIN)"
-   ]
-  },
-  {
-   "date": "2026-12-26T03:30Z",
-   "state": "pre",
-   "home": "GS",
-   "away": "DEN",
-   "homeName": "Golden State Warriors",
-   "awayName": "Denver Nuggets",
-   "hs": 0,
-   "as": 0,
-   "pHome": 39.9,
-   "why": [
-    "Stephen Curry (Day-To-Day, GS)",
-    "Rui Hachimura (Out, DEN)"
-   ]
-  },
   {
    "date": "2026-12-26T18:00Z",
    "state": "pre",
@@ -334,10 +305,9 @@
    "awayName": "Memphis Grizzlies",
    "hs": 0,
    "as": 0,
-   "pHome": 15.2,
+   "pHome": 15.4,
    "why": [
-    "Keaton Wagler (Day-To-Day, LAC)",
-    "Darius Garland (Day-To-Day, LAC)"
+    "Darius Garland (Out, LAC)"
    ]
   },
   {
@@ -349,7 +319,7 @@
    "awayName": "Oklahoma City Thunder",
    "hs": 0,
    "as": 0,
-   "pHome": 77.5,
+   "pHome": 77.1,
    "why": []
   },
   {
@@ -463,9 +433,8 @@
    "awayName": "Indiana Pacers",
    "hs": 0,
    "as": 0,
-   "pHome": 71.1,
+   "pHome": 73.9,
    "why": [
-    "Rui Hachimura (Out, DEN)",
     "Back-to-back: IND"
    ]
   },
@@ -478,10 +447,38 @@
    "awayName": "Minnesota Timberwolves",
    "hs": 0,
    "as": 0,
-   "pHome": 41.3,
+   "pHome": 46.4,
+   "why": []
+  },
+  {
+   "date": "2026-12-28T02:00Z",
+   "state": "pre",
+   "home": "LAC",
+   "away": "PHI",
+   "homeName": "LA Clippers",
+   "awayName": "Philadelphia 76ers",
+   "hs": 0,
+   "as": 0,
+   "pHome": 18.4,
    "why": [
-    "Stephen Curry (Day-To-Day, GS)",
-    "Bones Hyland (Out, MIN)"
+    "Back-to-back: LAC",
+    "Darius Garland (Out, LAC)",
+    "Joel Embiid (Out, PHI)"
+   ]
+  },
+  {
+   "date": "2026-12-28T02:00Z",
+   "state": "pre",
+   "home": "LAL",
+   "away": "MEM",
+   "homeName": "Los Angeles Lakers",
+   "awayName": "Memphis Grizzlies",
+   "hs": 0,
+   "as": 0,
+   "pHome": 56.7,
+   "why": [
+    "Luka Doncic (Out, LAL)",
+    "Back-to-back: MEM"
    ]
   }
  ],
@@ -541,37 +538,37 @@
    "rank": 9
   },
   {
+   "team": "OKC",
+   "allowed": 110.7,
+   "games": 7,
+   "rank": 10
+  },
+  {
+   "team": "DEN",
+   "allowed": 110.9,
+   "games": 7,
+   "rank": 11
+  },
+  {
    "team": "ATL",
    "allowed": 111.0,
    "games": 6,
-   "rank": 10
+   "rank": 12
   },
   {
    "team": "NO",
    "allowed": 111.0,
    "games": 7,
-   "rank": 11
+   "rank": 13
   },
   {
    "team": "PHX",
    "allowed": 111.1,
    "games": 7,
-   "rank": 12
-  },
-  {
-   "team": "DEN",
-   "allowed": 111.3,
-   "games": 6,
-   "rank": 13
-  },
-  {
-   "team": "POR",
-   "allowed": 111.3,
-   "games": 6,
    "rank": 14
   },
   {
-   "team": "OKC",
+   "team": "POR",
    "allowed": 111.3,
    "games": 6,
    "rank": 15
@@ -620,8 +617,8 @@
   },
   {
    "team": "MIN",
-   "allowed": 116.8,
-   "games": 6,
+   "allowed": 116.4,
+   "games": 7,
    "rank": 23
   },
   {
@@ -644,8 +641,8 @@
   },
   {
    "team": "GS",
-   "allowed": 118.3,
-   "games": 7,
+   "allowed": 118.0,
+   "games": 8,
    "rank": 27
   },
   {
@@ -683,7 +680,7 @@
    "next": {
     "team": "PHX",
     "date": "2026-12-27T01:00Z",
-    "rank": 12,
+    "rank": 14,
     "allowed": 111.1,
     "home": true
    }
@@ -759,28 +756,9 @@
    "next": {
     "team": "ATL",
     "date": "2026-12-28T00:00Z",
-    "rank": 10,
+    "rank": 12,
     "allowed": 111.0,
     "home": true
-   }
-  },
-  {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "avg": 33.0,
-   "games": 4,
-   "last": [
-    31,
-    33,
-    29,
-    39
-   ],
-   "next": {
-    "team": "GS",
-    "date": "2026-12-26T03:30Z",
-    "rank": 27,
-    "allowed": 118.3,
-    "home": false
    }
   },
   {
@@ -822,6 +800,26 @@
    }
   },
   {
+   "player": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "avg": 32.4,
+   "games": 5,
+   "last": [
+    32,
+    27,
+    34,
+    31,
+    38
+   ],
+   "next": {
+    "team": "HOU",
+    "date": "2026-12-27T20:30Z",
+    "rank": 6,
+    "allowed": 108.0,
+    "home": false
+   }
+  },
+  {
    "player": "LaMelo Ball",
    "team": "MIN",
    "avg": 32.0,
@@ -832,28 +830,30 @@
     39
    ],
    "next": {
-    "team": "OKC",
-    "date": "2026-12-26T01:00Z",
-    "rank": 15,
-    "allowed": 111.3,
-    "home": true
+    "team": "GS",
+    "date": "2026-12-28T01:30Z",
+    "rank": 27,
+    "allowed": 118.0,
+    "home": false
    }
   },
   {
-   "player": "Jalen Suggs",
-   "team": "ORL",
-   "avg": 31.0,
-   "games": 3,
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "avg": 31.8,
+   "games": 5,
    "last": [
-    22,
-    26,
-    45
+    31,
+    33,
+    29,
+    39,
+    27
    ],
    "next": {
-    "team": "TOR",
-    "date": "2026-12-27T00:00Z",
-    "rank": 19,
-    "allowed": 114.3,
+    "team": "IND",
+    "date": "2026-12-28T01:00Z",
+    "rank": 4,
+    "allowed": 106.2,
     "home": true
    }
   }
@@ -979,7 +979,7 @@
      "team": "Minnesota Timberwolves",
      "abbr": "MIN",
      "w": 21,
-     "l": 10
+     "l": 11
     },
     {
      "team": "Memphis Grizzlies",
@@ -996,7 +996,7 @@
     {
      "team": "Denver Nuggets",
      "abbr": "DEN",
-     "w": 16,
+     "w": 17,
      "l": 12
     },
     {
@@ -1008,20 +1008,20 @@
     {
      "team": "Oklahoma City Thunder",
      "abbr": "OKC",
-     "w": 16,
+     "w": 17,
      "l": 14
-    },
-    {
-     "team": "Golden State Warriors",
-     "abbr": "GS",
-     "w": 15,
-     "l": 15
     },
     {
      "team": "Phoenix Suns",
      "abbr": "PHX",
      "w": 15,
      "l": 15
+    },
+    {
+     "team": "Golden State Warriors",
+     "abbr": "GS",
+     "w": 15,
+     "l": 16
     },
     {
      "team": "Utah Jazz",
@@ -1283,20 +1283,6 @@
    "date": "2026-12-25T00:52Z"
   },
   {
-   "player": "Draymond Green",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "note": "Green (abdomen) is probable for Friday's game against the Nuggets.",
-   "date": "2026-12-25T00:48Z"
-  },
-  {
-   "player": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "note": "Curry (elbow) is questionable for Friday's game against Denver.",
-   "date": "2026-12-25T00:43Z"
-  },
-  {
    "player": "Moses Moody",
    "team": "Golden State Warriors",
    "status": "Out",
@@ -1325,13 +1311,6 @@
    "date": "2026-12-22T17:27Z"
   },
   {
-   "player": "Braden Smith",
-   "team": "Indiana Pacers",
-   "status": "Day-To-Day",
-   "note": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-   "date": "2026-12-25T15:49Z"
-  },
-  {
    "player": "Tyrese Haliburton",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -1353,25 +1332,18 @@
    "date": "2026-10-28T21:41Z"
   },
   {
-   "player": "Isaiah Jackson",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
-   "date": "2026-12-25T16:10Z"
-  },
-  {
-   "player": "Keaton Wagler",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
-   "date": "2026-12-25T16:09Z"
-  },
-  {
    "player": "Darius Garland",
    "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports.",
-   "date": "2026-12-24T15:59Z"
+   "status": "Out",
+   "note": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
+   "date": "2026-12-26T01:43Z"
+  },
+  {
+   "player": "Isaiah Jackson",
+   "team": "LA Clippers",
+   "status": "Out",
+   "note": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies.",
+   "date": "2026-12-26T01:37Z"
   },
   {
    "player": "Bradley Beal",
@@ -1398,8 +1370,8 @@
    "player": "Quinten Post",
    "team": "Memphis Grizzlies",
    "status": "Out",
-   "note": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
-   "date": "2026-12-22T23:08Z"
+   "note": "Post (ankle) is listed as out for Saturday's game versus the Clippers.",
+   "date": "2026-12-26T01:09Z"
   },
   {
    "player": "Karim Lopez",
@@ -1474,23 +1446,30 @@
   {
    "player": "Jonathan Kuminga",
    "team": "Minnesota Timberwolves",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder.",
-   "date": "2026-12-25T19:20Z"
+   "date": "2026-12-26T03:56Z"
+  },
+  {
+   "player": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes.",
+   "date": "2026-12-26T03:56Z"
   },
   {
    "player": "Terrence Shannon Jr.",
    "team": "Minnesota Timberwolves",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City.",
-   "date": "2026-12-24T23:12Z"
+   "date": "2026-12-26T03:55Z"
   },
   {
    "player": "Bones Hyland",
    "team": "Minnesota Timberwolves",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Hyland (right ankle sprain) is out for Friday's game against the Thunder.",
-   "date": "2026-12-24T23:09Z"
+   "date": "2026-12-26T03:55Z"
   },
   {
    "player": "Joan Beringer",
@@ -1845,45 +1824,39 @@
  ],
  "changes": [
   {
-   "player": "Coby White",
-   "team": "Charlotte Hornets",
+   "player": "Darius Garland",
+   "team": "LA Clippers",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Moussa Diabate",
-   "team": "Charlotte Hornets",
+   "player": "Isaiah Jackson",
+   "team": "LA Clippers",
    "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Rui Hachimura",
-   "team": "Denver Nuggets",
-   "from": "nuovo",
    "to": "Out"
   },
   {
    "player": "Jonathan Kuminga",
    "team": "Minnesota Timberwolves",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
-   "player": "Lauri Markkanen",
-   "team": "Utah Jazz",
+   "player": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Jusuf Nurkic",
-   "team": "Utah Jazz",
-   "from": "nuovo",
+   "player": "Terrence Shannon Jr.",
+   "team": "Minnesota Timberwolves",
+   "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Kyshawn George",
-   "team": "Washington Wizards",
-   "from": "nuovo",
+   "player": "Bones Hyland",
+   "team": "Minnesota Timberwolves",
+   "from": "Out",
    "to": "Day-To-Day"
   }
  ]
