@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:54:49.464824Z",
+ "updated": "2026-12-27T19:30:41.213831Z",
  "finished": [
   {
    "date": "2026-12-27T03:30Z",
@@ -229,8 +229,7 @@
    "pHome": 76.0,
    "why": [
     "Back-to-back: WSH",
-    "Kyshawn George (Day-To-Day, WSH)",
-    "Anthony Davis (Day-To-Day, WSH)"
+    "Kyshawn George (Out, WSH)"
    ]
   },
   {
@@ -242,10 +241,9 @@
    "awayName": "Charlotte Hornets",
    "hs": 0,
    "as": 0,
-   "pHome": 71.1,
+   "pHome": 69.7,
    "why": [
-    "Back-to-back: CHA",
-    "Grayson Allen (Day-To-Day, CHA)"
+    "Back-to-back: CHA"
    ]
   },
   {
@@ -271,11 +269,10 @@
    "awayName": "Milwaukee Bucks",
    "hs": 0,
    "as": 0,
-   "pHome": 87.5,
+   "pHome": 87.1,
    "why": [
     "Back-to-back: ORL",
-    "Kyle Kuzma (Out, MIL)",
-    "Kel'el Ware (Day-To-Day, MIL)"
+    "Kyle Kuzma (Out, MIL)"
    ]
   },
   {
@@ -315,9 +312,9 @@
    "awayName": "Atlanta Hawks",
    "hs": 0,
    "as": 0,
-   "pHome": 75.7,
+   "pHome": 69.5,
    "why": [
-    "Victor Wembanyama (Day-To-Day, SA)",
+    "Victor Wembanyama (Out, SA)",
     "Back-to-back: ATL"
    ]
   },
@@ -460,10 +457,8 @@
    "awayName": "Orlando Magic",
    "hs": 0,
    "as": 0,
-   "pHome": 47.3,
-   "why": [
-    "Grayson Allen (Day-To-Day, CHA)"
-   ]
+   "pHome": 49.0,
+   "why": []
   },
   {
    "date": "2026-12-30T00:00Z",
@@ -1056,6 +1051,13 @@
  ],
  "injuries": [
   {
+   "player": "Corey Kispert",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "note": "Kispert (personal) has been ruled out for Sunday's game against the Spurs.",
+   "date": "2026-12-27T19:05Z"
+  },
+  {
    "player": "Aaron Wiggins",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -1112,25 +1114,25 @@
    "date": "2026-11-23T15:22Z"
   },
   {
-   "player": "Moussa Diabate",
+   "player": "Naz Reid",
    "team": "Charlotte Hornets",
-   "status": "Day-To-Day",
-   "note": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks.",
-   "date": "2026-12-26T23:10Z"
+   "status": "Out",
+   "note": "Reid (knee) has been ruled out for Sunday's game against the Heat.",
+   "date": "2026-12-27T18:11Z"
   },
   {
-   "player": "Grayson Allen",
+   "player": "Moussa Diabate",
    "team": "Charlotte Hornets",
-   "status": "Day-To-Day",
-   "note": "Allen (knee) has been ruled out for Saturday's game at Atlanta.",
-   "date": "2026-12-26T23:09Z"
+   "status": "Out",
+   "note": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami.",
+   "date": "2026-12-27T18:08Z"
   },
   {
    "player": "Coby White",
    "team": "Charlotte Hornets",
-   "status": "Day-To-Day",
+   "status": "Out",
    "note": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports.",
-   "date": "2026-12-26T23:08Z"
+   "date": "2026-12-27T15:15Z"
   },
   {
    "player": "Kon Knueppel",
@@ -1168,6 +1170,13 @@
    "date": "2026-12-14T22:05Z"
   },
   {
+   "player": "Dereck Lively II",
+   "team": "Dallas Mavericks",
+   "status": "Out",
+   "note": "Lively (foot) was assigned to the G League's Texas Legends on Sunday.",
+   "date": "2026-12-27T18:55Z"
+  },
+  {
    "player": "Tobi Lawal",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
@@ -1189,18 +1198,18 @@
    "date": "2026-12-23T21:07Z"
   },
   {
-   "player": "Dereck Lively II",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Lively (foot) has been cleared for full-contact practices and scrimmages.",
-   "date": "2026-12-21T15:08Z"
-  },
-  {
    "player": "P.J. Washington",
    "team": "Dallas Mavericks",
    "status": "Out",
    "note": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
    "date": "2026-12-16T23:07Z"
+  },
+  {
+   "player": "Spencer Jones",
+   "team": "Denver Nuggets",
+   "status": "Out",
+   "note": "Jones (thumb) has been ruled out for Sunday's game against Indiana.",
+   "date": "2026-12-27T15:05Z"
   },
   {
    "player": "Trevon Brazile",
@@ -1217,13 +1226,6 @@
    "date": "2026-12-27T00:10Z"
   },
   {
-   "player": "Spencer Jones",
-   "team": "Denver Nuggets",
-   "status": "Out",
-   "note": "Jones (thumb) has been ruled out for Friday's game against Golden State.",
-   "date": "2026-12-25T01:03Z"
-  },
-  {
    "player": "DeMar DeRozan",
    "team": "Denver Nuggets",
    "status": "Out",
@@ -1231,11 +1233,32 @@
    "date": "2026-12-24T23:30Z"
   },
   {
-   "player": "John Collins",
+   "player": "Taurean Prince",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "note": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers.",
+   "date": "2026-12-27T18:43Z"
+  },
+  {
+   "player": "Tolu Smith",
    "team": "Detroit Pistons",
    "status": "Day-To-Day",
-   "note": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
-   "date": "2026-12-27T05:41Z"
+   "note": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain.",
+   "date": "2026-12-27T18:39Z"
+  },
+  {
+   "player": "John Collins",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "note": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers.",
+   "date": "2026-12-27T18:36Z"
+  },
+  {
+   "player": "Jalen Duren",
+   "team": "Detroit Pistons",
+   "status": "Out",
+   "note": "Duren (hamstring) has been ruled out for Sunday's game against Portland.",
+   "date": "2026-12-27T18:33Z"
   },
   {
    "player": "Cade Cunningham",
@@ -1243,20 +1266,6 @@
    "status": "Out",
    "note": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks.",
    "date": "2026-12-26T22:11Z"
-  },
-  {
-   "player": "Jalen Duren",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "note": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls",
-   "date": "2026-12-25T22:58Z"
-  },
-  {
-   "player": "Taurean Prince",
-   "team": "Detroit Pistons",
-   "status": "Out",
-   "note": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
-   "date": "2026-11-24T18:33Z"
   },
   {
    "player": "De'Anthony Melton",
@@ -1292,13 +1301,6 @@
    "status": "Out",
    "note": "Porzingis announced on his social media that he's stepping away from basketball.",
    "date": "2026-11-06T21:26Z"
-  },
-  {
-   "player": "Jabari Smith Jr.",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "note": "Smith (ankle) is listed as probable for Sunday's game against the Thunder.",
-   "date": "2026-12-26T23:14Z"
   },
   {
    "player": "Tyrese Haliburton",
@@ -1413,25 +1415,11 @@
    "date": "2026-12-26T22:28Z"
   },
   {
-   "player": "Caris LeVert",
-   "team": "Milwaukee Bucks",
-   "status": "Out",
-   "note": "LeVert (knee) is probable for Sunday's game against Orlando.",
-   "date": "2026-12-26T22:27Z"
-  },
-  {
    "player": "Ousmane Dieng",
    "team": "Milwaukee Bucks",
    "status": "Out",
    "note": "Dieng (finger) won't play in Sunday's game against the Magic.",
    "date": "2026-12-26T22:26Z"
-  },
-  {
-   "player": "Kel'el Ware",
-   "team": "Milwaukee Bucks",
-   "status": "Day-To-Day",
-   "note": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic.",
-   "date": "2026-12-26T22:25Z"
   },
   {
    "player": "Jaime Jaquez Jr.",
@@ -1583,16 +1571,16 @@
   {
    "player": "Jase Richardson",
    "team": "Orlando Magic",
-   "status": "Day-To-Day",
-   "note": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
-   "date": "2026-12-27T05:39Z"
+   "status": "Out",
+   "note": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks.",
+   "date": "2026-12-27T16:57Z"
   },
   {
    "player": "Kevin Porter Jr.",
    "team": "Orlando Magic",
    "status": "Day-To-Day",
-   "note": "Porter (hip) won't return to Saturday's game against Toronto.",
-   "date": "2026-12-27T05:39Z"
+   "note": "Porter (hip) is listed as questionable for Sunday's game against the Bucks.",
+   "date": "2026-12-27T16:53Z"
   },
   {
    "player": "Franz Wagner",
@@ -1672,6 +1660,13 @@
    "date": "2026-09-11T16:03Z"
   },
   {
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "note": "Williams (rest) has been ruled out for Sunday's game against Detroit.",
+   "date": "2026-12-27T18:25Z"
+  },
+  {
    "player": "Damian Lillard",
    "team": "Portland Trail Blazers",
    "status": "Out",
@@ -1714,11 +1709,18 @@
    "date": "2026-10-21T04:22Z"
   },
   {
-   "player": "Victor Wembanyama",
+   "player": "Jordan McLaughlin",
    "team": "San Antonio Spurs",
    "status": "Day-To-Day",
-   "note": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports.",
-   "date": "2026-12-26T22:44Z"
+   "note": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+   "date": "2026-12-27T18:23Z"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
+   "status": "Out",
+   "note": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports.",
+   "date": "2026-12-27T18:21Z"
   },
   {
    "player": "Maliq Brown",
@@ -1780,8 +1782,8 @@
    "player": "Jusuf Nurkic",
    "team": "Utah Jazz",
    "status": "Out",
-   "note": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers.",
-   "date": "2026-12-26T21:14Z"
+   "note": "Nurkic (foot) has been ruled out for Sunday's game against the Kings.",
+   "date": "2026-12-27T18:06Z"
   },
   {
    "player": "Josh Green",
@@ -1798,25 +1800,25 @@
    "date": "2026-12-26T20:06Z"
   },
   {
-   "player": "Kyshawn George",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "note": "George (groin) has been ruled out for Saturday's game against Portland.",
-   "date": "2026-12-26T23:08Z"
-  },
-  {
-   "player": "Anthony Davis",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "note": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers.",
-   "date": "2026-12-26T23:08Z"
-  },
-  {
    "player": "Tristan Vukcevic",
    "team": "Washington Wizards",
    "status": "Out",
-   "note": "Vukcevic (hip) has been ruled out for Thursday's game at Miami.",
-   "date": "2026-12-02T20:48Z"
+   "note": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland.",
+   "date": "2026-12-27T17:43Z"
+  },
+  {
+   "player": "Will Riley",
+   "team": "Washington Wizards",
+   "status": "Day-To-Day",
+   "note": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland.",
+   "date": "2026-12-27T17:41Z"
+  },
+  {
+   "player": "Kyshawn George",
+   "team": "Washington Wizards",
+   "status": "Out",
+   "note": "George (groin) has been ruled out for Sunday's game at Cleveland.",
+   "date": "2026-12-27T17:40Z"
   },
   {
    "player": "Justin Champagnie",
@@ -1835,46 +1837,76 @@
  ],
  "changes": [
   {
-   "player": "Patrick Williams",
-   "team": "Chicago Bulls",
-   "from": "Out",
-   "to": "Day-To-Day"
+   "player": "Corey Kispert",
+   "team": "Atlanta Hawks",
+   "from": "nuovo",
+   "to": "Out"
   },
   {
-   "player": "Tobi Lawal",
-   "team": "Dallas Mavericks",
-   "from": "Out",
+   "player": "Naz Reid",
+   "team": "Charlotte Hornets",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Moussa Diabate",
+   "team": "Charlotte Hornets",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Coby White",
+   "team": "Charlotte Hornets",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Tolu Smith",
+   "team": "Detroit Pistons",
+   "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
    "player": "John Collins",
    "team": "Detroit Pistons",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Darius Garland",
-   "team": "LA Clippers",
-   "from": "Out",
-   "to": "Day-To-Day"
+   "from": "Day-To-Day",
+   "to": "Out"
   },
   {
    "player": "Jase Richardson",
    "team": "Orlando Magic",
-   "from": "Out",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Robert Williams III",
+   "team": "Portland Trail Blazers",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Jordan McLaughlin",
+   "team": "San Antonio Spurs",
+   "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Kevin Porter Jr.",
-   "team": "Orlando Magic",
-   "from": "Out",
+   "player": "Victor Wembanyama",
+   "team": "San Antonio Spurs",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Will Riley",
+   "team": "Washington Wizards",
+   "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Jamison Battle",
-   "team": "Toronto Raptors",
-   "from": "Out",
-   "to": "Day-To-Day"
+   "player": "Kyshawn George",
+   "team": "Washington Wizards",
+   "from": "Day-To-Day",
+   "to": "Out"
   }
  ]
 }
