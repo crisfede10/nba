@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-27T05:07:00.185051Z",
+ "updated": "2026-12-27T12:54:49.464824Z",
  "finished": [
+  {
+   "date": "2026-12-27T03:30Z",
+   "state": "post",
+   "home": "LAC",
+   "away": "MEM",
+   "homeName": "LA Clippers",
+   "awayName": "Memphis Grizzlies",
+   "hs": 100,
+   "as": 122
+  },
   {
    "date": "2026-12-27T01:00Z",
    "state": "post",
@@ -190,33 +200,9 @@
    "awayName": "Toronto Raptors",
    "hs": 141,
    "as": 104
-  },
-  {
-   "date": "2026-12-24T00:30Z",
-   "state": "post",
-   "home": "PHI",
-   "away": "HOU",
-   "homeName": "Philadelphia 76ers",
-   "awayName": "Houston Rockets",
-   "hs": 97,
-   "as": 124
   }
  ],
  "upcoming": [
-  {
-   "date": "2026-12-27T03:30Z",
-   "state": "in",
-   "home": "LAC",
-   "away": "MEM",
-   "homeName": "LA Clippers",
-   "awayName": "Memphis Grizzlies",
-   "hs": 59,
-   "as": 75,
-   "pHome": 15.4,
-   "why": [
-    "Darius Garland (Out, LAC)"
-   ]
-  },
   {
    "date": "2026-12-27T20:30Z",
    "state": "pre",
@@ -373,10 +359,9 @@
    "awayName": "Philadelphia 76ers",
    "hs": 0,
    "as": 0,
-   "pHome": 18.7,
+   "pHome": 19.8,
    "why": [
     "Back-to-back: LAC",
-    "Darius Garland (Out, LAC)",
     "Joel Embiid (Out, PHI)"
    ]
   },
@@ -389,7 +374,7 @@
    "awayName": "Memphis Grizzlies",
    "hs": 0,
    "as": 0,
-   "pHome": 61.6,
+   "pHome": 58.6,
    "why": [
     "Luka Doncic (Day-To-Day, LAL)",
     "Back-to-back: MEM"
@@ -489,10 +474,20 @@
    "awayName": "LA Clippers",
    "hs": 0,
    "as": 0,
-   "pHome": 84.7,
-   "why": [
-    "Darius Garland (Out, LAC)"
-   ]
+   "pHome": 83.8,
+   "why": []
+  },
+  {
+   "date": "2026-12-30T01:00Z",
+   "state": "pre",
+   "home": "DAL",
+   "away": "MIA",
+   "homeName": "Dallas Mavericks",
+   "awayName": "Miami Heat",
+   "hs": 0,
+   "as": 0,
+   "pHome": 68.6,
+   "why": []
   }
  ],
  "defense": [
@@ -557,21 +552,21 @@
    "rank": 10
   },
   {
+   "team": "MEM",
+   "allowed": 109.3,
+   "games": 7,
+   "rank": 11
+  },
+  {
    "team": "ATL",
    "allowed": 110.5,
    "games": 6,
-   "rank": 11
+   "rank": 12
   },
   {
    "team": "OKC",
    "allowed": 110.7,
    "games": 7,
-   "rank": 12
-  },
-  {
-   "team": "MEM",
-   "allowed": 110.8,
-   "games": 6,
    "rank": 13
   },
   {
@@ -648,8 +643,8 @@
   },
   {
    "team": "LAC",
-   "allowed": 117.3,
-   "games": 6,
+   "allowed": 118.0,
+   "games": 7,
    "rank": 26
   },
   {
@@ -712,8 +707,8 @@
    "next": {
     "team": "MEM",
     "date": "2026-12-28T02:00Z",
-    "rank": 13,
-    "allowed": 110.8,
+    "rank": 11,
+    "allowed": 109.3,
     "home": true
    }
   },
@@ -786,7 +781,7 @@
    "next": {
     "team": "ATL",
     "date": "2026-12-28T00:00Z",
-    "rank": 11,
+    "rank": 12,
     "allowed": 110.5,
     "home": true
    }
@@ -985,14 +980,14 @@
      "l": 8
     },
     {
-     "team": "Minnesota Timberwolves",
-     "abbr": "MIN",
-     "w": 21,
+     "team": "Memphis Grizzlies",
+     "abbr": "MEM",
+     "w": 22,
      "l": 11
     },
     {
-     "team": "Memphis Grizzlies",
-     "abbr": "MEM",
+     "team": "Minnesota Timberwolves",
+     "abbr": "MIN",
      "w": 21,
      "l": 11
     },
@@ -1048,7 +1043,7 @@
      "team": "LA Clippers",
      "abbr": "LAC",
      "w": 6,
-     "l": 23
+     "l": 24
     },
     {
      "team": "Sacramento Kings",
@@ -1145,18 +1140,18 @@
    "date": "2026-12-20T22:08Z"
   },
   {
+   "player": "Patrick Williams",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "note": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
+   "date": "2026-12-27T06:02Z"
+  },
+  {
    "player": "Jalen Smith",
    "team": "Chicago Bulls",
    "status": "Out",
    "note": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
    "date": "2026-12-27T00:30Z"
-  },
-  {
-   "player": "Patrick Williams",
-   "team": "Chicago Bulls",
-   "status": "Out",
-   "note": "Williams (hamstring) has been ruled out for Saturday's game against Detroit.",
-   "date": "2026-12-26T17:46Z"
   },
   {
    "player": "Jaylon Tyson",
@@ -1175,9 +1170,9 @@
   {
    "player": "Tobi Lawal",
    "team": "Dallas Mavericks",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Lawal (ankle) is out for Saturday's game against the Suns.",
-   "date": "2026-12-27T00:20Z"
+   "date": "2026-12-27T05:41Z"
   },
   {
    "player": "Kyrie Irving",
@@ -1238,9 +1233,9 @@
   {
    "player": "John Collins",
    "team": "Detroit Pistons",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports.",
-   "date": "2026-12-27T01:49Z"
+   "date": "2026-12-27T05:41Z"
   },
   {
    "player": "Cade Cunningham",
@@ -1329,9 +1324,9 @@
   {
    "player": "Darius Garland",
    "team": "LA Clippers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Garland (ankle) is listed as out for Saturday's game versus Memphis.",
-   "date": "2026-12-26T01:43Z"
+   "date": "2026-12-27T06:01Z"
   },
   {
    "player": "Isaiah Jackson",
@@ -1586,18 +1581,18 @@
    "date": "2026-10-31T01:02Z"
   },
   {
-   "player": "Kevin Porter Jr.",
-   "team": "Orlando Magic",
-   "status": "Out",
-   "note": "Porter (hip) won't return to Saturday's game against Toronto.",
-   "date": "2026-12-27T01:39Z"
-  },
-  {
    "player": "Jase Richardson",
    "team": "Orlando Magic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Richardson (concussion) has been ruled out for Saturday's game against Toronto.",
-   "date": "2026-12-26T16:51Z"
+   "date": "2026-12-27T05:39Z"
+  },
+  {
+   "player": "Kevin Porter Jr.",
+   "team": "Orlando Magic",
+   "status": "Day-To-Day",
+   "note": "Porter (hip) won't return to Saturday's game against Toronto.",
+   "date": "2026-12-27T05:39Z"
   },
   {
    "player": "Franz Wagner",
@@ -1756,9 +1751,9 @@
   {
    "player": "Jamison Battle",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports.",
-   "date": "2026-12-26T22:59Z"
+   "date": "2026-12-27T05:39Z"
   },
   {
    "player": "Trayce Jackson-Davis",
@@ -1840,140 +1835,44 @@
  ],
  "changes": [
   {
-   "player": "Moussa Diabate",
-   "team": "Charlotte Hornets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Grayson Allen",
-   "team": "Charlotte Hornets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Coby White",
-   "team": "Charlotte Hornets",
+   "player": "Patrick Williams",
+   "team": "Chicago Bulls",
    "from": "Out",
    "to": "Day-To-Day"
   },
   {
    "player": "Tobi Lawal",
    "team": "Dallas Mavericks",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
    "player": "John Collins",
    "team": "Detroit Pistons",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Stephen Curry",
-   "team": "Golden State Warriors",
-   "from": "nuovo",
+   "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Cameron Carr",
-   "team": "Los Angeles Lakers",
-   "from": "nuovo",
+   "player": "Darius Garland",
+   "team": "LA Clippers",
+   "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Kyle Kuzma",
-   "team": "Milwaukee Bucks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Ousmane Dieng",
-   "team": "Milwaukee Bucks",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Kel'el Ware",
-   "team": "Milwaukee Bucks",
-   "from": "nuovo",
+   "player": "Jase Richardson",
+   "team": "Orlando Magic",
+   "from": "Out",
    "to": "Day-To-Day"
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "Minnesota Timberwolves",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Bones Hyland",
-   "team": "Minnesota Timberwolves",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Donte DiVincenzo",
-   "team": "Minnesota Timberwolves",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Isaiah Hartenstein",
-   "team": "Oklahoma City Thunder",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Alex Caruso",
-   "team": "Oklahoma City Thunder",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Shai Gilgeous-Alexander",
-   "team": "Oklahoma City Thunder",
-   "from": "nuovo",
-   "to": "Out"
   },
   {
    "player": "Kevin Porter Jr.",
    "team": "Orlando Magic",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Leaky Black",
-   "team": "Sacramento Kings",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Victor Wembanyama",
-   "team": "San Antonio Spurs",
-   "from": "nuovo",
+   "from": "Out",
    "to": "Day-To-Day"
   },
   {
    "player": "Jamison Battle",
    "team": "Toronto Raptors",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Kyshawn George",
-   "team": "Washington Wizards",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Anthony Davis",
-   "team": "Washington Wizards",
    "from": "Out",
    "to": "Day-To-Day"
   }
