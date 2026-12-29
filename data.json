@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:39:23.301665Z",
+ "updated": "2026-12-29T17:02:09.208931Z",
  "finished": [
   {
    "date": "2026-12-29T03:30Z",
@@ -394,9 +394,9 @@
    "awayName": "Houston Rockets",
    "hs": 0,
    "as": 0,
-   "pHome": 29.7,
+   "pHome": 33.6,
    "why": [
-    "Stephen Curry (Out, GS)",
+    "Stephen Curry (Day-To-Day, GS)",
     "Back-to-back: HOU"
    ]
   },
@@ -1116,11 +1116,18 @@
    "date": "2026-12-20T22:08Z"
   },
   {
+   "player": "Zach Collins",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "note": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
+   "date": "2026-12-29T16:21Z"
+  },
+  {
    "player": "Nic Claxton",
    "team": "Chicago Bulls",
    "status": "Day-To-Day",
-   "note": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks.",
-   "date": "2026-12-28T20:13Z"
+   "note": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
+   "date": "2026-12-29T16:19Z"
   },
   {
    "player": "Jalen Smith",
@@ -1182,8 +1189,8 @@
    "player": "Derrick Jones Jr.",
    "team": "Denver Nuggets",
    "status": "Day-To-Day",
-   "note": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports.",
-   "date": "2026-12-29T04:42Z"
+   "note": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",
+   "date": "2026-12-29T15:42Z"
   },
   {
    "player": "Rui Hachimura",
@@ -1242,25 +1249,32 @@
    "date": "2026-12-26T22:11Z"
   },
   {
-   "player": "Will Richard",
+   "player": "Draymond Green",
    "team": "Golden State Warriors",
-   "status": "Out",
-   "note": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
-   "date": "2026-12-29T03:54Z"
+   "status": "Day-To-Day",
+   "note": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
+   "date": "2026-12-29T15:24Z"
+  },
+  {
+   "player": "Al Horford",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "note": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
+   "date": "2026-12-29T15:23Z"
   },
   {
    "player": "Stephen Curry",
    "team": "Golden State Warriors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
-   "date": "2026-12-29T00:40Z"
+   "date": "2026-12-29T15:23Z"
   },
   {
-   "player": "Draymond Green",
+   "player": "Will Richard",
    "team": "Golden State Warriors",
-   "status": "Out",
-   "note": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports.",
-   "date": "2026-12-28T04:58Z"
+   "status": "Day-To-Day",
+   "note": "Richard won't return to Monday's game against the Suns due to lower back soreness.",
+   "date": "2026-12-29T15:08Z"
   },
   {
    "player": "De'Anthony Melton",
@@ -1268,13 +1282,6 @@
    "status": "Out",
    "note": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports.",
    "date": "2026-12-28T04:40Z"
-  },
-  {
-   "player": "Al Horford",
-   "team": "Golden State Warriors",
-   "status": "Out",
-   "note": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports.",
-   "date": "2026-12-28T04:38Z"
   },
   {
    "player": "Moses Moody",
@@ -1452,6 +1459,13 @@
    "date": "2026-11-30T19:18Z"
   },
   {
+   "player": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "status": "Day-To-Day",
+   "note": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
+   "date": "2026-12-29T15:28Z"
+  },
+  {
    "player": "Jonathan Kuminga",
    "team": "Minnesota Timberwolves",
    "status": "Out",
@@ -1464,13 +1478,6 @@
    "status": "Out",
    "note": "Beringer (knee) has been ruled out for Monday's game at Denver.",
    "date": "2026-12-28T20:14Z"
-  },
-  {
-   "player": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "note": "Clark (hamstring) has been ruled out for Monday's game at Denver.",
-   "date": "2026-12-28T20:11Z"
   },
   {
    "player": "Terrence Shannon Jr.",
@@ -1825,58 +1832,40 @@
  ],
  "changes": [
   {
-   "player": "Coby White",
-   "team": "Charlotte Hornets",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Tobi Lawal",
-   "team": "Dallas Mavericks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Derrick Jones Jr.",
-   "team": "Denver Nuggets",
+   "player": "Zach Collins",
+   "team": "Chicago Bulls",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Rui Hachimura",
-   "team": "Denver Nuggets",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "player": "Draymond Green",
+   "team": "Golden State Warriors",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Al Horford",
+   "team": "Golden State Warriors",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Stephen Curry",
+   "team": "Golden State Warriors",
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
    "player": "Will Richard",
    "team": "Golden State Warriors",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Jarace Walker",
-   "team": "Indiana Pacers",
-   "from": "nuovo",
+   "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Cameron Carr",
-   "team": "Los Angeles Lakers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Joel Embiid",
-   "team": "Philadelphia 76ers",
-   "from": "nuovo",
+   "player": "Jaylen Clark",
+   "team": "Minnesota Timberwolves",
+   "from": "Out",
    "to": "Day-To-Day"
-  },
-  {
-   "player": "Leaky Black",
-   "team": "Sacramento Kings",
-   "from": "Day-To-Day",
-   "to": "Out"
   }
  ]
 }
