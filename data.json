@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:55:54.430288Z",
+ "updated": "2026-12-30T21:09:06.186000Z",
  "finished": [
   {
    "date": "2026-12-30T03:30Z",
@@ -224,10 +224,10 @@
    "awayName": "Washington Wizards",
    "hs": 0,
    "as": 0,
-   "pHome": 58.2,
+   "pHome": 60.7,
    "why": [
     "Immanuel Quickley (Day-To-Day, TOR)",
-    "Kyshawn George (Day-To-Day, WSH)"
+    "Kyshawn George (Out, WSH)"
    ]
   },
   {
@@ -253,10 +253,9 @@
    "awayName": "Philadelphia 76ers",
    "hs": 0,
    "as": 0,
-   "pHome": 46.0,
+   "pHome": 44.0,
    "why": [
-    "Back-to-back: PHI",
-    "Jaylen Brown (Day-To-Day, PHI)"
+    "Back-to-back: PHI"
    ]
   },
   {
@@ -408,9 +407,9 @@
    "awayName": "San Antonio Spurs",
    "hs": 0,
    "as": 0,
-   "pHome": 17.5,
+   "pHome": 16.0,
    "why": [
-    "Kyshawn George (Day-To-Day, WSH)",
+    "Kyshawn George (Out, WSH)",
     "Back-to-back: SA"
    ]
   },
@@ -452,10 +451,9 @@
    "awayName": "Philadelphia 76ers",
    "hs": 0,
    "as": 0,
-   "pHome": 10.9,
+   "pHome": 10.2,
    "why": [
-    "Back-to-back: MIL",
-    "Jaylen Brown (Day-To-Day, PHI)"
+    "Back-to-back: MIL"
    ]
   },
   {
@@ -467,8 +465,10 @@
    "awayName": "Dallas Mavericks",
    "hs": 0,
    "as": 0,
-   "pHome": 54.9,
-   "why": []
+   "pHome": 59.9,
+   "why": [
+    "Cooper Flagg (Day-To-Day, DAL)"
+   ]
   }
  ],
  "defense": [
@@ -1075,9 +1075,9 @@
   {
    "player": "Devin Carter",
    "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "note": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
-   "date": "2026-12-29T21:46Z"
+   "status": "Out",
+   "note": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports.",
+   "date": "2026-12-30T18:08Z"
   },
   {
    "player": "Nolan Traore",
@@ -1101,6 +1101,20 @@
    "date": "2026-12-29T19:29Z"
   },
   {
+   "player": "Zach Collins",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "note": "Collins (illness) is probable for Wednesday's game against the Celtics.",
+   "date": "2026-12-30T18:47Z"
+  },
+  {
+   "player": "Nic Claxton",
+   "team": "Chicago Bulls",
+   "status": "Day-To-Day",
+   "note": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics.",
+   "date": "2026-12-30T18:36Z"
+  },
+  {
    "player": "Jalen Smith",
    "team": "Chicago Bulls",
    "status": "Out",
@@ -1120,6 +1134,20 @@
    "status": "Out",
    "note": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
    "date": "2026-12-14T22:05Z"
+  },
+  {
+   "player": "Dereck Lively II",
+   "team": "Dallas Mavericks",
+   "status": "Out",
+   "note": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday.",
+   "date": "2026-12-30T17:41Z"
+  },
+  {
+   "player": "Cooper Flagg",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami.",
+   "date": "2026-12-30T15:16Z"
   },
   {
    "player": "Tobi Lawal",
@@ -1143,13 +1171,6 @@
    "date": "2026-12-28T22:51Z"
   },
   {
-   "player": "Dereck Lively II",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday.",
-   "date": "2026-12-28T16:06Z"
-  },
-  {
    "player": "Jett Howard",
    "team": "Dallas Mavericks",
    "status": "Out",
@@ -1157,18 +1178,18 @@
    "date": "2026-12-23T21:07Z"
   },
   {
-   "player": "Derrick Jones Jr.",
-   "team": "Denver Nuggets",
-   "status": "Day-To-Day",
-   "note": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes.",
-   "date": "2026-12-29T15:42Z"
-  },
-  {
    "player": "Rui Hachimura",
    "team": "Denver Nuggets",
    "status": "Out",
-   "note": "Hachimura (illness) is out for Monday's matchup with Minnesota.",
-   "date": "2026-12-29T02:05Z"
+   "note": "Hachimura (illness) is out for Thursday's game against Minnesota, per Harrison Wind of TheDNVR.com.",
+   "date": "2026-12-30T20:30Z"
+  },
+  {
+   "player": "Derrick Jones Jr.",
+   "team": "Denver Nuggets",
+   "status": "Out",
+   "note": "Jones (right adductor strain) is out for Thursday's game against Minnesota, per Brendan Vogt of TheDNVR.com.",
+   "date": "2026-12-30T19:45Z"
   },
   {
    "player": "Trevon Brazile",
@@ -1183,6 +1204,13 @@
    "status": "Out",
    "note": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
    "date": "2026-12-28T20:11Z"
+  },
+  {
+   "player": "Ugonna Onyenso",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "note": "Onyenso agreed to a two-way contract with the Pistons on Thursday.",
+   "date": "2026-12-30T15:38Z"
   },
   {
    "player": "Tolu Smith",
@@ -1220,6 +1248,13 @@
    "date": "2026-12-26T22:11Z"
   },
   {
+   "player": "Gary Payton II",
+   "team": "Golden State Warriors",
+   "status": "Day-To-Day",
+   "note": "Payton (knee) is questionable for Wednesday's game against Houston.",
+   "date": "2026-12-30T20:34Z"
+  },
+  {
    "player": "Will Richard",
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
@@ -1253,6 +1288,13 @@
    "status": "Out",
    "note": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks.",
    "date": "2026-12-11T01:02Z"
+  },
+  {
+   "player": "Julian Phillips",
+   "team": "Houston Rockets",
+   "status": "Day-To-Day",
+   "note": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
+   "date": "2026-12-30T16:59Z"
   },
   {
    "player": "Tari Eason",
@@ -1313,9 +1355,9 @@
   {
    "player": "Kris Murray",
    "team": "Memphis Grizzlies",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Murray (back) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-30T00:14Z"
+   "date": "2026-12-30T15:04Z"
   },
   {
    "player": "Quinten Post",
@@ -1432,16 +1474,16 @@
   {
    "player": "Saddiq Bey",
    "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
-   "date": "2026-12-29T21:34Z"
+   "status": "Out",
+   "note": "Bey (illness) has been ruled out for Wednesday's game against Detroit.",
+   "date": "2026-12-30T17:12Z"
   },
   {
-   "player": "Landry Shamet",
-   "team": "New York Knicks",
+   "player": "Michael Porter Jr.",
+   "team": "New Orleans Pelicans",
    "status": "Day-To-Day",
-   "note": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz.",
-   "date": "2026-12-29T22:38Z"
+   "note": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
+   "date": "2026-12-30T17:06Z"
   },
   {
    "player": "Miles McBride",
@@ -1507,6 +1549,13 @@
    "date": "2026-10-31T01:02Z"
   },
   {
+   "player": "Noah Penda",
+   "team": "Orlando Magic",
+   "status": "Out",
+   "note": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday.",
+   "date": "2026-12-30T15:26Z"
+  },
+  {
    "player": "Jonathan Isaac",
    "team": "Orlando Magic",
    "status": "Out",
@@ -1535,13 +1584,6 @@
    "date": "2026-12-20T20:01Z"
   },
   {
-   "player": "Noah Penda",
-   "team": "Orlando Magic",
-   "status": "Out",
-   "note": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
-   "date": "2026-12-15T22:37Z"
-  },
-  {
    "player": "Izaiyah Nelson",
    "team": "Orlando Magic",
    "status": "Out",
@@ -1549,11 +1591,18 @@
    "date": "2026-12-11T04:48Z"
   },
   {
-   "player": "Jaylen Brown",
+   "player": "Joel Embiid",
    "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com.",
-   "date": "2026-12-30T05:58Z"
+   "status": "Out",
+   "note": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+   "date": "2026-12-30T20:06Z"
+  },
+  {
+   "player": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "status": "Out",
+   "note": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+   "date": "2026-12-30T20:04Z"
   },
   {
    "player": "Ariel Hukporti",
@@ -1582,6 +1631,13 @@
    "status": "Out",
    "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11T16:03Z"
+  },
+  {
+   "player": "Chris Youngblood",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "note": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz.",
+   "date": "2026-12-30T16:26Z"
   },
   {
    "player": "Vit Krejci",
@@ -1689,6 +1745,13 @@
    "date": "2026-12-17T19:26Z"
   },
   {
+   "player": "Jaxson Hayes",
+   "team": "Utah Jazz",
+   "status": "Day-To-Day",
+   "note": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
+   "date": "2026-12-30T18:33Z"
+  },
+  {
    "player": "Jusuf Nurkic",
    "team": "Utah Jazz",
    "status": "Out",
@@ -1710,18 +1773,32 @@
    "date": "2026-12-26T20:06Z"
   },
   {
-   "player": "Kyshawn George",
+   "player": "Draymond Green",
    "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "note": "George (groin) is questionable for Wednesday's game against Toronto.",
-   "date": "2026-12-29T22:08Z"
+   "status": "Out",
+   "note": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
+   "date": "2026-12-30T19:12Z"
   },
   {
    "player": "Will Riley",
    "team": "Washington Wizards",
+   "status": "Out",
+   "note": "Riley (migraine) has been ruled out for Wednesday's game at Toronto.",
+   "date": "2026-12-30T17:53Z"
+  },
+  {
+   "player": "Kyshawn George",
+   "team": "Washington Wizards",
+   "status": "Out",
+   "note": "George (groin) has been ruled out for Wednesday's game against Toronto.",
+   "date": "2026-12-30T17:50Z"
+  },
+  {
+   "player": "Felix Okpara",
+   "team": "Washington Wizards",
    "status": "Day-To-Day",
-   "note": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
-   "date": "2026-12-29T22:06Z"
+   "note": "Okpara (illness) is available for Friday's game against Toronto.",
+   "date": "2026-12-30T16:00Z"
   },
   {
    "player": "Kristaps Porzingis",
@@ -1736,13 +1813,6 @@
    "status": "Out",
    "note": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com.",
    "date": "2026-12-29T18:35Z"
-  },
-  {
-   "player": "Draymond Green",
-   "team": "Washington Wizards",
-   "status": "Day-To-Day",
-   "note": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN.",
-   "date": "2026-12-29T18:30Z"
   },
   {
    "player": "Tristan Vukcevic",
@@ -1768,21 +1838,117 @@
  ],
  "changes": [
   {
-   "player": "Tari Eason",
+   "player": "Devin Carter",
+   "team": "Boston Celtics",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Zach Collins",
+   "team": "Chicago Bulls",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Nic Claxton",
+   "team": "Chicago Bulls",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Cooper Flagg",
+   "team": "Dallas Mavericks",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Derrick Jones Jr.",
+   "team": "Denver Nuggets",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Ugonna Onyenso",
+   "team": "Detroit Pistons",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Gary Payton II",
+   "team": "Golden State Warriors",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Julian Phillips",
    "team": "Houston Rockets",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Kris Murray",
+   "team": "Memphis Grizzlies",
    "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Cameron Carr",
-   "team": "Los Angeles Lakers",
-   "from": "Out",
+   "player": "Saddiq Bey",
+   "team": "New Orleans Pelicans",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Michael Porter Jr.",
+   "team": "New Orleans Pelicans",
+   "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Jaylen Brown",
+   "player": "Joel Embiid",
    "team": "Philadelphia 76ers",
-   "from": "Out",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "LeBron James",
+   "team": "Philadelphia 76ers",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Chris Youngblood",
+   "team": "Portland Trail Blazers",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jaxson Hayes",
+   "team": "Utah Jazz",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Draymond Green",
+   "team": "Washington Wizards",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Will Riley",
+   "team": "Washington Wizards",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Kyshawn George",
+   "team": "Washington Wizards",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Felix Okpara",
+   "team": "Washington Wizards",
+   "from": "nuovo",
    "to": "Day-To-Day"
   }
  ]
