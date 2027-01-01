@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:06:42.823585Z",
+ "updated": "2027-01-01T17:13:51.072386Z",
  "finished": [
   {
    "date": "2027-01-01T02:00Z",
@@ -1150,6 +1150,13 @@
    "date": "2026-12-27T00:30Z"
   },
   {
+   "player": "Ernest Udeh Jr.",
+   "team": "Cleveland Cavaliers",
+   "status": "Day-To-Day",
+   "note": "",
+   "date": "2027-01-01T15:43Z"
+  },
+  {
    "player": "Jaylon Tyson",
    "team": "Cleveland Cavaliers",
    "status": "Out",
@@ -1287,13 +1294,6 @@
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
    "note": "Payton (knee) is out for Wednesday's game against the Rockets.",
-   "date": "2026-12-31T05:43Z"
-  },
-  {
-   "player": "Anthony Davis",
-   "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "note": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports.",
    "date": "2026-12-31T05:43Z"
   },
   {
@@ -1929,134 +1929,8 @@
  ],
  "changes": [
   {
-   "player": "Jock Landale",
-   "team": "Atlanta Hawks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Mitchell Robinson",
-   "team": "Boston Celtics",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jayson Tatum",
-   "team": "Boston Celtics",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Grant Williams",
-   "team": "Charlotte Hornets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Caleb Martin",
-   "team": "Dallas Mavericks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Daniel Gafford",
-   "team": "Dallas Mavericks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Derrick Jones Jr.",
-   "team": "Denver Nuggets",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Brandin Podziemski",
-   "team": "Golden State Warriors",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Baba Miller",
-   "team": "LA Clippers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Walker Kessler",
-   "team": "Los Angeles Lakers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Ryan Rollins",
-   "team": "Milwaukee Bucks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Zion Williamson",
-   "team": "New Orleans Pelicans",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "New York Knicks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Landry Shamet",
-   "team": "New York Knicks",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Kentavious Caldwell-Pope",
-   "team": "Philadelphia 76ers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Dejounte Murray",
-   "team": "Phoenix Suns",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "De'Andre Hunter",
-   "team": "Sacramento Kings",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jakob Poeltl",
-   "team": "Toronto Raptors",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Ace Bailey",
-   "team": "Utah Jazz",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Jaxson Hayes",
-   "team": "Utah Jazz",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Alex Sarr",
-   "team": "Washington Wizards",
+   "player": "Ernest Udeh Jr.",
+   "team": "Cleveland Cavaliers",
    "from": "nuovo",
    "to": "Day-To-Day"
   }
