@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:36:51.397792Z",
+ "updated": "2027-01-02T13:20:07.957191Z",
  "finished": [
   {
    "date": "2027-01-02T02:30Z",
@@ -339,8 +339,8 @@
    "why": [
     "Ja Morant (Day-To-Day, POR)",
     "Back-to-back: BOS",
-    "Jayson Tatum (Day-To-Day, BOS)",
-    "Paul George (Day-To-Day, BOS)"
+    "Paul George (Day-To-Day, BOS)",
+    "Jayson Tatum (Day-To-Day, BOS)"
    ]
   },
   {
@@ -1081,6 +1081,13 @@
    "date": "2026-09-21T19:50Z"
   },
   {
+   "player": "Paul George",
+   "team": "Boston Celtics",
+   "status": "Day-To-Day",
+   "note": "George stated his arm feels \"fine\" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports.",
+   "date": "2027-01-02T06:01Z"
+  },
+  {
    "player": "Jayson Tatum",
    "team": "Boston Celtics",
    "status": "Day-To-Day",
@@ -1100,13 +1107,6 @@
    "status": "Day-To-Day",
    "note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
    "date": "2027-01-02T05:25Z"
-  },
-  {
-   "player": "Paul George",
-   "team": "Boston Celtics",
-   "status": "Day-To-Day",
-   "note": "George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes.",
-   "date": "2027-01-02T05:03Z"
   },
   {
    "player": "Nolan Traore",
@@ -1963,108 +1963,5 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": [
-  {
-   "player": "Jayson Tatum",
-   "team": "Boston Celtics",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Mitchell Robinson",
-   "team": "Boston Celtics",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Devin Carter",
-   "team": "Boston Celtics",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Paul George",
-   "team": "Boston Celtics",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Kris Dunn",
-   "team": "Denver Nuggets",
-   "from": "nuovo",
-   "to": "Suspension"
-  },
-  {
-   "player": "Paul Reed",
-   "team": "Detroit Pistons",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Gary Payton II",
-   "team": "Golden State Warriors",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Baba Miller",
-   "team": "LA Clippers",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jalen Pickett",
-   "team": "LA Clippers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "New York Knicks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Ja Morant",
-   "team": "Portland Trail Blazers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Julian Champagnie",
-   "team": "San Antonio Spurs",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Stephon Castle",
-   "team": "San Antonio Spurs",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jakob Poeltl",
-   "team": "Toronto Raptors",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jaxson Hayes",
-   "team": "Utah Jazz",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Ace Bailey",
-   "team": "Utah Jazz",
-   "from": "Out",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Will Riley",
-   "team": "Washington Wizards",
-   "from": "Out",
-   "to": "Day-To-Day"
-  }
- ]
+ "changes": []
 }
