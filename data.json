@@ -1,6 +1,66 @@
 {
- "updated": "2027-01-01T23:25:47.402161Z",
+ "updated": "2027-01-02T05:36:51.397792Z",
  "finished": [
+  {
+   "date": "2027-01-02T02:30Z",
+   "state": "post",
+   "home": "UTAH",
+   "away": "BOS",
+   "homeName": "Utah Jazz",
+   "awayName": "Boston Celtics",
+   "hs": 107,
+   "as": 121
+  },
+  {
+   "date": "2027-01-02T01:30Z",
+   "state": "post",
+   "home": "HOU",
+   "away": "DAL",
+   "homeName": "Houston Rockets",
+   "awayName": "Dallas Mavericks",
+   "hs": 104,
+   "as": 114
+  },
+  {
+   "date": "2027-01-02T01:00Z",
+   "state": "post",
+   "home": "MIL",
+   "away": "PHI",
+   "homeName": "Milwaukee Bucks",
+   "awayName": "Philadelphia 76ers",
+   "hs": 101,
+   "as": 113
+  },
+  {
+   "date": "2027-01-02T00:30Z",
+   "state": "post",
+   "home": "TOR",
+   "away": "LAC",
+   "homeName": "Toronto Raptors",
+   "awayName": "LA Clippers",
+   "hs": 130,
+   "as": 95
+  },
+  {
+   "date": "2027-01-02T00:30Z",
+   "state": "post",
+   "home": "DET",
+   "away": "ORL",
+   "homeName": "Detroit Pistons",
+   "awayName": "Orlando Magic",
+   "hs": 119,
+   "as": 104
+  },
+  {
+   "date": "2027-01-01T22:00Z",
+   "state": "post",
+   "home": "WSH",
+   "away": "SA",
+   "homeName": "Washington Wizards",
+   "awayName": "San Antonio Spurs",
+   "hs": 101,
+   "as": 120
+  },
   {
    "date": "2027-01-01T02:00Z",
    "state": "post",
@@ -140,155 +200,9 @@
    "awayName": "Washington Wizards",
    "hs": 113,
    "as": 100
-  },
-  {
-   "date": "2026-12-31T00:00Z",
-   "state": "post",
-   "home": "DET",
-   "away": "NO",
-   "homeName": "Detroit Pistons",
-   "awayName": "New Orleans Pelicans",
-   "hs": 115,
-   "as": 97
-  },
-  {
-   "date": "2026-12-30T03:30Z",
-   "state": "post",
-   "home": "LAL",
-   "away": "HOU",
-   "homeName": "Los Angeles Lakers",
-   "awayName": "Houston Rockets",
-   "hs": 131,
-   "as": 113
-  },
-  {
-   "date": "2026-12-30T03:00Z",
-   "state": "post",
-   "home": "SAC",
-   "away": "PHI",
-   "homeName": "Sacramento Kings",
-   "awayName": "Philadelphia 76ers",
-   "hs": 85,
-   "as": 128
-  },
-  {
-   "date": "2026-12-30T03:00Z",
-   "state": "post",
-   "home": "POR",
-   "away": "BKN",
-   "homeName": "Portland Trail Blazers",
-   "awayName": "Brooklyn Nets",
-   "hs": 132,
-   "as": 118
-  },
-  {
-   "date": "2026-12-30T01:00Z",
-   "state": "post",
-   "home": "OKC",
-   "away": "MIL",
-   "homeName": "Oklahoma City Thunder",
-   "awayName": "Milwaukee Bucks",
-   "hs": 116,
-   "as": 104
-  },
-  {
-   "date": "2026-12-30T01:00Z",
-   "state": "post",
-   "home": "MEM",
-   "away": "SA",
-   "homeName": "Memphis Grizzlies",
-   "awayName": "San Antonio Spurs",
-   "hs": 104,
-   "as": 123
   }
  ],
  "upcoming": [
-  {
-   "date": "2027-01-01T22:00Z",
-   "state": "in",
-   "home": "WSH",
-   "away": "SA",
-   "homeName": "Washington Wizards",
-   "awayName": "San Antonio Spurs",
-   "hs": 53,
-   "as": 72,
-   "pHome": 15.2,
-   "why": [
-    "Kyshawn George (Out, WSH)",
-    "Back-to-back: SA"
-   ]
-  },
-  {
-   "date": "2027-01-02T00:30Z",
-   "state": "pre",
-   "home": "DET",
-   "away": "ORL",
-   "homeName": "Detroit Pistons",
-   "awayName": "Orlando Magic",
-   "hs": 0,
-   "as": 0,
-   "pHome": 68.0,
-   "why": [
-    "Back-to-back: ORL"
-   ]
-  },
-  {
-   "date": "2027-01-02T00:30Z",
-   "state": "pre",
-   "home": "TOR",
-   "away": "LAC",
-   "homeName": "Toronto Raptors",
-   "awayName": "LA Clippers",
-   "hs": 0,
-   "as": 0,
-   "pHome": 80.8,
-   "why": [
-    "Back-to-back: LAC"
-   ]
-  },
-  {
-   "date": "2027-01-02T01:00Z",
-   "state": "pre",
-   "home": "MIL",
-   "away": "PHI",
-   "homeName": "Milwaukee Bucks",
-   "awayName": "Philadelphia 76ers",
-   "hs": 0,
-   "as": 0,
-   "pHome": 10.5,
-   "why": [
-    "Back-to-back: MIL"
-   ]
-  },
-  {
-   "date": "2027-01-02T01:30Z",
-   "state": "pre",
-   "home": "HOU",
-   "away": "DAL",
-   "homeName": "Houston Rockets",
-   "awayName": "Dallas Mavericks",
-   "hs": 0,
-   "as": 0,
-   "pHome": 55.1,
-   "why": [
-    "Cooper Flagg (Day-To-Day, DAL)"
-   ]
-  },
-  {
-   "date": "2027-01-02T02:30Z",
-   "state": "pre",
-   "home": "UTAH",
-   "away": "BOS",
-   "homeName": "Utah Jazz",
-   "awayName": "Boston Celtics",
-   "hs": 0,
-   "as": 0,
-   "pHome": 19.3,
-   "why": [
-    "Ace Bailey (Out, UTAH)",
-    "Jayson Tatum (Out, BOS)"
-   ]
-  },
   {
    "date": "2027-01-02T18:00Z",
    "state": "pre",
@@ -310,8 +224,10 @@
    "awayName": "New York Knicks",
    "hs": 0,
    "as": 0,
-   "pHome": 73.8,
-   "why": []
+   "pHome": 74.5,
+   "why": [
+    "OG Anunoby (Day-To-Day, NY)"
+   ]
   },
   {
    "date": "2027-01-03T00:00Z",
@@ -334,7 +250,7 @@
    "awayName": "Miami Heat",
    "hs": 0,
    "as": 0,
-   "pHome": 35.3,
+   "pHome": 35.1,
    "why": [
     "Zion Williamson (Day-To-Day, NO)"
    ]
@@ -348,7 +264,7 @@
    "awayName": "Dallas Mavericks",
    "hs": 0,
    "as": 0,
-   "pHome": 58.8,
+   "pHome": 58.5,
    "why": [
     "Back-to-back: DAL",
     "Cooper Flagg (Day-To-Day, DAL)"
@@ -375,10 +291,10 @@
    "awayName": "Utah Jazz",
    "hs": 0,
    "as": 0,
-   "pHome": 87.8,
+   "pHome": 88.2,
    "why": [
     "Back-to-back: UTAH",
-    "Ace Bailey (Out, UTAH)"
+    "Ace Bailey (Day-To-Day, UTAH)"
    ]
   },
   {
@@ -390,10 +306,10 @@
    "awayName": "Brooklyn Nets",
    "hs": 0,
    "as": 0,
-   "pHome": 58.3,
+   "pHome": 58.2,
    "why": [
-    "Brandin Podziemski (Out, GS)",
-    "Stephen Curry (Day-To-Day, GS)"
+    "Stephen Curry (Day-To-Day, GS)",
+    "Brandin Podziemski (Out, GS)"
    ]
   },
   {
@@ -405,8 +321,10 @@
    "awayName": "Sacramento Kings",
    "hs": 0,
    "as": 0,
-   "pHome": 90.1,
-   "why": []
+   "pHome": 90.5,
+   "why": [
+    "De'Andre Hunter (Day-To-Day, SAC)"
+   ]
   },
   {
    "date": "2027-01-03T03:00Z",
@@ -417,10 +335,12 @@
    "awayName": "Boston Celtics",
    "hs": 0,
    "as": 0,
-   "pHome": 44.4,
+   "pHome": 35.9,
    "why": [
+    "Ja Morant (Day-To-Day, POR)",
     "Back-to-back: BOS",
-    "Jayson Tatum (Out, BOS)"
+    "Jayson Tatum (Day-To-Day, BOS)",
+    "Paul George (Day-To-Day, BOS)"
    ]
   },
   {
@@ -432,7 +352,7 @@
    "awayName": "Detroit Pistons",
    "hs": 0,
    "as": 0,
-   "pHome": 55.7,
+   "pHome": 53.9,
    "why": [
     "Back-to-back: DEN"
    ]
@@ -446,7 +366,7 @@
    "awayName": "Charlotte Hornets",
    "hs": 0,
    "as": 0,
-   "pHome": 27.9,
+   "pHome": 27.3,
    "why": [
     "Back-to-back: CHA"
    ]
@@ -460,7 +380,7 @@
    "awayName": "Memphis Grizzlies",
    "hs": 0,
    "as": 0,
-   "pHome": 48.1,
+   "pHome": 46.8,
    "why": []
   },
   {
@@ -472,119 +392,197 @@
    "awayName": "Los Angeles Lakers",
    "hs": 0,
    "as": 0,
-   "pHome": 34.4,
+   "pHome": 41.5,
    "why": [
     "Back-to-back: LAL"
    ]
+  },
+  {
+   "date": "2027-01-04T00:00Z",
+   "state": "pre",
+   "home": "WSH",
+   "away": "LAC",
+   "homeName": "Washington Wizards",
+   "awayName": "LA Clippers",
+   "hs": 0,
+   "as": 0,
+   "pHome": 73.8,
+   "why": []
+  },
+  {
+   "date": "2027-01-04T00:00Z",
+   "state": "pre",
+   "home": "HOU",
+   "away": "CLE",
+   "homeName": "Houston Rockets",
+   "awayName": "Cleveland Cavaliers",
+   "hs": 0,
+   "as": 0,
+   "pHome": 63.1,
+   "why": []
+  },
+  {
+   "date": "2027-01-04T00:00Z",
+   "state": "pre",
+   "home": "MIN",
+   "away": "SA",
+   "homeName": "Minnesota Timberwolves",
+   "awayName": "San Antonio Spurs",
+   "hs": 0,
+   "as": 0,
+   "pHome": 23.0,
+   "why": [
+    "Back-to-back: MIN"
+   ]
+  },
+  {
+   "date": "2027-01-04T01:00Z",
+   "state": "pre",
+   "home": "OKC",
+   "away": "SAC",
+   "homeName": "Oklahoma City Thunder",
+   "awayName": "Sacramento Kings",
+   "hs": 0,
+   "as": 0,
+   "pHome": 91.9,
+   "why": [
+    "Back-to-back: OKC",
+    "Back-to-back: SAC",
+    "De'Andre Hunter (Day-To-Day, SAC)"
+   ]
+  },
+  {
+   "date": "2027-01-05T00:00Z",
+   "state": "pre",
+   "home": "IND",
+   "away": "CHI",
+   "homeName": "Indiana Pacers",
+   "awayName": "Chicago Bulls",
+   "hs": 0,
+   "as": 0,
+   "pHome": 59.3,
+   "why": []
+  },
+  {
+   "date": "2027-01-05T00:00Z",
+   "state": "pre",
+   "home": "PHI",
+   "away": "ATL",
+   "homeName": "Philadelphia 76ers",
+   "awayName": "Atlanta Hawks",
+   "hs": 0,
+   "as": 0,
+   "pHome": 71.1,
+   "why": []
   }
  ],
  "defense": [
   {
    "team": "SA",
-   "allowed": 98.0,
+   "allowed": 96.8,
    "games": 8,
    "rank": 1
   },
   {
    "team": "ORL",
-   "allowed": 102.0,
+   "allowed": 104.8,
    "games": 8,
    "rank": 2
   },
   {
-   "team": "BKN",
-   "allowed": 106.8,
-   "games": 8,
+   "team": "BOS",
+   "allowed": 105.2,
+   "games": 6,
    "rank": 3
+  },
+  {
+   "team": "MEM",
+   "allowed": 105.3,
+   "games": 6,
+   "rank": 4
+  },
+  {
+   "team": "TOR",
+   "allowed": 105.7,
+   "games": 7,
+   "rank": 5
   },
   {
    "team": "DEN",
    "allowed": 107.0,
    "games": 7,
-   "rank": 4
-  },
-  {
-   "team": "CHA",
-   "allowed": 107.8,
-   "games": 8,
-   "rank": 5
-  },
-  {
-   "team": "TOR",
-   "allowed": 108.1,
-   "games": 7,
    "rank": 6
   },
   {
-   "team": "BOS",
-   "allowed": 108.8,
-   "games": 6,
+   "team": "CHA",
+   "allowed": 107.6,
+   "games": 7,
    "rank": 7
   },
   {
-   "team": "DAL",
-   "allowed": 108.8,
-   "games": 5,
+   "team": "BKN",
+   "allowed": 107.6,
+   "games": 7,
    "rank": 8
   },
   {
-   "team": "MEM",
-   "allowed": 109.0,
-   "games": 7,
+   "team": "DAL",
+   "allowed": 108.0,
+   "games": 6,
    "rank": 9
   },
   {
-   "team": "PHX",
-   "allowed": 109.5,
-   "games": 8,
+   "team": "OKC",
+   "allowed": 108.1,
+   "games": 7,
    "rank": 10
   },
   {
-   "team": "OKC",
-   "allowed": 109.8,
-   "games": 8,
+   "team": "PHI",
+   "allowed": 108.7,
+   "games": 7,
    "rank": 11
   },
   {
-   "team": "PHI",
-   "allowed": 110.0,
-   "games": 6,
+   "team": "PHX",
+   "allowed": 109.0,
+   "games": 7,
    "rank": 12
   },
   {
-   "team": "NY",
-   "allowed": 110.4,
+   "team": "DET",
+   "allowed": 109.7,
    "games": 7,
    "rank": 13
   },
   {
-   "team": "DET",
-   "allowed": 110.4,
-   "games": 7,
+   "team": "MIN",
+   "allowed": 109.7,
+   "games": 6,
    "rank": 14
   },
   {
-   "team": "HOU",
+   "team": "NO",
+   "allowed": 110.1,
+   "games": 7,
+   "rank": 15
+  },
+  {
+   "team": "NY",
    "allowed": 110.8,
    "games": 6,
-   "rank": 15
+   "rank": 16
   },
   {
    "team": "ATL",
    "allowed": 111.1,
    "games": 7,
-   "rank": 16
-  },
-  {
-   "team": "GS",
-   "allowed": 111.6,
-   "games": 8,
    "rank": 17
   },
   {
-   "team": "NO",
-   "allowed": 111.8,
-   "games": 8,
+   "team": "GS",
+   "allowed": 111.1,
+   "games": 7,
    "rank": 18
   },
   {
@@ -594,27 +592,27 @@
    "rank": 19
   },
   {
-   "team": "WSH",
-   "allowed": 112.3,
-   "games": 7,
+   "team": "HOU",
+   "allowed": 112.5,
+   "games": 6,
    "rank": 20
   },
   {
-   "team": "MIN",
-   "allowed": 112.7,
+   "team": "LAL",
+   "allowed": 113.4,
    "games": 7,
    "rank": 21
   },
   {
-   "team": "LAL",
-   "allowed": 113.8,
-   "games": 8,
+   "team": "WSH",
+   "allowed": 114.4,
+   "games": 7,
    "rank": 22
   },
   {
    "team": "CLE",
-   "allowed": 115.1,
-   "games": 7,
+   "allowed": 114.7,
+   "games": 6,
    "rank": 23
   },
   {
@@ -625,38 +623,38 @@
   },
   {
    "team": "MIL",
-   "allowed": 116.3,
+   "allowed": 115.4,
    "games": 7,
    "rank": 25
   },
   {
-   "team": "CHI",
-   "allowed": 116.4,
-   "games": 7,
+   "team": "UTAH",
+   "allowed": 117.3,
+   "games": 6,
    "rank": 26
   },
   {
-   "team": "MIA",
-   "allowed": 120.9,
-   "games": 8,
+   "team": "CHI",
+   "allowed": 118.0,
+   "games": 6,
    "rank": 27
   },
   {
-   "team": "UTAH",
-   "allowed": 121.2,
-   "games": 6,
+   "team": "MIA",
+   "allowed": 123.0,
+   "games": 7,
    "rank": 28
   },
   {
    "team": "LAC",
-   "allowed": 122.5,
+   "allowed": 124.1,
    "games": 8,
    "rank": 29
   },
   {
    "team": "SAC",
-   "allowed": 123.3,
-   "games": 7,
+   "allowed": 125.2,
+   "games": 6,
    "rank": 30
   }
  ],
@@ -674,10 +672,10 @@
     39
    ],
    "next": {
-    "team": "HOU",
-    "date": "2027-01-02T01:30Z",
-    "rank": 15,
-    "allowed": 110.8,
+    "team": "ATL",
+    "date": "2027-01-03T00:30Z",
+    "rank": 17,
+    "allowed": 111.1,
     "home": false
    }
   },
@@ -696,18 +694,17 @@
    "next": {
     "team": "UTAH",
     "date": "2027-01-03T01:00Z",
-    "rank": 28,
-    "allowed": 121.2,
+    "rank": 26,
+    "allowed": 117.3,
     "home": true
    }
   },
   {
    "player": "Luka Doncic",
    "team": "LAL",
-   "avg": 36.2,
-   "games": 5,
+   "avg": 34.8,
+   "games": 4,
    "last": [
-    42,
     39,
     24,
     40,
@@ -716,26 +713,27 @@
    "next": {
     "team": "CHI",
     "date": "2027-01-03T01:00Z",
-    "rank": 26,
-    "allowed": 116.4,
+    "rank": 27,
+    "allowed": 118.0,
     "home": false
    }
   },
   {
-   "player": "Immanuel Quickley",
-   "team": "TOR",
-   "avg": 35.0,
-   "games": 2,
+   "player": "Donovan Mitchell",
+   "team": "CLE",
+   "avg": 34.7,
+   "games": 3,
    "last": [
-    30,
-    40
+    28,
+    34,
+    42
    ],
    "next": {
-    "team": "LAC",
-    "date": "2027-01-02T00:30Z",
-    "rank": 29,
-    "allowed": 122.5,
-    "home": true
+    "team": "CHA",
+    "date": "2027-01-02T18:00Z",
+    "rank": 7,
+    "allowed": 107.6,
+    "home": false
    }
   },
   {
@@ -751,7 +749,7 @@
     "team": "CLE",
     "date": "2027-01-02T18:00Z",
     "rank": 23,
-    "allowed": 115.1,
+    "allowed": 114.7,
     "home": true
    }
   },
@@ -765,18 +763,18 @@
     39
    ],
    "next": {
-    "team": "MIL",
-    "date": "2027-01-02T01:00Z",
-    "rank": 25,
-    "allowed": 116.3,
-    "home": false
+    "team": "ATL",
+    "date": "2027-01-05T00:00Z",
+    "rank": 17,
+    "allowed": 111.1,
+    "home": true
    }
   },
   {
    "player": "Devin Booker",
    "team": "PHX",
    "avg": 33.9,
-   "games": 8,
+   "games": 7,
    "last": [
     26,
     31,
@@ -788,7 +786,7 @@
     "team": "SAC",
     "date": "2027-01-03T02:00Z",
     "rank": 30,
-    "allowed": 123.3,
+    "allowed": 125.2,
     "home": true
    }
   },
@@ -804,8 +802,8 @@
    "next": {
     "team": "BOS",
     "date": "2027-01-03T03:00Z",
-    "rank": 7,
-    "allowed": 108.8,
+    "rank": 3,
+    "allowed": 105.2,
     "home": true
    }
   },
@@ -824,27 +822,25 @@
    "next": {
     "team": "NY",
     "date": "2027-01-02T22:00Z",
-    "rank": 13,
-    "allowed": 110.4,
+    "rank": 16,
+    "allowed": 110.8,
     "home": true
    }
   },
   {
-   "player": "Donovan Mitchell",
-   "team": "CLE",
-   "avg": 32.5,
-   "games": 4,
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "avg": 31.0,
+   "games": 2,
    "last": [
-    26,
-    28,
-    34,
-    42
+    39,
+    23
    ],
    "next": {
-    "team": "CHA",
-    "date": "2027-01-02T18:00Z",
-    "rank": 5,
-    "allowed": 107.8,
+    "team": "IND",
+    "date": "2027-01-03T00:00Z",
+    "rank": 24,
+    "allowed": 115.3,
     "home": false
    }
   }
@@ -856,24 +852,24 @@
     {
      "team": "Boston Celtics",
      "abbr": "BOS",
-     "w": 25,
+     "w": 26,
      "l": 8
     },
     {
      "team": "Philadelphia 76ers",
      "abbr": "PHI",
-     "w": 22,
+     "w": 23,
      "l": 12
-    },
-    {
-     "team": "Atlanta Hawks",
-     "abbr": "ATL",
-     "w": 20,
-     "l": 13
     },
     {
      "team": "Detroit Pistons",
      "abbr": "DET",
+     "w": 21,
+     "l": 13
+    },
+    {
+     "team": "Atlanta Hawks",
+     "abbr": "ATL",
      "w": 20,
      "l": 13
     },
@@ -887,7 +883,7 @@
      "team": "Orlando Magic",
      "abbr": "ORL",
      "w": 18,
-     "l": 15
+     "l": 16
     },
     {
      "team": "New York Knicks",
@@ -902,6 +898,12 @@
      "l": 18
     },
     {
+     "team": "Toronto Raptors",
+     "abbr": "TOR",
+     "w": 15,
+     "l": 19
+    },
+    {
      "team": "Indiana Pacers",
      "abbr": "IND",
      "w": 15,
@@ -910,12 +912,6 @@
     {
      "team": "Charlotte Hornets",
      "abbr": "CHA",
-     "w": 14,
-     "l": 19
-    },
-    {
-     "team": "Toronto Raptors",
-     "abbr": "TOR",
      "w": 14,
      "l": 19
     },
@@ -935,13 +931,13 @@
      "team": "Washington Wizards",
      "abbr": "WSH",
      "w": 12,
-     "l": 22
+     "l": 23
     },
     {
      "team": "Milwaukee Bucks",
      "abbr": "MIL",
      "w": 5,
-     "l": 30
+     "l": 31
     }
    ]
   },
@@ -951,7 +947,7 @@
     {
      "team": "San Antonio Spurs",
      "abbr": "SA",
-     "w": 30,
+     "w": 31,
      "l": 6
     },
     {
@@ -961,16 +957,16 @@
      "l": 8
     },
     {
-     "team": "Houston Rockets",
-     "abbr": "HOU",
-     "w": 22,
+     "team": "Dallas Mavericks",
+     "abbr": "DAL",
+     "w": 21,
      "l": 11
     },
     {
-     "team": "Dallas Mavericks",
-     "abbr": "DAL",
-     "w": 20,
-     "l": 11
+     "team": "Houston Rockets",
+     "abbr": "HOU",
+     "w": 22,
+     "l": 12
     },
     {
      "team": "Minnesota Timberwolves",
@@ -1018,7 +1014,7 @@
      "team": "Utah Jazz",
      "abbr": "UTAH",
      "w": 9,
-     "l": 25
+     "l": 26
     },
     {
      "team": "New Orleans Pelicans",
@@ -1030,7 +1026,7 @@
      "team": "LA Clippers",
      "abbr": "LAC",
      "w": 6,
-     "l": 27
+     "l": 28
     },
     {
      "team": "Sacramento Kings",
@@ -1085,25 +1081,32 @@
    "date": "2026-09-21T19:50Z"
   },
   {
-   "player": "Devin Carter",
+   "player": "Jayson Tatum",
    "team": "Boston Celtics",
-   "status": "Out",
-   "note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
-   "date": "2027-01-01T19:15Z"
+   "status": "Day-To-Day",
+   "note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
+   "date": "2027-01-02T05:25Z"
   },
   {
    "player": "Mitchell Robinson",
    "team": "Boston Celtics",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "date": "2027-01-01T19:13Z"
+   "date": "2027-01-02T05:25Z"
   },
   {
-   "player": "Jayson Tatum",
+   "player": "Devin Carter",
    "team": "Boston Celtics",
-   "status": "Out",
-   "note": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.",
-   "date": "2027-01-01T19:11Z"
+   "status": "Day-To-Day",
+   "note": "Carter (right wrist sprain) is out for Friday's game against the Jazz, Jack Simone of BostonSportsJournal.com reports.",
+   "date": "2027-01-02T05:25Z"
+  },
+  {
+   "player": "Paul George",
+   "team": "Boston Celtics",
+   "status": "Day-To-Day",
+   "note": "George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes.",
+   "date": "2027-01-02T05:03Z"
   },
   {
    "player": "Nolan Traore",
@@ -1111,13 +1114,6 @@
    "status": "Out",
    "note": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
    "date": "2026-11-23T15:22Z"
-  },
-  {
-   "player": "Grant Williams",
-   "team": "Charlotte Hornets",
-   "status": "Day-To-Day",
-   "note": "Williams (personal) has been ruled out for Thursday's game against the Spurs.",
-   "date": "2026-12-31T22:18Z"
   },
   {
    "player": "Kon Knueppel",
@@ -1183,32 +1179,32 @@
    "date": "2026-12-14T22:05Z"
   },
   {
-   "player": "Tobi Lawal",
-   "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:56Z"
-  },
-  {
-   "player": "Cooper Flagg",
+   "player": "Daniel Gafford",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "note": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:54Z"
+   "note": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
+   "date": "2027-01-02T05:24Z"
   },
   {
    "player": "Caleb Martin",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "note": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:50Z"
+   "note": "Martin (ankle) has been ruled out for Friday's game against Houston.",
+   "date": "2027-01-02T05:23Z"
   },
   {
-   "player": "Daniel Gafford",
+   "player": "Cooper Flagg",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "note": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:48Z"
+   "note": "Flagg (arm) won't play in Friday's game against Houston.",
+   "date": "2027-01-02T05:23Z"
+  },
+  {
+   "player": "Tobi Lawal",
+   "team": "Dallas Mavericks",
+   "status": "Out",
+   "note": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
+   "date": "2026-12-31T22:56Z"
   },
   {
    "player": "Kyrie Irving",
@@ -1239,6 +1235,13 @@
    "date": "2026-12-23T21:07Z"
   },
   {
+   "player": "Kris Dunn",
+   "team": "Denver Nuggets",
+   "status": "Suspension",
+   "note": "Dunn (suspension) won't play in Saturday's game versus the Knicks.",
+   "date": "2027-01-02T02:05Z"
+  },
+  {
    "player": "Derrick Jones Jr.",
    "team": "Denver Nuggets",
    "status": "Out",
@@ -1253,18 +1256,18 @@
    "date": "2027-01-01T22:52Z"
   },
   {
-   "player": "Trevon Brazile",
-   "team": "Denver Nuggets",
-   "status": "Out",
-   "note": "Brazile (thumb) has been ruled out for Monday's game against Minnesota.",
-   "date": "2026-12-28T20:16Z"
-  },
-  {
    "player": "Spencer Jones",
    "team": "Denver Nuggets",
    "status": "Out",
    "note": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves.",
    "date": "2026-12-28T20:11Z"
+  },
+  {
+   "player": "Paul Reed",
+   "team": "Detroit Pistons",
+   "status": "Day-To-Day",
+   "note": "Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.",
+   "date": "2027-01-02T02:16Z"
   },
   {
    "player": "Ugonna Onyenso",
@@ -1295,32 +1298,32 @@
    "date": "2026-12-26T22:11Z"
   },
   {
-   "player": "Brandin Podziemski",
+   "player": "De'Anthony Melton",
    "team": "Golden State Warriors",
    "status": "Out",
-   "note": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
-   "date": "2026-12-31T21:39Z"
+   "note": "Melton (knee) has been ruled out for Saturday's game against Brooklyn.",
+   "date": "2027-01-02T01:31Z"
   },
   {
    "player": "Gary Payton II",
    "team": "Golden State Warriors",
-   "status": "Day-To-Day",
-   "note": "Payton (knee) is out for Wednesday's game against the Rockets.",
-   "date": "2026-12-31T05:43Z"
+   "status": "Out",
+   "note": "Payton (knee) has been ruled out for Saturday's game against the Nets.",
+   "date": "2027-01-02T01:27Z"
   },
   {
    "player": "Stephen Curry",
    "team": "Golden State Warriors",
    "status": "Day-To-Day",
-   "note": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports.",
-   "date": "2026-12-31T05:43Z"
+   "note": "Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports.",
+   "date": "2027-01-02T01:23Z"
   },
   {
-   "player": "De'Anthony Melton",
+   "player": "Brandin Podziemski",
    "team": "Golden State Warriors",
    "status": "Out",
-   "note": "Melton (knee) has been ruled out for Wednesday's game against the Rockets.",
-   "date": "2026-12-30T00:37Z"
+   "note": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN.",
+   "date": "2026-12-31T21:39Z"
   },
   {
    "player": "Jimmy Butler III",
@@ -1333,15 +1336,8 @@
    "player": "Marcus Smart",
    "team": "Houston Rockets",
    "status": "Day-To-Day",
-   "note": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
-   "date": "2027-01-01T17:40Z"
-  },
-  {
-   "player": "Tari Eason",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "note": "Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:58Z"
+   "note": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com.",
+   "date": "2027-01-02T05:24Z"
   },
   {
    "player": "Julian Phillips",
@@ -1374,9 +1370,16 @@
   {
    "player": "Baba Miller",
    "team": "LA Clippers",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Miller (foot) is out for Friday's game against Toronto.",
-   "date": "2027-01-01T18:08Z"
+   "date": "2027-01-02T05:21Z"
+  },
+  {
+   "player": "Jalen Pickett",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "note": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
+   "date": "2027-01-02T02:35Z"
   },
   {
    "player": "Darius Garland",
@@ -1575,25 +1578,25 @@
    "date": "2027-01-01T22:50Z"
   },
   {
-   "player": "OG Anunoby",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "note": "Anunoby (left toe sprain) is out for Thursday's game against the Suns.",
-   "date": "2027-01-01T05:25Z"
-  },
-  {
    "player": "Landry Shamet",
    "team": "New York Knicks",
    "status": "Day-To-Day",
-   "note": "Shamet (calf) has been ruled out for Thursday's game at Phoenix.",
-   "date": "2027-01-01T05:24Z"
+   "note": "Shamet (shoulder) is listed as doubtful for Saturday's game against the Nuggets.",
+   "date": "2027-01-01T23:57Z"
   },
   {
    "player": "Jordan Clarkson",
    "team": "New York Knicks",
+   "status": "Out",
+   "note": "Clarkson (foot) is out for Saturday's game versus the Nuggets.",
+   "date": "2027-01-01T23:52Z"
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "New York Knicks",
    "status": "Day-To-Day",
-   "note": "Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.",
-   "date": "2027-01-01T05:24Z"
+   "note": "Anunoby (toe) is listed as questionable for Saturday's game versus Denver.",
+   "date": "2027-01-01T23:50Z"
   },
   {
    "player": "Miles McBride",
@@ -1694,18 +1697,18 @@
    "date": "2026-12-11T04:48Z"
   },
   {
-   "player": "Kentavious Caldwell-Pope",
-   "team": "Philadelphia 76ers",
-   "status": "Day-To-Day",
-   "note": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-   "date": "2026-12-31T23:10Z"
-  },
-  {
    "player": "VJ Edgecombe",
    "team": "Philadelphia 76ers",
    "status": "Day-To-Day",
-   "note": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.",
-   "date": "2026-12-31T23:08Z"
+   "note": "Edgecombe (back) is listed as out for Friday's game in Milwaukee.",
+   "date": "2027-01-02T05:22Z"
+  },
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "team": "Philadelphia 76ers",
+   "status": "Day-To-Day",
+   "note": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+   "date": "2027-01-02T05:22Z"
   },
   {
    "player": "Ariel Hukporti",
@@ -1713,13 +1716,6 @@
    "status": "Out",
    "note": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN.",
    "date": "2026-10-06T19:17Z"
-  },
-  {
-   "player": "Dejounte Murray",
-   "team": "Phoenix Suns",
-   "status": "Day-To-Day",
-   "note": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
-   "date": "2027-01-01T05:25Z"
   },
   {
    "player": "Koa Peat",
@@ -1741,6 +1737,13 @@
    "status": "Out",
    "note": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports.",
    "date": "2026-09-11T16:03Z"
+  },
+  {
+   "player": "Ja Morant",
+   "team": "Portland Trail Blazers",
+   "status": "Day-To-Day",
+   "note": "Morant (illness) is listed as questionable for Saturday's game versus Boston.",
+   "date": "2027-01-02T01:36Z"
   },
   {
    "player": "Chris Youngblood",
@@ -1767,8 +1770,8 @@
    "player": "De'Andre Hunter",
    "team": "Sacramento Kings",
    "status": "Day-To-Day",
-   "note": "Hunter (right hip soreness) is out for Thursday's game against the Nets.",
-   "date": "2027-01-01T05:23Z"
+   "note": "Hunter (hip) is listed as questionable for Saturday's game against the Suns.",
+   "date": "2027-01-02T00:42Z"
   },
   {
    "player": "Leaky Black",
@@ -1794,9 +1797,16 @@
   {
    "player": "Julian Champagnie",
    "team": "San Antonio Spurs",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Champagnie is out for Friday's game against the Wizards due to rest.",
-   "date": "2027-01-01T17:32Z"
+   "date": "2027-01-02T02:46Z"
+  },
+  {
+   "player": "Stephon Castle",
+   "team": "San Antonio Spurs",
+   "status": "Day-To-Day",
+   "note": "Castle is out for Friday's game against the Wizards due to rest.",
+   "date": "2027-01-02T02:45Z"
   },
   {
    "player": "Keldon Johnson",
@@ -1804,13 +1814,6 @@
    "status": "Out",
    "note": "Johnson (hamstring) is out for Friday's game against the Wizards.",
    "date": "2027-01-01T17:25Z"
-  },
-  {
-   "player": "Stephon Castle",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "note": "Castle is out for Friday's game against the Wizards due to rest.",
-   "date": "2027-01-01T17:23Z"
   },
   {
    "player": "Jayden Quaintance",
@@ -1836,9 +1839,9 @@
   {
    "player": "Jakob Poeltl",
    "team": "Toronto Raptors",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-   "date": "2027-01-01T22:54Z"
+   "date": "2027-01-02T05:22Z"
   },
   {
    "player": "Scottie Barnes",
@@ -1862,25 +1865,25 @@
    "date": "2026-12-17T19:26Z"
   },
   {
+   "player": "Jaxson Hayes",
+   "team": "Utah Jazz",
+   "status": "Day-To-Day",
+   "note": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
+   "date": "2027-01-02T05:27Z"
+  },
+  {
+   "player": "Ace Bailey",
+   "team": "Utah Jazz",
+   "status": "Day-To-Day",
+   "note": "Bailey (hip) won't play in Friday's game against the Celtics.",
+   "date": "2027-01-02T05:26Z"
+  },
+  {
    "player": "Josh Green",
    "team": "Utah Jazz",
    "status": "Out",
    "note": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
    "date": "2027-01-01T00:13Z"
-  },
-  {
-   "player": "Ace Bailey",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "note": "Bailey (hip) won't play in Friday's game against the Celtics.",
-   "date": "2027-01-01T00:09Z"
-  },
-  {
-   "player": "Jaxson Hayes",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "note": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
-   "date": "2027-01-01T00:06Z"
   },
   {
    "player": "Jusuf Nurkic",
@@ -1913,9 +1916,9 @@
   {
    "player": "Will Riley",
    "team": "Washington Wizards",
-   "status": "Out",
+   "status": "Day-To-Day",
    "note": "Riley (head) is listed as out for Friday's game against the Spurs.",
-   "date": "2027-01-01T21:10Z"
+   "date": "2027-01-02T02:47Z"
   },
   {
    "player": "Draymond Green",
@@ -1923,13 +1926,6 @@
    "status": "Out",
    "note": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports.",
    "date": "2026-12-31T23:28Z"
-  },
-  {
-   "player": "Tristan Vukcevic",
-   "team": "Washington Wizards",
-   "status": "Out",
-   "note": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic.",
-   "date": "2026-12-31T23:11Z"
   },
   {
    "player": "Kristaps Porzingis",
@@ -1969,112 +1965,106 @@
  ],
  "changes": [
   {
-   "player": "Jock Landale",
-   "team": "Atlanta Hawks",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Devin Carter",
-   "team": "Boston Celtics",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Mitchell Robinson",
-   "team": "Boston Celtics",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
    "player": "Jayson Tatum",
    "team": "Boston Celtics",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Josh Giddey",
-   "team": "Chicago Bulls",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Jarrett Allen",
-   "team": "Cleveland Cavaliers",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Derrick Jones Jr.",
-   "team": "Denver Nuggets",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Marcus Smart",
-   "team": "Houston Rockets",
-   "from": "nuovo",
-   "to": "Day-To-Day"
-  },
-  {
-   "player": "Baba Miller",
-   "team": "LA Clippers",
-   "from": "Day-To-Day",
-   "to": "Out"
-  },
-  {
-   "player": "Darius Garland",
-   "team": "LA Clippers",
-   "from": "nuovo",
-   "to": "Out"
-  },
-  {
-   "player": "Walker Kessler",
-   "team": "Los Angeles Lakers",
    "from": "Out",
    "to": "Day-To-Day"
   },
   {
-   "player": "Pelle Larsson",
-   "team": "Miami Heat",
+   "player": "Mitchell Robinson",
+   "team": "Boston Celtics",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Devin Carter",
+   "team": "Boston Celtics",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Paul George",
+   "team": "Boston Celtics",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
-   "player": "Ryan Rollins",
-   "team": "Milwaukee Bucks",
+   "player": "Kris Dunn",
+   "team": "Denver Nuggets",
+   "from": "nuovo",
+   "to": "Suspension"
+  },
+  {
+   "player": "Paul Reed",
+   "team": "Detroit Pistons",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Gary Payton II",
+   "team": "Golden State Warriors",
    "from": "Day-To-Day",
    "to": "Out"
   },
   {
-   "player": "Saddiq Bey",
-   "team": "New Orleans Pelicans",
+   "player": "Baba Miller",
+   "team": "LA Clippers",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jalen Pickett",
+   "team": "LA Clippers",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "team": "New York Knicks",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Ja Morant",
+   "team": "Portland Trail Blazers",
    "from": "nuovo",
    "to": "Day-To-Day"
   },
   {
    "player": "Julian Champagnie",
    "team": "San Antonio Spurs",
-   "from": "nuovo",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
    "player": "Stephon Castle",
    "team": "San Antonio Spurs",
-   "from": "nuovo",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
    "player": "Jakob Poeltl",
    "team": "Toronto Raptors",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Jaxson Hayes",
+   "team": "Utah Jazz",
+   "from": "Out",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Ace Bailey",
+   "team": "Utah Jazz",
+   "from": "Out",
+   "to": "Day-To-Day"
   },
   {
    "player": "Will Riley",
    "team": "Washington Wizards",
-   "from": "Day-To-Day",
-   "to": "Out"
+   "from": "Out",
+   "to": "Day-To-Day"
   }
  ]
 }
