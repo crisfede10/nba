@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:20:07.957191Z",
+ "updated": "2027-01-02T19:55:45.072957Z",
  "finished": [
   {
    "date": "2027-01-02T02:30Z",
@@ -205,13 +205,13 @@
  "upcoming": [
   {
    "date": "2027-01-02T18:00Z",
-   "state": "pre",
+   "state": "in",
    "home": "CHA",
    "away": "CLE",
    "homeName": "Charlotte Hornets",
    "awayName": "Cleveland Cavaliers",
-   "hs": 0,
-   "as": 0,
+   "hs": 86,
+   "as": 87,
    "pHome": 52.8,
    "why": []
   },
@@ -238,8 +238,10 @@
    "awayName": "Minnesota Timberwolves",
    "hs": 0,
    "as": 0,
-   "pHome": 41.0,
-   "why": []
+   "pHome": 35.0,
+   "why": [
+    "Pascal Siakam (Out, IND)"
+   ]
   },
   {
    "date": "2027-01-03T00:00Z",
@@ -250,10 +252,8 @@
    "awayName": "Miami Heat",
    "hs": 0,
    "as": 0,
-   "pHome": 35.1,
-   "why": [
-    "Zion Williamson (Day-To-Day, NO)"
-   ]
+   "pHome": 36.7,
+   "why": []
   },
   {
    "date": "2027-01-03T00:30Z",
@@ -291,10 +291,10 @@
    "awayName": "Utah Jazz",
    "hs": 0,
    "as": 0,
-   "pHome": 88.2,
+   "pHome": 88.8,
    "why": [
     "Back-to-back: UTAH",
-    "Ace Bailey (Day-To-Day, UTAH)"
+    "Ace Bailey (Out, UTAH)"
    ]
   },
   {
@@ -460,8 +460,10 @@
    "awayName": "Chicago Bulls",
    "hs": 0,
    "as": 0,
-   "pHome": 59.3,
-   "why": []
+   "pHome": 53.0,
+   "why": [
+    "Pascal Siakam (Out, IND)"
+   ]
   },
   {
    "date": "2027-01-05T00:00Z",
@@ -1039,6 +1041,13 @@
  ],
  "injuries": [
   {
+   "player": "Corey Kispert",
+   "team": "Atlanta Hawks",
+   "status": "Out",
+   "note": "Kispert (personal) has been ruled out for Saturday's game against Dallas.",
+   "date": "2027-01-02T17:12Z"
+  },
+  {
    "player": "Jock Landale",
    "team": "Atlanta Hawks",
    "status": "Out",
@@ -1116,6 +1125,13 @@
    "date": "2026-11-23T15:22Z"
   },
   {
+   "player": "Ryan Kalkbrenner",
+   "team": "Charlotte Hornets",
+   "status": "Out",
+   "note": "Kalkbrenner (thigh) has been ruled out for Saturday's game against the Cavaliers.",
+   "date": "2027-01-02T17:03Z"
+  },
+  {
    "player": "Kon Knueppel",
    "team": "Charlotte Hornets",
    "status": "Out",
@@ -1133,8 +1149,15 @@
    "player": "Josh Giddey",
    "team": "Chicago Bulls",
    "status": "Day-To-Day",
-   "note": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers.",
-   "date": "2027-01-01T21:22Z"
+   "note": "Giddey (back) was downgraded to doubtful for Saturday's game against the Lakers.",
+   "date": "2027-01-02T17:34Z"
+  },
+  {
+   "player": "Dailyn Swain",
+   "team": "Chicago Bulls",
+   "status": "Out",
+   "note": "Swain (ankle) has been ruled out for Saturday's game against the Lakers.",
+   "date": "2027-01-02T17:34Z"
   },
   {
    "player": "Tobe Awaka",
@@ -1151,18 +1174,18 @@
    "date": "2026-12-27T00:30Z"
   },
   {
-   "player": "Jaylon Tyson",
-   "team": "Cleveland Cavaliers",
-   "status": "Out",
-   "note": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets.",
-   "date": "2027-01-01T21:53Z"
-  },
-  {
    "player": "Jarrett Allen",
    "team": "Cleveland Cavaliers",
-   "status": "Day-To-Day",
-   "note": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets.",
-   "date": "2027-01-01T21:49Z"
+   "status": "Out",
+   "note": "Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "date": "2027-01-02T17:21Z"
+  },
+  {
+   "player": "Craig Porter Jr.",
+   "team": "Cleveland Cavaliers",
+   "status": "Out",
+   "note": "Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports.",
+   "date": "2027-01-02T17:19Z"
   },
   {
    "player": "Ernest Udeh Jr.",
@@ -1179,39 +1202,39 @@
    "date": "2026-12-14T22:05Z"
   },
   {
-   "player": "Daniel Gafford",
+   "player": "Tobi Lawal",
    "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Gafford (knee) is listed as out for Friday's game against the Rockets.",
-   "date": "2027-01-02T05:24Z"
-  },
-  {
-   "player": "Caleb Martin",
-   "team": "Dallas Mavericks",
-   "status": "Day-To-Day",
-   "note": "Martin (ankle) has been ruled out for Friday's game against Houston.",
-   "date": "2027-01-02T05:23Z"
+   "status": "Out",
+   "note": "Lawal (ankle) has been ruled out for Saturday's game against Atlanta.",
+   "date": "2027-01-02T18:15Z"
   },
   {
    "player": "Cooper Flagg",
    "team": "Dallas Mavericks",
    "status": "Day-To-Day",
-   "note": "Flagg (arm) won't play in Friday's game against Houston.",
-   "date": "2027-01-02T05:23Z"
+   "note": "Flagg (arm) is questionable for Saturday's game against the Hawks.",
+   "date": "2027-01-02T18:12Z"
   },
   {
-   "player": "Tobi Lawal",
+   "player": "Caleb Martin",
    "team": "Dallas Mavericks",
-   "status": "Out",
-   "note": "Lawal (ankle) has been ruled out for Friday's game against the Rockets.",
-   "date": "2026-12-31T22:56Z"
+   "status": "Day-To-Day",
+   "note": "Martin (ankle) is listed as probable for Saturday's game against Atlanta.",
+   "date": "2027-01-02T18:12Z"
+  },
+  {
+   "player": "Daniel Gafford",
+   "team": "Dallas Mavericks",
+   "status": "Day-To-Day",
+   "note": "Gafford (knee) is listed as probable for Saturday's game against the Hawks.",
+   "date": "2027-01-02T18:09Z"
   },
   {
    "player": "Kyrie Irving",
    "team": "Dallas Mavericks",
    "status": "Out",
-   "note": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports.",
-   "date": "2026-12-31T18:28Z"
+   "note": "Irving (knee) is listed as doubtful for Saturday's game against the Hawks.",
+   "date": "2027-01-02T18:07Z"
   },
   {
    "player": "Dereck Lively II",
@@ -1347,6 +1370,13 @@
    "date": "2026-12-30T16:59Z"
   },
   {
+   "player": "Pascal Siakam",
+   "team": "Indiana Pacers",
+   "status": "Out",
+   "note": "Siakam (personal) has been ruled out for Saturday's game against Minnesota.",
+   "date": "2027-01-02T19:35Z"
+  },
+  {
    "player": "Quenton Jackson",
    "team": "Indiana Pacers",
    "status": "Out",
@@ -1368,18 +1398,18 @@
    "date": "2026-10-28T21:41Z"
   },
   {
+   "player": "Jalen Pickett",
+   "team": "LA Clippers",
+   "status": "Day-To-Day",
+   "note": "Pickett (calf) closed with 11 points (4-6 FG, 3-4 3Pt) in 12 minutes during Friday's 130-95 loss to the Raptors.",
+   "date": "2027-01-02T14:13Z"
+  },
+  {
    "player": "Baba Miller",
    "team": "LA Clippers",
    "status": "Day-To-Day",
    "note": "Miller (foot) is out for Friday's game against Toronto.",
    "date": "2027-01-02T05:21Z"
-  },
-  {
-   "player": "Jalen Pickett",
-   "team": "LA Clippers",
-   "status": "Day-To-Day",
-   "note": "Pickett has been ruled out for the remainder of Friday's game against the Raptors due to a left calf contusion, per NBA writer Justin Russo.",
-   "date": "2027-01-02T02:35Z"
   },
   {
    "player": "Darius Garland",
@@ -1406,8 +1436,8 @@
    "player": "Walker Kessler",
    "team": "Los Angeles Lakers",
    "status": "Day-To-Day",
-   "note": "Kessler (illness) is listed as questionable for Saturday's game in Chicago.",
-   "date": "2027-01-01T23:05Z"
+   "note": "Kessler (illness) has been upgraded to probable for Saturday's game at Chicago, Khobi Price of The California Post reports.",
+   "date": "2027-01-02T18:47Z"
   },
   {
    "player": "Chris Manon",
@@ -1466,18 +1496,11 @@
    "date": "2026-11-07T17:24Z"
   },
   {
-   "player": "Pelle Larsson",
+   "player": "Simone Fontecchio",
    "team": "Miami Heat",
    "status": "Day-To-Day",
-   "note": "Larsson (ankle) is listed as probable for Saturday's game against the Pelicans.",
-   "date": "2027-01-01T23:07Z"
-  },
-  {
-   "player": "Tim Hardaway Jr.",
-   "team": "Miami Heat",
-   "status": "Day-To-Day",
-   "note": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder.",
-   "date": "2027-01-01T05:24Z"
+   "note": "Fontecchio (toe) has been downgraded to probable for Saturday's game at New Orleans.",
+   "date": "2027-01-02T18:22Z"
   },
   {
    "player": "Ryan Rollins",
@@ -1548,34 +1571,6 @@
    "status": "Out",
    "note": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
    "date": "2026-12-24T19:06Z"
-  },
-  {
-   "player": "Herbert Jones",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Jones (ankle) is listed as questionable for Saturday's game against the Heat.",
-   "date": "2027-01-01T23:02Z"
-  },
-  {
-   "player": "Saddiq Bey",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Bey (illness) is listed as probable for Saturday's game versus Miami.",
-   "date": "2027-01-01T22:59Z"
-  },
-  {
-   "player": "Zion Williamson",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Williamson (back) is listed as probable for Saturday's game against the Heat.",
-   "date": "2027-01-01T22:55Z"
-  },
-  {
-   "player": "Michael Porter Jr.",
-   "team": "New Orleans Pelicans",
-   "status": "Day-To-Day",
-   "note": "Porter (illness) is listed as questionable for Saturday's game against Miami.",
-   "date": "2027-01-01T22:50Z"
   },
   {
    "player": "Landry Shamet",
@@ -1868,29 +1863,29 @@
    "player": "Jaxson Hayes",
    "team": "Utah Jazz",
    "status": "Day-To-Day",
-   "note": "Hayes (knee) has been ruled out for Friday's game against the Celtics.",
-   "date": "2027-01-02T05:27Z"
-  },
-  {
-   "player": "Ace Bailey",
-   "team": "Utah Jazz",
-   "status": "Day-To-Day",
-   "note": "Bailey (hip) won't play in Friday's game against the Celtics.",
-   "date": "2027-01-02T05:26Z"
-  },
-  {
-   "player": "Josh Green",
-   "team": "Utah Jazz",
-   "status": "Out",
-   "note": "Green (ankle) has been ruled out for Friday's game against the Celtics.",
-   "date": "2027-01-01T00:13Z"
+   "note": "Hayes (knee) is listed as questionable for Saturday's game against Oklahoma City.",
+   "date": "2027-01-02T19:09Z"
   },
   {
    "player": "Jusuf Nurkic",
    "team": "Utah Jazz",
    "status": "Out",
-   "note": "Nurkic (foot) has been ruled out for Friday's game against the Celtics.",
-   "date": "2027-01-01T00:02Z"
+   "note": "Nurkic (foot) has been ruled out for Saturday's game at Oklahoma City.",
+   "date": "2027-01-02T19:08Z"
+  },
+  {
+   "player": "Ace Bailey",
+   "team": "Utah Jazz",
+   "status": "Out",
+   "note": "Bailey (hip) has been ruled out for Saturday's game at Oklahoma City.",
+   "date": "2027-01-02T19:05Z"
+  },
+  {
+   "player": "Josh Green",
+   "team": "Utah Jazz",
+   "status": "Out",
+   "note": "Green (ankle) is questionable for Saturday's game against the Thunder.",
+   "date": "2027-01-02T19:05Z"
   },
   {
    "player": "Chucky Hepburn",
@@ -1963,5 +1958,54 @@
    "date": "2026-07-30T20:11Z"
   }
  ],
- "changes": []
+ "changes": [
+  {
+   "player": "Corey Kispert",
+   "team": "Atlanta Hawks",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Ryan Kalkbrenner",
+   "team": "Charlotte Hornets",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Dailyn Swain",
+   "team": "Chicago Bulls",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Jarrett Allen",
+   "team": "Cleveland Cavaliers",
+   "from": "Day-To-Day",
+   "to": "Out"
+  },
+  {
+   "player": "Craig Porter Jr.",
+   "team": "Cleveland Cavaliers",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Pascal Siakam",
+   "team": "Indiana Pacers",
+   "from": "nuovo",
+   "to": "Out"
+  },
+  {
+   "player": "Simone Fontecchio",
+   "team": "Miami Heat",
+   "from": "nuovo",
+   "to": "Day-To-Day"
+  },
+  {
+   "player": "Ace Bailey",
+   "team": "Utah Jazz",
+   "from": "Day-To-Day",
+   "to": "Out"
+  }
+ ]
 }
